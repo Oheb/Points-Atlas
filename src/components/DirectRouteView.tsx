@@ -493,6 +493,7 @@ export function DirectRouteView({
                   airports={airports}
                   distanceUnit={distanceUnit}
                   showAllArcs={false}
+                  autoFitRoute
                 />
               </div>
 

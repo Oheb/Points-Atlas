@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { geoNaturalEarth1, geoPath, geoGraticule10 } from 'd3-geo';
+import { geoNaturalEarth1, geoPath, geoGraticule10, geoInterpolate } from 'd3-geo';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import worldAtlas from 'world-atlas/countries-110m.json';
@@ -19,6 +19,8 @@ interface DiscoverMapProps {
   airports: Record<string, AirportMeta>;
   distanceUnit: 'mi' | 'km';
   showAllArcs?: boolean;
+  /** Automatically frame & zoom the map proportionally to the active route */
+  autoFitRoute?: boolean;
 }
 
 const WIDTH = 960;
@@ -69,6 +71,7 @@ export function DiscoverMap({
   airports,
   distanceUnit,
   showAllArcs = true,
+  autoFitRoute = false,
 }: DiscoverMapProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<{ zoom: number; pan: { x: number; y: number } }>({
@@ -252,6 +255,108 @@ export function DiscoverMap({
       })
       .filter((item): item is { o: AirportMeta; x: number; y: number } => Boolean(item));
   }, [origins, projection]);
+
+  // Auto-fit & proportionally zoom to active route when enabled (e.g. Direct Route builder)
+  const routeFitKey = useMemo(() => {
+    if (!autoFitRoute) return '';
+    const origKey = origins.map((o) => o.code).join(',');
+    const dest = selectedCode ? destinations.find((d) => d.code === selectedCode) ?? destinations[0] : destinations[0];
+    if (!dest) return origKey;
+    const viaKey = dest.bestItinerary.via.join(',');
+    return `${origKey}|${viaKey}|${dest.code}`;
+  }, [autoFitRoute, origins, destinations, selectedCode]);
+
+  useEffect(() => {
+    if (!autoFitRoute) return;
+
+    const targetDest =
+      (selectedCode ? destinations.find((d) => d.code === selectedCode) : undefined) ??
+      destinations[0] ??
+      null;
+
+    const pts: [number, number][] = [];
+    let crossesAntimeridian = false;
+
+    if (targetDest) {
+      const legs = targetDest.bestItinerary.legs;
+      for (const leg of legs) {
+        const a = airports[leg.from];
+        const b = airports[leg.to];
+        if (!a || !b) continue;
+        // Detect trans-Pacific routes crossing ±180° where zoomed Natural Earth framing splits edges
+        if (Math.abs(a.lon - b.lon) > 180) {
+          crossesAntimeridian = true;
+        }
+        const interp = geoInterpolate([a.lon, a.lat], [b.lon, b.lat]);
+        const steps = 16;
+        for (let i = 0; i <= steps; i++) {
+          const coord = interp(i / steps);
+          const p = projection(coord);
+          if (p) pts.push(p);
+        }
+      }
+    } else {
+      for (const o of origins) {
+        const p = projection([o.lon, o.lat]);
+        if (p) pts.push(p);
+      }
+    }
+
+    if (pts.length === 0 || crossesAntimeridian) {
+      triggerSmooth();
+      setView({ zoom: 1, pan: { x: 0, y: 0 } });
+      return;
+    }
+
+    let minX = Infinity;
+    let maxX = -Infinity;
+    let minY = Infinity;
+    let maxY = -Infinity;
+    for (const [x, y] of pts) {
+      if (x < minX) minX = x;
+      if (x > maxX) maxX = x;
+      if (y < minY) minY = y;
+      if (y > maxY) maxY = y;
+    }
+
+    const spanX = maxX - minX;
+    const spanY = maxY - minY;
+
+    // If points span nearly the entire globe horizontally, stay at full world framing
+    if (spanX > WIDTH * 0.72) {
+      triggerSmooth();
+      setView({ zoom: 1, pan: { x: 0, y: 0 } });
+      return;
+    }
+
+    // Leave generous padding around endpoints & arc peak so labels and legend don't crowd
+    const padFill = 0.58;
+    const minSpan = 75; // avoid zooming excessively tight on very short regional hops
+    const effW = Math.max(spanX, minSpan);
+    const effH = Math.max(spanY, minSpan * (HEIGHT / WIDTH));
+
+    const fitZoom = Math.min(
+      6.0,
+      Math.max(1, Math.min((WIDTH * padFill) / effW, (HEIGHT * padFill) / effH))
+    );
+
+    const cx = (minX + maxX) / 2;
+    const cy = (minY + maxY) / 2;
+    const nextPan = clampPan(
+      {
+        x: (WIDTH / 2 - cx) * fitZoom,
+        y: (HEIGHT / 2 - cy) * fitZoom,
+      },
+      fitZoom
+    );
+
+    setSmoothTransition(true);
+    if (transitionTimerRef.current) window.clearTimeout(transitionTimerRef.current);
+    transitionTimerRef.current = window.setTimeout(() => setSmoothTransition(false), 320);
+
+    setView({ zoom: fitZoom, pan: nextPan });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [autoFitRoute, routeFitKey]);
 
   // Active via hub markers
   const activeViaMarkers = useMemo(() => {
