@@ -229,12 +229,13 @@ export function PartnersView({ routeCountByAirline, onExploreAirline }: Partners
                           Map
                         </button>
                         <a
-                          href={p.bookingUrl}
+                          href={p.rewardsUrl}
                           target="_blank"
                           rel="noopener noreferrer"
+                          title={`Learn more about ${p.program}`}
                           className="inline-flex items-center gap-1 rounded-lg bg-[#006FCF] px-2.5 py-1 text-xs font-semibold text-white hover:bg-[#0058A8]"
                         >
-                          Site
+                          Rewards
                           <ExternalLink className="h-3 w-3" />
                         </a>
                       </div>

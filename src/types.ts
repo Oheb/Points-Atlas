@@ -25,7 +25,8 @@ export interface TransferPartner {
   alliance: Alliance;
   currency: string;
   exciseFee: boolean; // US excise tax offset fee ($0.0006/pt, max $99)
-  bookingUrl: string;
+  bookingUrl: string; // blank official airline booking homepage
+  rewardsUrl: string; // official loyalty/rewards program page
   awardNote: string;
   color: string;
   hubs: string[];

@@ -11,7 +11,7 @@ An interactive **American Express Membership Rewards** transfer partner route ex
   - Synced **filterable list** grouped **nonstop first**, followed by **single-airline 1-stop** (and optional 2-stop) layovers.
   - Filters for **world region**, **country**, **transfer partner airline**, **stops**, search, and `mi`/`km` toggle.
 - **Direct Route** — Build any Origin → Destination path (city or individual airport) and compare Amex partner options — nonstop first, then single-airline layovers — with a sticky map preview and links to each airline's blank booking homepage.
-- **Amex Partners** — Complete reference table of all **16 U.S. Membership Rewards airline transfer partners** (17 operating airlines, including Air France & KLM under Flying Blue), transfer ratios, transfer times, Avios 1:1 pooling notes, U.S. excise tax offset fee callouts, and 2025–2026 partner updates (Cathay `5:4`, Etihad Guest & HawaiianMiles removals).
+- **Amex Partners** — Complete reference table of all **16 U.S. Membership Rewards airline transfer partners** (17 operating airlines, including Air France & KLM under Flying Blue), transfer ratios, transfer times, Avios 1:1 pooling notes, U.S. excise tax offset fee callouts, direct links to each airline's official **rewards/loyalty program page**, and 2025–2026 partner updates (Cathay `5:4`, Etihad Guest & HawaiianMiles removals).
 
 ## Dataset
 
