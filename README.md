@@ -13,7 +13,7 @@ An interactive **American Express Membership Rewards** transfer partner route ex
 - **Direct Route** — Build any Origin → Destination path (city or individual airport) — or click **`+`** next to Destination to chain **multi-leg pathways** (up to 5 legs / 6 stops):
   - Clearly distinguishes **Single-Airline MR Pathways** (**green**) from **Multi-Airline "Hacker Fare" combinations** (**orange**) both in the list and on the auto-fitted sticky map preview (dashed lines denote layovers inside a leg; numbered pins mark each stop).
   - Links each leg directly to its airline's blank booking homepage.
-- **Amex Partners** — Complete reference table of all **16 U.S. Membership Rewards airline transfer partners** (17 operating airlines, including Air France & KLM under Flying Blue), transfer ratios, transfer times, Avios 1:1 pooling notes, U.S. excise tax offset fee callouts, direct links to each airline's official **rewards/loyalty program page**, and 2025–2026 partner updates (Cathay `5:4`, Etihad Guest & HawaiianMiles removals).
+- **Amex Partners** — Complete reference table of all **16 U.S. Membership Rewards airline transfer partners** (17 operating airlines, including Air France & KLM under Flying Blue), transfer ratios, transfer times, Avios 1:1 pooling notes, U.S. excise tax offset fee callouts, **interactive alliance benefits panels** under each alliance tab (`Star Alliance`, `oneworld`, `SkyTeam`, and `Independent` — status tiers, notable non-Amex partner airlines unlocked, and per-airline sweet-spot perks), direct links to each airline's official **rewards/loyalty program page**, and 2025–2026 partner updates (Cathay `5:4`, Etihad Guest & HawaiianMiles removals).
 
 ## Dataset
 
