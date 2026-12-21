@@ -1,4 +1,4 @@
-import { Compass, Route, CreditCard, ExternalLink } from 'lucide-react';
+import { Compass, Route, CreditCard } from 'lucide-react';
 
 export type AppView = 'discover' | 'direct' | 'partners';
 
@@ -80,20 +80,6 @@ export function Header({ activeView, onChangeView, totalRoutes, totalAirports }:
             );
           })}
         </nav>
-
-        {/* Freshness Attribution */}
-        <div className="hidden items-center gap-2 lg:flex">
-          <a
-            href="https://whatflieswhere.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-1.5 rounded-full border border-[#E2E5EA] bg-[#FAF9F6] px-3 py-1.5 text-xs text-[#52606D] transition-colors hover:border-[#006FCF]/40 hover:text-[#141C24]"
-          >
-            <span className="h-2 w-2 rounded-full bg-[#0A7B5C]" />
-            <span>Schedules: Dec 20, 2026</span>
-            <ExternalLink className="h-3 w-3 opacity-60" />
-          </a>
-        </div>
       </div>
     </header>
   );
