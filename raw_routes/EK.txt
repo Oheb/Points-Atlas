@@ -1,0 +1,138 @@
+Emirates (EK) nonstop routes: 276 from 136 airports.
+
+From Dubai (DXB): London (LHR) 44 a week; Bangkok (BKK) 41 a week; Mumbai (BOM) 35 a week; Cairo (CAI) 35 a week; New Delhi (DEL) 28 a week; Johannesburg (JNB) 28 a week; London (LGW) 28 a week; Maldives (MLE) 28 a week; Singapore (SIN) 28 a week; Manila (MNL) 25 a week; Bahrain (BAH) 22 a week; Amsterdam (AMS) 21 a week; Barcelona (BCN) 21 a week; Bengaluru (BLR) 21 a week; Paris (CDG) 21 a week; Colombo (CMB) 21 a week; Cape Town (CPT) 21 a week; Dhaka (DAC) 21 a week; Moscow (DME) 21 a week; Dublin (DUB) 21 a week; Frankfurt am Main (FRA) 21 a week; Phuket (HKT) 21 a week; Hyderabad (HYD) 21 a week; Istanbul (IST) 21 a week; Jeddah (JED) 21 a week; Karachi (KHI) 21 a week; Kuala Lumpur (KUL) 21 a week; Chennai (MAA) 21 a week; Manchester (MAN) 21 a week; Mauritius (MRU) 21 a week; Milan (MXP) 21 a week; Nairobi (NBO) 21 a week; Riyadh (RUH) 21 a week; Sydney (SYD) 21 a week; Amman (AMM) 14 a week; Beirut (BEY) 14 a week; Birmingham (BHX) 14 a week; Brisbane (BNE) 14 a week; Brussels (BRU) 14 a week; Jakarta (CGK) 14 a week; Kochi (COK) 14 a week; Bali (DPS) 14 a week; Düsseldorf (DUS) 14 a week; Rome (FCO) 14 a week; Geneva (GVA) 14 a week; Hamburg (HAM) 14 a week; Hanoi (HAN) 14 a week; Hong Kong (HKG) 14 a week; New York (JFK) 14 a week; Kuwait City (KWI) 14 a week; Lisbon (LIS) 14 a week; Madrid (MAD) 14 a week; Madinah (MED) 14 a week; Melbourne (MEL) 14 a week; Munich (MUC) 14 a week; Beijing (PEK) 14 a week; Seychelles (SEZ) 14 a week; Ho Chi Minh City (SGN) 14 a week; London (STN) 14 a week; Vienna (VIE) 14 a week; Zürich (ZRH) 14 a week; Tokyo (NRT) 13 a week; Kolkata (CCU) 12 a week; Durban (DUR) 12 a week; Accra (ACC) 11 a week; Shanghai (PVG) 11 a week; Seoul (ICN) 10 a week; Islamabad (ISB) 10 a week; Lahore (LHE) 10 a week; Ahmedabad (AMD) 9 a week; Addis Ababa (ADD) 7 a week; Adelaide (ADL) 7 a week; Auckland (AKL) 7 a week; Stockholm (ARN) 7 a week; Athens (ATH) 7 a week; Bologna (BLQ) 7 a week; Boston (BOS) 7 a week; Budapest (BUD) 7 a week; Guangzhou (CAN) 7 a week; Cebu (CEB) 7 a week, from Jan 1, 2027; Casablanca (CMN) 7 a week; Copenhagen (CPH) 7 a week; Dar es Salaam (DAR) 7 a week; Dallas (DFW) 7 a week; Entebbe (EBB) 7 a week; Edinburgh (EDI) 7 a week; Rio de Janeiro (GIG) 7 a week; Glasgow (GLA) 7 a week; São Paulo (GRU) 7 a week; Helsinki (HEL) 7 a week; Tokyo (HND) 7 a week; Washington (IAD) 7 a week; Houston (IAH) 7 a week; Osaka (KIX) 7 a week; Los Angeles (LAX) 7 a week; Larnaca (LCA) 7 a week; Saint Petersburg (LED) 7 a week; Lagos (LOS) 7 a week; Lusaka (LUN) 7 a week; Lyon (LYS) 7 a week; Orlando (MCO) 7 a week; Muscat (MCT) 7 a week; Miami (MIA) 7 a week; Nice (NCE) 7 a week; Newcastle upon Tyne (NCL) 7 a week; Chicago (ORD) 7 a week; Oslo (OSL) 7 a week; Perth (PER) 7 a week; Prague (PRG) 7 a week; Seattle (SEA) 7 a week; San Francisco (SFO) 7 a week; Shenzhen (SZX) 7 a week; Taipei City (TPE) 7 a week; Thiruvananthapuram (TRV) 7 a week; Tunis (TUN) 7 a week; Venice (VCE) 7 a week; Warsaw (WAW) 7 a week; Montreal (YUL) 7 a week; Toronto (YYZ) 7 a week; Conakry (CKY) 5 a week; Hangzhou (HGH) 4 a week; Peshawar (PEW) 2 a week; Luanda (Ícolo e Bengo) (NBJ) 1 a week; Sialkot (SKT) 1 a week.
+From Bangkok (BKK): Dubai (DXB) 41 a week; Hong Kong (HKG) 7 a week; Da Nang (DAD) 4 a week; Siem Reap (SAI) 3 a week.
+From Accra (ACC): Dubai (DXB) 11 a week; Abidjan (ABJ) 7 a week.
+From Athens (ATH): Dubai (DXB) 7 a week; Newark (EWR) 7 a week.
+From Barcelona (BCN): Dubai (DXB) 21 a week; Mexico City (MEX) 7 a week.
+From Colombo (CMB): Dubai (DXB) 21 a week; Maldives (MLE) 7 a week.
+From Rio de Janeiro (GIG): Dubai (DXB) 7 a week; Buenos Aires (EZE) 7 a week.
+From Hong Kong (HKG): Dubai (DXB) 14 a week; Bangkok (BKK) 7 a week.
+From New York (JFK): Dubai (DXB) 14 a week; Milan (MXP) 7 a week.
+From Larnaca (LCA): Dubai (DXB) 7 a week; Malta (MLA) 7 a week.
+From Lusaka (LUN): Dubai (DXB) 7 a week; Harare (HRE) 7 a week.
+From Miami (MIA): Bogotá (BOG) 7 a week; Dubai (DXB) 7 a week.
+From Maldives (MLE): Dubai (DXB) 28 a week; Colombo (CMB) 7 a week.
+From Milan (MXP): Dubai (DXB) 21 a week; New York (JFK) 7 a week.
+From Seychelles (SEZ): Dubai (DXB) 14 a week; Antananarivo (TNR) 6 a week.
+From Sydney (SYD): Dubai (DXB) 21 a week; Christchurch (CHC) 7 a week.
+From Abidjan (ABJ): Accra (ACC) 7 a week.
+From Addis Ababa (ADD): Dubai (DXB) 7 a week.
+From Adelaide (ADL): Dubai (DXB) 7 a week.
+From Auckland (AKL): Dubai (DXB) 7 a week.
+From Ahmedabad (AMD): Dubai (DXB) 9 a week.
+From Amman (AMM): Dubai (DXB) 14 a week.
+From Amsterdam (AMS): Dubai (DXB) 21 a week.
+From Stockholm (ARN): Dubai (DXB) 7 a week.
+From Bahrain (BAH): Dubai (DXB) 22 a week.
+From Beirut (BEY): Dubai (DXB) 14 a week.
+From Birmingham (BHX): Dubai (DXB) 14 a week.
+From Bologna (BLQ): Dubai (DXB) 7 a week.
+From Bengaluru (BLR): Dubai (DXB) 21 a week.
+From Brisbane (BNE): Dubai (DXB) 14 a week.
+From Bogotá (BOG): Miami (MIA) 7 a week.
+From Mumbai (BOM): Dubai (DXB) 35 a week.
+From Boston (BOS): Dubai (DXB) 7 a week.
+From Brussels (BRU): Dubai (DXB) 14 a week.
+From Budapest (BUD): Dubai (DXB) 7 a week.
+From Cairo (CAI): Dubai (DXB) 35 a week.
+From Guangzhou (CAN): Dubai (DXB) 7 a week.
+From Kolkata (CCU): Dubai (DXB) 12 a week.
+From Paris (CDG): Dubai (DXB) 21 a week.
+From Jakarta (CGK): Dubai (DXB) 14 a week.
+From Christchurch (CHC): Sydney (SYD) 7 a week.
+From Conakry (CKY): Dakar (DSS) 5 a week.
+From Casablanca (CMN): Dubai (DXB) 7 a week.
+From Kochi (COK): Dubai (DXB) 14 a week.
+From Copenhagen (CPH): Dubai (DXB) 7 a week.
+From Cape Town (CPT): Dubai (DXB) 21 a week.
+From Angeles (CRK): Dubai (DXB) 7 a week.
+From Dhaka (DAC): Dubai (DXB) 21 a week.
+From Da Nang (DAD): Bangkok (BKK) 4 a week.
+From Dar es Salaam (DAR): Dubai (DXB) 7 a week.
+From New Delhi (DEL): Dubai (DXB) 28 a week.
+From Dallas (DFW): Dubai (DXB) 7 a week.
+From Moscow (DME): Dubai (DXB) 21 a week.
+From Dammam (DMM): Dubai (DXB) 22 a week, from Jan 1, 2027.
+From Bali (DPS): Dubai (DXB) 14 a week.
+From Dakar (DSS): Dubai (DXB) 5 a week.
+From Dublin (DUB): Dubai (DXB) 21 a week.
+From Durban (DUR): Dubai (DXB) 10 a week.
+From Düsseldorf (DUS): Dubai (DXB) 14 a week.
+From Entebbe (EBB): Dubai (DXB) 7 a week.
+From Edinburgh (EDI): Dubai (DXB) 7 a week.
+From Newark (EWR): Athens (ATH) 7 a week.
+From Buenos Aires (EZE): Rio de Janeiro (GIG) 7 a week.
+From Rome (FCO): Dubai (DXB) 14 a week.
+From Frankfurt am Main (FRA): Dubai (DXB) 21 a week.
+From Glasgow (GLA): Dubai (DXB) 7 a week.
+From São Paulo (GRU): Dubai (DXB) 7 a week.
+From Geneva (GVA): Dubai (DXB) 14 a week.
+From Hamburg (HAM): Dubai (DXB) 14 a week.
+From Hanoi (HAN): Dubai (DXB) 14 a week.
+From Helsinki (HEL): Dubai (DXB) 7 a week.
+From Hangzhou (HGH): Dubai (DXB) 4 a week.
+From Phuket (HKT): Dubai (DXB) 21 a week.
+From Tokyo (HND): Dubai (DXB) 7 a week.
+From Harare (HRE): Lusaka (LUN) 7 a week.
+From Hyderabad (HYD): Dubai (DXB) 21 a week.
+From Washington (IAD): Dubai (DXB) 7 a week.
+From Houston (IAH): Dubai (DXB) 7 a week.
+From Seoul (ICN): Dubai (DXB) 10 a week.
+From Islamabad (ISB): Dubai (DXB) 10 a week.
+From Istanbul (IST): Dubai (DXB) 21 a week.
+From Jeddah (JED): Dubai (DXB) 21 a week.
+From Johannesburg (JNB): Dubai (DXB) 28 a week.
+From Karachi (KHI): Dubai (DXB) 21 a week.
+From Osaka (KIX): Dubai (DXB) 7 a week.
+From Kuala Lumpur (KUL): Dubai (DXB) 17 a week.
+From Kuwait City (KWI): Dubai (DXB) 14 a week.
+From Los Angeles (LAX): Dubai (DXB) 7 a week.
+From Saint Petersburg (LED): Dubai (DXB) 7 a week.
+From London (LGW): Dubai (DXB) 28 a week.
+From Lahore (LHE): Dubai (DXB) 10 a week.
+From London (LHR): Dubai (DXB) 44 a week.
+From Lisbon (LIS): Dubai (DXB) 14 a week.
+From Lyon (LYS): Dubai (DXB) 7 a week.
+From Chennai (MAA): Dubai (DXB) 21 a week.
+From Madrid (MAD): Dubai (DXB) 14 a week.
+From Manchester (MAN): Dubai (DXB) 21 a week.
+From Orlando (MCO): Dubai (DXB) 7 a week.
+From Muscat (MCT): Dubai (DXB) 7 a week.
+From Madinah (MED): Dubai (DXB) 14 a week.
+From Melbourne (MEL): Dubai (DXB) 14 a week.
+From Mexico City (MEX): Barcelona (BCN) 7 a week.
+From Malta (MLA): Larnaca (LCA) 7 a week.
+From Manila (MNL): Dubai (DXB) 25 a week.
+From Mauritius (MRU): Dubai (DXB) 21 a week.
+From Munich (MUC): Dubai (DXB) 14 a week.
+From Nairobi (NBO): Dubai (DXB) 21 a week.
+From Nice (NCE): Dubai (DXB) 7 a week.
+From Newcastle upon Tyne (NCL): Dubai (DXB) 7 a week.
+From Tokyo (NRT): Dubai (DXB) 13 a week.
+From Chicago (ORD): Dubai (DXB) 7 a week.
+From Oslo (OSL): Dubai (DXB) 7 a week.
+From Beijing (PEK): Dubai (DXB) 13 a week.
+From Perth (PER): Dubai (DXB) 7 a week.
+From Peshawar (PEW): Dubai (DXB) 4 a week.
+From Prague (PRG): Dubai (DXB) 7 a week.
+From Shanghai (PVG): Dubai (DXB) 11 a week.
+From Riyadh (RUH): Dubai (DXB) 21 a week.
+From Siem Reap (SAI): Bangkok (BKK) 3 a week.
+From Seattle (SEA): Dubai (DXB) 7 a week.
+From San Francisco (SFO): Dubai (DXB) 7 a week.
+From Ho Chi Minh City (SGN): Dubai (DXB) 14 a week.
+From Singapore (SIN): Dubai (DXB) 28 a week.
+From Sialkot (SKT): Dubai (DXB) 4 a week.
+From London (STN): Dubai (DXB) 14 a week.
+From Shenzhen (SZX): Dubai (DXB) 7 a week.
+From Antananarivo (TNR): Seychelles (SEZ) 6 a week.
+From Taipei City (TPE): Dubai (DXB) 7 a week.
+From Thiruvananthapuram (TRV): Dubai (DXB) 7 a week.
+From Tunis (TUN): Dubai (DXB) 7 a week.
+From Venice (VCE): Dubai (DXB) 7 a week.
+From Vienna (VIE): Dubai (DXB) 14 a week.
+From Warsaw (WAW): Dubai (DXB) 7 a week.
+From Montreal (YUL): Dubai (DXB) 7 a week.
+From Toronto (YYZ): Dubai (DXB) 7 a week.
+From Zürich (ZRH): Dubai (DXB) 14 a week.

@@ -1,0 +1,169 @@
+KLM (KL) nonstop routes: 323 from 163 airports.
+
+From Amsterdam (AMS): London (LHR) 53 a week; Copenhagen (CPH) 42 a week; Geneva (GVA) 42 a week; London (LCY) 42 a week; Billund (BLL) 41 a week; Paris (CDG) 40 a week; Zürich (ZRH) 40 a week; Stockholm (ARN) 39 a week; Berlin (BER) 39 a week; Düsseldorf (DUS) 35 a week; Milan (LIN) 35 a week; Hamburg (HAM) 34 a week; Munich (MUC) 34 a week; Oslo (OSL) 34 a week; Prague (PRG) 34 a week; Madrid (MAD) 33 a week; Manchester (MAN) 33 a week; Aberdeen (ABZ) 30 a week; Barcelona (BCN) 28 a week; Bergen (BGO) 28 a week; Birmingham (BHX) 28 a week; Dublin (DUB) 28 a week; Gothenburg (GOT) 28 a week; Aalborg (AAL) 27 a week; Frankfurt am Main (FRA) 27 a week; Gdańsk (GDN) 27 a week; Kraków (KRK) 27 a week; Luxembourg (LUX) 27 a week; Newcastle upon Tyne (NCL) 27 a week; Nuremberg (NUE) 27 a week; Stuttgart (STR) 27 a week; Brussels (BRU) 26 a week; Rome (FCO) 26 a week; Lyon (LYS) 26 a week; Stavanger (SVG) 26 a week; Basel (BSL) 25 a week; Glasgow (GLA) 22 a week; Florence (FLR) 21 a week; Helsinki (HEL) 21 a week; Lisbon (LIS) 21 a week; Marseille (MRS) 21 a week; Nantes (NTE) 21 a week; Porto (OPO) 21 a week; Bucharest (OTP) 21 a week; Toulouse (TLS) 21 a week; Venice (VCE) 21 a week; Warsaw (WAW) 21 a week; Bologna (BLQ) 20 a week; Bordeaux (BOD) 20 a week; Bremen (BRE) 20 a week; Bristol (BRS) 20 a week; Budapest (BUD) 20 a week; Hanover (HAJ) 20 a week; Kirmington (HUY) 20 a week; Nice (NCE) 20 a week; Norwich (NWI) 20 a week; Vienna (VIE) 20 a week; Leeds (LBA) 19 a week; Edinburgh (EDI) 15 a week; Athens (ATH) 14 a week; Cardiff (CWL) 14 a week; Dubrovnik (DBV) 14 a week, from Mar 28, 2027; New York (JFK) 14 a week; Linköping (LPI) 14 a week; Cork (ORK) 14 a week; Poznań (POZ) 14 a week; Southampton (SOU) 14 a week; Wrocław (WRO) 14 a week; Zagreb (ZAG) 14 a week; Atlanta (ATL) 13 a week; Belgrade (BEG) 13 a week; Belfast (BHD) 13 a week; Bilbao (BIO) 13 a week; Trondheim (TRD) 13 a week; València (VLC) 13 a week; Kristiansand (KRS) 12 a week; Durham (MME) 12 a week; Turin (TRN) 12 a week; Cape Town (CPT) 11 a week; Toronto (YYZ) 11 a week; Curaçao (CUR) 10 a week; New Delhi (DEL) 10 a week; Panama City (PTY) 10 a week; São Paulo (GRU) 9 a week; Bangkok (BKK) 8 a week; Accra (ACC) 7 a week; Ålesund (AES) 7 a week; Aruba (AUA) 7 a week; Bengaluru (BLR) 7 a week; Bogotá (BOG) 7 a week; Cagliari (CAG) 7 a week, from Mar 28, 2027; Exeter (EXT) 7 a week; Buenos Aires (EZE) 7 a week; Rio de Janeiro (GIG) 7 a week; Genoa (GOA) 7 a week; Inverness (INV) 7 a week; Istanbul (IST) 7 a week; Johannesburg (JNB) 7 a week; Los Angeles (LAX) 7 a week; Lima (LIM) 7 a week; Ljubljana (LJU) 7 a week; Lagos (LOS) 7 a week; Mexico City (MEX) 7 a week; Montpellier (MPL) 7 a week; Nairobi (NBO) 7 a week; Tokyo (NRT) 7 a week; Paramaribo (PBM) 7 a week; Rennes (RNS) 7 a week; San Francisco (SFO) 7 a week; Calgary (YYC) 7 a week; Mumbai (BOM) 6 a week; Kuala Lumpur (KUL) 6 a week; Shanghai (PVG) 6 a week; Singapore (SIN) 6 a week; Houston (IAH) 5 a week; Seoul (ICN) 5 a week; Mount Kilimanjaro (JRO) 5 a week; Beijing (PEK) 5 a week; Rovaniemi (RVN) 5 a week, until Mar 27, 2027; San José (SJO) 5 a week; St. Maarten (SXM) 5 a week; Quito (UIO) 5 a week; Edmonton (YEG) 5 a week; Washington (IAD) 4 a week; Miami (MIA) 4 a week; Chicago (ORD) 4 a week; Portland (PDX) 4 a week; Taipei City (TPE) 4 a week; Málaga (AGP) 3 a week; Austin (AUS) 3 a week; Boston (BOS) 3 a week; Cancún (CUN) 3 a week, until Mar 27, 2027; Dammam (DMM) 3 a week, from Jan 11, 2027; Georgetown (GEO) 3 a week, until Mar 27, 2027; Hyderabad (HYD) 3 a week; Kigali (KGL) 3 a week; Osaka (KIX) 3 a week; Las Vegas (LAS) 3 a week; San Diego (SAN) 3 a week; Montreal (YUL) 3 a week; Vancouver (YVR) 3 a week; Alicante (ALC) 2 a week; Biarritz (BIQ) 2 a week, from Apr 17, 2027; Hong Kong (HKG) 2 a week; Kittilä (KTT) 2 a week; Naples (NAP) 2 a week, until Jan 3, 2027, then again from Feb 20, 2027; Santiago de Compostela (SCQ) 2 a week, from Mar 28, 2027; Split (SPU) 2 a week; Zanzibar (ZNZ) 2 a week, until Mar 25, 2027; Catania (CTA) 1 a week; Aviles (OVD) 1 a week, from Mar 28, 2027; Shannon (SNN) 1 a week, from Mar 28, 2027; Tel Aviv-Yafo (TLV) 1 a week; Dubai (DXB) from Mar 28, 2027; Ibiza (IBZ) from Apr 3, 2027; Milan (MXP) from Mar 28, 2027; Riyadh (RUH) from Jan 12, 2027; Sofia (SOF) from Mar 28, 2027.
+From Buenos Aires (EZE): Santiago (SCL) 7 a week; Amsterdam (AMS) 6 a week.
+From Kuala Lumpur (KUL): Amsterdam (AMS) 5 a week; Jakarta (CGK) 5 a week.
+From Singapore (SIN): Amsterdam (AMS) 6 a week; Bali (DPS) 6 a week.
+From Aalborg (AAL): Amsterdam (AMS) 27 a week.
+From Aberdeen (ABZ): Amsterdam (AMS) 31 a week.
+From Accra (ACC): Amsterdam (AMS) 7 a week.
+From Ålesund (AES): Amsterdam (AMS) 6 a week.
+From Málaga (AGP): Amsterdam (AMS) 3 a week.
+From Alicante (ALC): Amsterdam (AMS) 2 a week.
+From Stockholm (ARN): Amsterdam (AMS) 39 a week.
+From Athens (ATH): Amsterdam (AMS) 19 a week.
+From Atlanta (ATL): Amsterdam (AMS) 13 a week.
+From Austin (AUS): Amsterdam (AMS) 3 a week.
+From Barcelona (BCN): Amsterdam (AMS) 28 a week.
+From Belgrade (BEG): Amsterdam (AMS) 14 a week.
+From Berlin (BER): Amsterdam (AMS) 41 a week.
+From Barbados (BGI): Amsterdam (AMS) 3 a week, until Mar 27, 2027.
+From Bergen (BGO): Amsterdam (AMS) 28 a week.
+From Belfast (BHD): Amsterdam (AMS) 13 a week.
+From Birmingham (BHX): Amsterdam (AMS) 28 a week.
+From Bilbao (BIO): Amsterdam (AMS) 13 a week.
+From Biarritz (BIQ): Amsterdam (AMS) 2 a week, from Apr 17, 2027.
+From Bangkok (BKK): Amsterdam (AMS) 10 a week.
+From Billund (BLL): Amsterdam (AMS) 41 a week.
+From Bologna (BLQ): Amsterdam (AMS) 20 a week.
+From Bengaluru (BLR): Amsterdam (AMS) 7 a week.
+From Bordeaux (BOD): Amsterdam (AMS) 20 a week.
+From Mumbai (BOM): Amsterdam (AMS) 6 a week.
+From Bonaire (BON): Amsterdam (AMS) 6 a week.
+From Boston (BOS): Amsterdam (AMS) 3 a week.
+From Bremen (BRE): Amsterdam (AMS) 20 a week.
+From Bristol (BRS): Amsterdam (AMS) 20 a week.
+From Brussels (BRU): Amsterdam (AMS) 26 a week.
+From Basel (BSL): Amsterdam (AMS) 25 a week.
+From Budapest (BUD): Amsterdam (AMS) 20 a week.
+From Cagliari (CAG): Amsterdam (AMS) 7 a week, from Mar 28, 2027.
+From Paris (CDG): Amsterdam (AMS) 40 a week.
+From Jakarta (CGK): Kuala Lumpur (KUL) 5 a week.
+From Copenhagen (CPH): Amsterdam (AMS) 42 a week.
+From Cape Town (CPT): Amsterdam (AMS) 11 a week.
+From Catania (CTA): Amsterdam (AMS) 1 a week.
+From Cartagena (CTG): Amsterdam (AMS) 7 a week, from Jan 1, 2027.
+From Cancún (CUN): Amsterdam (AMS) 3 a week, until Mar 27, 2027.
+From Curaçao (CUR): Amsterdam (AMS) 10 a week.
+From Cardiff (CWL): Amsterdam (AMS) 14 a week.
+From Dar es Salaam (DAR): Amsterdam (AMS) 8 a week.
+From Dubrovnik (DBV): Amsterdam (AMS) 14 a week, from Mar 28, 2027.
+From New Delhi (DEL): Amsterdam (AMS) 11 a week.
+From Dammam (DMM): Amsterdam (AMS) 3 a week, from Jan 13, 2027.
+From Bali (DPS): Singapore (SIN) 7 a week.
+From Dublin (DUB): Amsterdam (AMS) 28 a week.
+From Düsseldorf (DUS): Amsterdam (AMS) 35 a week.
+From Dubai (DXB): Amsterdam (AMS) from Mar 29, 2027.
+From Entebbe (EBB): Amsterdam (AMS) 3 a week, from Feb 2, 2027.
+From Edinburgh (EDI): Amsterdam (AMS) 35 a week.
+From Exeter (EXT): Amsterdam (AMS) 7 a week.
+From Rome (FCO): Amsterdam (AMS) 26 a week.
+From Florence (FLR): Amsterdam (AMS) 21 a week.
+From Frankfurt am Main (FRA): Amsterdam (AMS) 28 a week.
+From Gdańsk (GDN): Amsterdam (AMS) 27 a week.
+From Georgetown (GEO): Amsterdam (AMS) 1 a week, from Mar 29, 2027.
+From Rio de Janeiro (GIG): Amsterdam (AMS) 7 a week.
+From Glasgow (GLA): Amsterdam (AMS) 22 a week.
+From Genoa (GOA): Amsterdam (AMS) 7 a week.
+From Gothenburg (GOT): Amsterdam (AMS) 28 a week.
+From São Paulo (GRU): Amsterdam (AMS) 9 a week.
+From Geneva (GVA): Amsterdam (AMS) 42 a week.
+From Guayaquil (GYE): Amsterdam (AMS) 4 a week.
+From Hanover (HAJ): Amsterdam (AMS) 20 a week.
+From Hamburg (HAM): Amsterdam (AMS) 35 a week.
+From Helsinki (HEL): Amsterdam (AMS) 21 a week.
+From Hong Kong (HKG): Amsterdam (AMS) 3 a week.
+From Kirmington (HUY): Amsterdam (AMS) 20 a week.
+From Hyderabad (HYD): Amsterdam (AMS) 3 a week.
+From Washington (IAD): Amsterdam (AMS) 4 a week.
+From Houston (IAH): Amsterdam (AMS) 5 a week.
+From Ibiza (IBZ): Amsterdam (AMS) from Apr 3, 2027.
+From Seoul (ICN): Amsterdam (AMS) 5 a week.
+From Inverness (INV): Amsterdam (AMS) 6 a week.
+From Istanbul (IST): Amsterdam (AMS) 7 a week.
+From New York (JFK): Amsterdam (AMS) 14 a week.
+From Johannesburg (JNB): Amsterdam (AMS) 7 a week.
+From Kigali (KGL): Amsterdam (AMS) 3 a week.
+From Osaka (KIX): Amsterdam (AMS) 3 a week.
+From Kraków (KRK): Amsterdam (AMS) 27 a week.
+From Kristiansand (KRS): Amsterdam (AMS) 12 a week.
+From Kittilä (KTT): Amsterdam (AMS) 2 a week, until Mar 22, 2027.
+From Las Vegas (LAS): Amsterdam (AMS) 3 a week.
+From Los Angeles (LAX): Amsterdam (AMS) 7 a week.
+From Leeds (LBA): Amsterdam (AMS) 20 a week.
+From London (LCY): Amsterdam (AMS) 46 a week.
+From London (LHR): Amsterdam (AMS) 53 a week.
+From Lima (LIM): Amsterdam (AMS) 7 a week.
+From Milan (LIN): Amsterdam (AMS) 35 a week.
+From Lisbon (LIS): Amsterdam (AMS) 21 a week.
+From Ljubljana (LJU): Amsterdam (AMS) 7 a week.
+From Lagos (LOS): Amsterdam (AMS) 7 a week.
+From Linköping (LPI): Amsterdam (AMS) 14 a week.
+From Luxembourg (LUX): Amsterdam (AMS) 27 a week.
+From Lyon (LYS): Amsterdam (AMS) 26 a week.
+From Madrid (MAD): Amsterdam (AMS) 33 a week.
+From Manchester (MAN): Amsterdam (AMS) 34 a week.
+From Mexico City (MEX): Amsterdam (AMS) 7 a week.
+From Miami (MIA): Amsterdam (AMS) 4 a week.
+From Durham (MME): Amsterdam (AMS) 13 a week.
+From Montpellier (MPL): Amsterdam (AMS) 7 a week.
+From Marseille (MRS): Amsterdam (AMS) 21 a week.
+From Munich (MUC): Amsterdam (AMS) 34 a week.
+From Milan (MXP): Amsterdam (AMS) from Mar 28, 2027.
+From Naples (NAP): Amsterdam (AMS) 2 a week, until Jan 3, 2027, then again from Feb 20, 2027.
+From Nairobi (NBO): Amsterdam (AMS) 7 a week.
+From Nice (NCE): Amsterdam (AMS) 20 a week.
+From Newcastle upon Tyne (NCL): Amsterdam (AMS) 27 a week.
+From Tokyo (NRT): Amsterdam (AMS) 7 a week.
+From Nantes (NTE): Amsterdam (AMS) 21 a week.
+From Nuremberg (NUE): Amsterdam (AMS) 28 a week.
+From Norwich (NWI): Amsterdam (AMS) 20 a week.
+From Porto (OPO): Amsterdam (AMS) 21 a week.
+From Chicago (ORD): Amsterdam (AMS) 4 a week.
+From Cork (ORK): Amsterdam (AMS) 14 a week.
+From Oslo (OSL): Amsterdam (AMS) 34 a week.
+From Bucharest (OTP): Amsterdam (AMS) 21 a week.
+From Aviles (OVD): Amsterdam (AMS) 1 a week, from Mar 28, 2027.
+From Paramaribo (PBM): Amsterdam (AMS) 7 a week.
+From Portland (PDX): Amsterdam (AMS) 4 a week.
+From Beijing (PEK): Amsterdam (AMS) 5 a week.
+From Trinidad (POS): Amsterdam (AMS) 5 a week.
+From Poznań (POZ): Amsterdam (AMS) 15 a week.
+From Prague (PRG): Amsterdam (AMS) 34 a week.
+From Panama City (PTY): Amsterdam (AMS) 10 a week.
+From Shanghai (PVG): Amsterdam (AMS) 6 a week.
+From Rennes (RNS): Amsterdam (AMS) 7 a week.
+From Riyadh (RUH): Amsterdam (AMS) 3 a week, from Jan 12, 2027.
+From Rovaniemi (RVN): Amsterdam (AMS) 5 a week, until Mar 27, 2027.
+From San Diego (SAN): Amsterdam (AMS) 3 a week.
+From Santiago (SCL): Buenos Aires (EZE) 7 a week.
+From Santiago de Compostela (SCQ): Amsterdam (AMS) 2 a week, from Mar 28, 2027.
+From San Francisco (SFO): Amsterdam (AMS) 7 a week.
+From San José (SJO): Amsterdam (AMS) 5 a week.
+From Shannon (SNN): Amsterdam (AMS) 2 a week, from Mar 28, 2027.
+From Sofia (SOF): Amsterdam (AMS) from Mar 28, 2027.
+From Southampton (SOU): Amsterdam (AMS) 14 a week.
+From Split (SPU): Amsterdam (AMS) 2 a week.
+From Stuttgart (STR): Amsterdam (AMS) 27 a week.
+From Stavanger (SVG): Amsterdam (AMS) 26 a week.
+From Toulouse (TLS): Amsterdam (AMS) 21 a week.
+From Tel Aviv-Yafo (TLV): Amsterdam (AMS) 1 a week.
+From Taipei City (TPE): Amsterdam (AMS) 4 a week.
+From Trondheim (TRD): Amsterdam (AMS) 12 a week.
+From Turin (TRN): Amsterdam (AMS) 13 a week.
+From Venice (VCE): Amsterdam (AMS) 21 a week.
+From Vienna (VIE): Amsterdam (AMS) 20 a week.
+From València (VLC): Amsterdam (AMS) 13 a week.
+From Warsaw (WAW): Amsterdam (AMS) 21 a week.
+From Wrocław (WRO): Amsterdam (AMS) 14 a week.
+From Edmonton (YEG): Amsterdam (AMS) 5 a week.
+From Montreal (YUL): Amsterdam (AMS) 3 a week.
+From Vancouver (YVR): Amsterdam (AMS) 3 a week.
+From Calgary (YYC): Amsterdam (AMS) 7 a week.
+From Toronto (YYZ): Amsterdam (AMS) 11 a week.
+From Zagreb (ZAG): Amsterdam (AMS) 14 a week.
+From Zürich (ZRH): Amsterdam (AMS) 41 a week.
+
+Schedules checked between Dec 7, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/klm?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

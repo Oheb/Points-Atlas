@@ -1,0 +1,105 @@
+Qantas (QF) nonstop routes: 353 from 99 airports.
+
+From Sydney (SYD): Melbourne (MEL) 159 a week; Brisbane (BNE) 101 a week; Canberra (CBR) 88 a week; Adelaide (ADL) 53 a week; Auckland (AKL) 50 a week; Perth (PER) 49 a week; Gold Coast (OOL) 34 a week; Coffs Harbour (CFS) 25 a week; Port Macquarie (PQQ) 25 a week; Hobart (HBA) 24 a week; Christchurch (CHC) 21 a week; Tamworth (TMW) 21 a week; Dubbo (DBO) 20 a week; Maroochydore (MCY) 20 a week; Wagga Wagga (WGA) 20 a week; Albury (ABX) 19 a week; Wellington (WLG) 19 a week; Singapore (SIN) 17 a week; Cairns (CNS) 16 a week; Orange (OAG) 16 a week; Queenstown (ZQN) 16 a week; Armidale (ARM) 14 a week; Tokyo (HND) 14 a week; Ballina (BNK) 10 a week; Hamilton Island (HTI) 10 a week; Alice Springs (ASP) 7 a week; Bangkok (BKK) 7 a week; Jakarta (CGK) 7 a week; Dallas (DFW) 7 a week; Bali (DPS) 7 a week; Darwin (DRW) 7 a week; Hong Kong (HKG) 7 a week; Honolulu (HNL) 7 a week; Launceston (LST) 7 a week; Manila (MNL) 7 a week; Moree (MRZ) 7 a week; Fiji (NAN) 7 a week; Townsville City (TSV) 7 a week; Bengaluru (BLR) 6 a week; Griffith (GFF) 6 a week; Los Angeles (LAX) 6 a week; Mildura (MQL) 6 a week; Broken Hill (BHQ) 5 a week; Bendigo (BXG) 5 a week; Sapporo (CTS) 5 a week; Johannesburg (JNB) 5 a week; Santiago (SCL) 5 a week; Vancouver (YVR) 5 a week; Merimbula (MIM) 4 a week; New Caledonia (NOU) 4 a week; Toowoomba (WTB) 4 a week; Uluru (AYQ) 3 a week; Las Vegas (LAS) 3 a week, from Dec 29, 2026 to Mar 12, 2027; San Francisco (SFO) 3 a week; Tonga (TBU) 3 a week; Norfolk Island (NLK) 2 a week; Broome (BME) 1 a week, from May 15, 2027; Port Moresby (POM) 1 a week, until Dec 21, 2026, then again from Jan 4, 2027.
+From Brisbane (BNE): Sydney (SYD) 100 a week; Melbourne (MEL) 89 a week; Perth (PER) 36 a week; Cairns (CNS) 34 a week; Rockhampton City (ROK) 34 a week; Canberra (CBR) 30 a week; Mackay (MKY) 30 a week; Townsville City (TSV) 27 a week; Adelaide (ADL) 26 a week; Emerald (EMD) 22 a week; Gladstone Central (GLT) 22 a week; Bundaberg (BDB) 21 a week; Auckland (AKL) 19 a week; Newcastle (NTL) 19 a week; Christchurch (CHC) 14 a week; Moranbah (MOV) 14 a week; Hervey Bay (HVB) 13 a week; Mount Isa City (ISA) 13 a week; Hamilton Island (HTI) 8 a week; Albury (ABX) 7 a week; Darwin (DRW) 7 a week; Hobart (HBA) 7 a week; Los Angeles (LAX) 7 a week; Manila (MNL) 7 a week; Tokyo (NRT) 7 a week; Port Moresby (POM) 7 a week; Singapore (SIN) 7 a week; Wellington (WLG) 7 a week; Queenstown (ZQN) 7 a week; Miles (WLE) 6 a week; Port Macquarie (PQQ) 5 a week; Wagga Wagga (WGA) 5 a week; Honiara (HIR) 4 a week; Launceston (LST) 4 a week, until Jan 23, 2027; New Caledonia (NOU) 4 a week; Samoa (APW) 3 a week, until Feb 5, 2027, then again from Mar 29, 2027; Alice Springs (ASP) 3 a week; Barcaldine (BCI) 3 a week, from Jan 2, 2027; Blackall (BKQ) 3 a week; Norfolk Island (NLK) 3 a week; Vanuatu (VLI) 3 a week; Palau (ROR) 2 a week; Longreach (LRE) 1 a week.
+From Melbourne (MEL): Sydney (SYD) 130 a week; Brisbane (BNE) 89 a week; Perth (PER) 53 a week; Adelaide (ADL) 49 a week; Canberra (CBR) 39 a week; Auckland (AKL) 37 a week; Hobart (HBA) 27 a week; Launceston (LST) 26 a week; Devonport (DPO) 23 a week; Mildura (MQL) 18 a week; Gold Coast (OOL) 18 a week; Christchurch (CHC) 14 a week; Maroochydore (MCY) 14 a week; Singapore (SIN) 14 a week; Newcastle (NTL) 12 a week; Tokyo (NRT) 11 a week; Wellington (WLG) 11 a week; Cairns (CNS) 9 a week; Burnie (BWT) 7 a week; Darwin (DRW) 7 a week; Hong Kong (HKG) 7 a week; Los Angeles (LAX) 7 a week; Queenstown (ZQN) 7 a week; Bali (DPS) 6 a week; Coffs Harbour (CFS) 5 a week; Jakarta (CGK) 3 a week; New Delhi (DEL) 3 a week, until Mar 27, 2027; Dallas (DFW) 3 a week; Hamilton Island (HTI) 3 a week, until Jan 27, 2027, then again from Mar 26, 2027; Townsville City (TSV) 3 a week; Broome (BME) 1 a week, from Mar 28, 2027.
+From Perth (PER): Melbourne (MEL) 53 a week; Sydney (SYD) 52 a week; Karratha (KTA) 47 a week; Brisbane (BNE) 36 a week; Port Hedland (PHE) 34 a week; Newman (ZNE) 30 a week; Paraburdoo (PBO) 24 a week; Adelaide (ADL) 23 a week; Broome (BME) 18 a week; Kalgoorlie - Boulder (KGI) 18 a week; Singapore (SIN) 14 a week; Exmouth (LEA) 9 a week; Darwin (DRW) 8 a week; Geraldton (GET) 8 a week; Canberra (CBR) 7 a week; London (LHR) 7 a week, from Mar 28, 2027; Onslow (ONS) 4 a week; Auckland (AKL) 3 a week; Paris (CDG) 3 a week, from Mar 29, 2027; Rome (FCO) 3 a week, from May 4, 2027; Hobart (HBA) 3 a week, until Apr 25, 2027, then again from Sep 24, 2027; Johannesburg (JNB) 3 a week; Newcastle (NTL) 3 a week; Cocos (Keeling) Islands (CCK) 1 a week, from Dec 25, 2026; Christmas Island (XCH) 1 a week, until Dec 21, 2026, then again from Jan 4, 2027.
+From Adelaide (ADL): Sydney (SYD) 53 a week; Melbourne (MEL) 49 a week; Brisbane (BNE) 26 a week; Perth (PER) 23 a week; Port Lincoln (PLO) 20 a week; Canberra (CBR) 14 a week; Kingscote (KGC) 11 a week; Whyalla (WYA) 8 a week; Alice Springs (ASP) 7 a week; Newcastle (NTL) 6 a week; Auckland (AKL) 5 a week; Darwin (DRW) 5 a week.
+From Auckland (AKL): Sydney (SYD) 50 a week; Melbourne (MEL) 37 a week; Brisbane (BNE) 19 a week; Adelaide (ADL) 5 a week, until Apr 26, 2027; Samoa (APW) 4 a week; New York (JFK) 4 a week; Gold Coast (OOL) 3 a week; Perth (PER) 3 a week.
+From Cairns (CNS): Brisbane (BNE) 34 a week; Townsville City (TSV) 22 a week; Sydney (SYD) 16 a week; Weipa Town (WEI) 15 a week; Horn Island (HID) 14 a week; Melbourne (MEL) 9 a week; Darwin (DRW) 7 a week; Uluru (AYQ) 5 a week.
+From Darwin (DRW): Perth (PER) 8 a week; Adelaide (ADL) 7 a week; Alice Springs (ASP) 7 a week; Brisbane (BNE) 7 a week; Cairns (CNS) 7 a week; Dili (DIL) 7 a week; Melbourne (MEL) 7 a week; Sydney (SYD) 7 a week.
+From Townsville City (TSV): Brisbane (BNE) 27 a week; Cairns (CNS) 22 a week; Mount Isa City (ISA) 8 a week; Mackay (MKY) 8 a week; Sydney (SYD) 7 a week; Cloncurry (CNJ) 4 a week; Melbourne (MEL) 3 a week.
+From Canberra (CBR): Sydney (SYD) 90 a week; Melbourne (MEL) 39 a week; Brisbane (BNE) 30 a week; Adelaide (ADL) 14 a week; Perth (PER) 7 a week; Hobart (HBA) 4 a week, until Mar 26, 2027.
+From Singapore (SIN): London (LHR) 14 a week; Melbourne (MEL) 14 a week; Sydney (SYD) 14 a week; Brisbane (BNE) 7 a week; Perth (PER) 7 a week; Paris (CDG) 3 a week, until Mar 26, 2027.
+From Hobart (HBA): Melbourne (MEL) 27 a week; Sydney (SYD) 24 a week; Brisbane (BNE) 7 a week; Canberra (CBR) 4 a week, until Mar 26, 2027; Perth (PER) 3 a week, until Apr 25, 2027, then again from Sep 24, 2027.
+From Alice Springs (ASP): Adelaide (ADL) 7 a week; Darwin (DRW) 7 a week; Sydney (SYD) 7 a week; Brisbane (BNE) 3 a week.
+From Newcastle (NTL): Brisbane (BNE) 19 a week; Melbourne (MEL) 12 a week; Adelaide (ADL) 6 a week; Perth (PER) 3 a week.
+From Gold Coast (OOL): Sydney (SYD) 34 a week; Melbourne (MEL) 18 a week; Albury (ABX) 3 a week, from Mar 26, 2027 to Apr 25, 2027; Auckland (AKL) 3 a week.
+From Albury (ABX): Sydney (SYD) 19 a week; Brisbane (BNE) 7 a week; Gold Coast (OOL) 3 a week, from Mar 26, 2027 to Apr 25, 2027.
+From Broome (BME): Perth (PER) 18 a week; Melbourne (MEL) 1 a week, from Mar 28, 2027; Sydney (SYD) 1 a week, from May 15, 2027.
+From Christchurch (CHC): Sydney (SYD) 21 a week; Brisbane (BNE) 14 a week; Melbourne (MEL) 14 a week.
+From Hamilton Island (HTI): Sydney (SYD) 10 a week; Brisbane (BNE) 8 a week; Melbourne (MEL) 3 a week, until Jan 27, 2027, then again from Mar 26, 2027.
+From Mount Isa City (ISA): Brisbane (BNE) 13 a week; Townsville City (TSV) 9 a week; Cloncurry (CNJ) 1 a week.
+From Los Angeles (LAX): Brisbane (BNE) 7 a week; Melbourne (MEL) 7 a week; Sydney (SYD) 6 a week.
+From Launceston (LST): Melbourne (MEL) 26 a week; Sydney (SYD) 7 a week; Brisbane (BNE) 4 a week, until Jan 23, 2027.
+From Mackay (MKY): Brisbane (BNE) 31 a week; Rockhampton City (ROK) 10 a week; Townsville City (TSV) 7 a week.
+From Wellington (WLG): Sydney (SYD) 19 a week; Melbourne (MEL) 11 a week; Brisbane (BNE) 7 a week.
+From Queenstown (ZQN): Sydney (SYD) 16 a week; Brisbane (BNE) 7 a week; Melbourne (MEL) 7 a week.
+From Samoa (APW): Brisbane (BNE) 1 a week; Auckland (AKL) from Aug 30, 2027.
+From Uluru (AYQ): Cairns (CNS) 5 a week; Sydney (SYD) 3 a week.
+From Cocos (Keeling) Islands (CCK): Perth (PER) 1 a week, from Jul 12, 2027; Christmas Island (XCH) 1 a week, from Jan 22, 2027.
+From Coffs Harbour (CFS): Sydney (SYD) 25 a week; Melbourne (MEL) 5 a week.
+From Jakarta (CGK): Sydney (SYD) 7 a week; Melbourne (MEL) 3 a week.
+From Cloncurry (CNJ): Mount Isa City (ISA) 2 a week; Townsville City (TSV) 2 a week.
+From Dallas (DFW): Sydney (SYD) 7 a week; Melbourne (MEL) 4 a week.
+From Bali (DPS): Sydney (SYD) 7 a week; Melbourne (MEL) 6 a week.
+From Hong Kong (HKG): Melbourne (MEL) 7 a week; Sydney (SYD) 7 a week.
+From Johannesburg (JNB): Sydney (SYD) 5 a week; Perth (PER) 3 a week.
+From London (LHR): Perth (PER) 7 a week; Singapore (SIN) 7 a week.
+From Maroochydore (MCY): Sydney (SYD) 20 a week; Melbourne (MEL) 14 a week.
+From Manila (MNL): Brisbane (BNE) 7 a week; Sydney (SYD) 7 a week.
+From Mildura (MQL): Melbourne (MEL) 18 a week; Sydney (SYD) 7 a week.
+From New Caledonia (NOU): Brisbane (BNE) 4 a week; Sydney (SYD) 4 a week.
+From Tokyo (NRT): Melbourne (MEL) 11 a week; Brisbane (BNE) 7 a week.
+From Port Moresby (POM): Brisbane (BNE) 7 a week; Sydney (SYD) 1 a week, until Dec 21, 2026, then again from Jan 4, 2027.
+From Port Macquarie (PQQ): Sydney (SYD) 25 a week; Brisbane (BNE) 5 a week.
+From Rockhampton City (ROK): Brisbane (BNE) 34 a week; Mackay (MKY) 10 a week.
+From Wagga Wagga (WGA): Sydney (SYD) 20 a week; Brisbane (BNE) 3 a week.
+From Armidale (ARM): Sydney (SYD) 14 a week.
+From Barcaldine (BCI): Longreach (LRE) 3 a week.
+From Bundaberg (BDB): Brisbane (BNE) 21 a week.
+From Broken Hill (BHQ): Sydney (SYD) 5 a week.
+From Bangkok (BKK): Sydney (SYD) 7 a week.
+From Blackall (BKQ): Longreach (LRE) 3 a week.
+From Bengaluru (BLR): Sydney (SYD) 6 a week, until Mar 27, 2027.
+From Ballina (BNK): Sydney (SYD) 10 a week.
+From Burnie (BWT): Melbourne (MEL) 7 a week.
+From Bendigo (BXG): Sydney (SYD) 5 a week.
+From Paris (CDG): Perth (PER) 3 a week.
+From Sapporo (CTS): Sydney (SYD) 5 a week, until Mar 27, 2027.
+From Dubbo (DBO): Sydney (SYD) 21 a week.
+From New Delhi (DEL): Melbourne (MEL) 3 a week, until Mar 27, 2027.
+From Devonport (DPO): Melbourne (MEL) 23 a week.
+From Emerald (EMD): Brisbane (BNE) 23 a week.
+From Rome (FCO): Perth (PER) 3 a week, from May 5, 2027.
+From Geraldton (GET): Perth (PER) 8 a week.
+From Griffith (GFF): Sydney (SYD) 6 a week.
+From Gladstone Central (GLT): Brisbane (BNE) 22 a week.
+From Horn Island (HID): Cairns (CNS) 14 a week.
+From Tokyo (HND): Sydney (SYD) 14 a week.
+From Honolulu (HNL): Sydney (SYD) 6 a week.
+From Hervey Bay (HVB): Brisbane (BNE) 13 a week.
+From New York (JFK): Auckland (AKL) 4 a week.
+From Kingscote (KGC): Adelaide (ADL) 10 a week.
+From Kalgoorlie - Boulder (KGI): Perth (PER) 18 a week.
+From Karratha (KTA): Perth (PER) 47 a week.
+From Las Vegas (LAS): Sydney (SYD) 3 a week, from Dec 29, 2026 to Mar 12, 2027.
+From Exmouth (LEA): Perth (PER) 9 a week.
+From Longreach (LRE): Brisbane (BNE) 7 a week.
+From Merimbula (MIM): Sydney (SYD) 4 a week.
+From Moranbah (MOV): Brisbane (BNE) 15 a week.
+From Moree (MRZ): Sydney (SYD) 7 a week.
+From Fiji (NAN): Sydney (SYD) 7 a week.
+From Norfolk Island (NLK): Brisbane (BNE) 2 a week, from Feb 27, 2027.
+From Orange (OAG): Sydney (SYD) 15 a week.
+From Onslow (ONS): Perth (PER) 5 a week.
+From Paraburdoo (PBO): Perth (PER) 25 a week.
+From Port Hedland (PHE): Perth (PER) 36 a week.
+From Port Lincoln (PLO): Adelaide (ADL) 20 a week.
+From Palau (ROR): Brisbane (BNE) 1 a week, from May 16, 2027.
+From Santiago (SCL): Sydney (SYD) 5 a week.
+From San Francisco (SFO): Sydney (SYD) 3 a week.
+From Tamworth (TMW): Sydney (SYD) 21 a week.
+From Vanuatu (VLI): Brisbane (BNE) 3 a week.
+From Weipa Town (WEI): Cairns (CNS) 15 a week.
+From Miles (WLE): Brisbane (BNE) 5 a week.
+From Sydney (WSI): Melbourne (MEL) from Mar 28, 2027.
+From Toowoomba (WTB): Sydney (SYD) 5 a week.
+From Whyalla (WYA): Adelaide (ADL) 8 a week.
+From Christmas Island (XCH): Cocos (Keeling) Islands (CCK) 1 a week, from Jan 18, 2027.
+From Vancouver (YVR): Sydney (SYD) 5 a week.
+From Newman (ZNE): Perth (PER) 31 a week.
+
+Schedules checked between Dec 2, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/qantas?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

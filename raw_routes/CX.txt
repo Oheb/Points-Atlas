@@ -1,0 +1,85 @@
+Cathay Pacific (CX) nonstop routes: 170 from 83 airports.
+
+From Hong Kong (HKG): Taipei City (TPE) 78 a week; Singapore (SIN) 56 a week; Bangkok (BKK) 53 a week; Beijing (PEK) 49 a week; Shanghai (PVG) 49 a week; Manila (MNL) 42 a week; Seoul (ICN) 35 a week; Osaka (KIX) 35 a week; London (LHR) 35 a week; Tokyo (NRT) 35 a week; Sydney (SYD) 28 a week; Kuala Lumpur (KUL) 27 a week; Hangzhou (HGH) 26 a week; Kaohsiung City (KHH) 24 a week; Guangzhou (CAN) 21 a week; Sapporo (CTS) 21 a week; New York (JFK) 21 a week; Los Angeles (LAX) 21 a week; Melbourne (MEL) 21 a week; Ho Chi Minh City (SGN) 21 a week; Jakarta (CGK) 18 a week; Fukuoka (FUK) 17 a week; Brisbane (BNE) 14 a week; Cebu (CEB) 14 a week; New Delhi (DEL) 14 a week; Bali (DPS) 14 a week; Fuzhou (FOC) 14 a week; Tokyo (HND) 14 a week; Nagoya (NGO) 14 a week; Perth (PER) 14 a week; Xiamen (XMN) 14 a week; Vancouver (YVR) 14 a week; Toronto (YYZ) 14 a week; Chengdu (CTU) 13 a week; Hanoi (HAN) 13 a week; Nanjing (NKG) 13 a week; San Francisco (SFO) 12 a week; Shanghai (SHA) 12 a week; Auckland (AKL) 11 a week; Phuket (HKT) 11 a week; Wuhan (WUH) 11 a week; Mumbai (BOM) 10 a week; Wenzhou (WNZ) 9 a week; Amsterdam (AMS) 7 a week; Bengaluru (BLR) 7 a week; Boston (BOS) 7 a week; Paris (CDG) 7 a week; Zhengzhou (CGO) 7 a week; Colombo (CMB) 7 a week; Changsha (CSX) 7 a week; Dallas (DFW) 7 a week; Frankfurt am Main (FRA) 7 a week; Hyderabad (HYD) 7 a week; Johannesburg (JNB) 7 a week; Kathmandu (KTM) 7 a week; Chennai (MAA) 7 a week; Madrid (MAD) 7 a week; Manchester (MAN) 7 a week; Milan (MXP) 7 a week; Chicago (ORD) 7 a week; Penang (PEN) 7 a week; Surabaya (SUB) 7 a week; Xi'An (XIY) 7 a week; Zürich (ZRH) 7 a week; Chongqing (CKG) 6 a week; Haikou (HAK) 6 a week; Ningbo (NGB) 6 a week; Qingdao (TAO) 6 a week; Adelaide (ADL) 5 a week, until Mar 25, 2027; Christchurch (CHC) 5 a week, until Mar 26, 2027; Seattle (SEA) 5 a week; Barcelona (BCN) 4 a week, from Mar 29, 2027; Brussels (BRU) 4 a week; Dhaka (DAC) 4 a week; Rome (FCO) 4 a week, from Mar 29, 2027; Munich (MUC) 4 a week; Riyadh (RUH) 4 a week, from Mar 29, 2027; Almaty (ALA) 3 a week, from Jan 9, 2027; Ürümqi (URC) 3 a week; Dubai (DXB) from Mar 28, 2027; Harbin (HRB) from Jan 8, 2027 to Mar 26, 2027; Phnom Penh (Boeng Khyang) (KTI) resumes Jan 6, 2027.
+From Taipei City (TPE): Hong Kong (HKG) 78 a week; Osaka (KIX) 7 a week; Nagoya (NGO) 7 a week; Tokyo (NRT) 7 a week.
+From Osaka (KIX): Hong Kong (HKG) 35 a week; Taipei City (TPE) 7 a week.
+From Nagoya (NGO): Hong Kong (HKG) 14 a week; Taipei City (TPE) 7 a week.
+From Tokyo (NRT): Hong Kong (HKG) 35 a week; Taipei City (TPE) 7 a week.
+From Adelaide (ADL): Hong Kong (HKG) 5 a week, until Mar 26, 2027.
+From Auckland (AKL): Hong Kong (HKG) 11 a week.
+From Almaty (ALA): Hong Kong (HKG) 3 a week, from Jan 9, 2027.
+From Amsterdam (AMS): Hong Kong (HKG) 7 a week.
+From Barcelona (BCN): Hong Kong (HKG) 4 a week, from Mar 29, 2027.
+From Bangkok (BKK): Hong Kong (HKG) 50 a week.
+From Bengaluru (BLR): Hong Kong (HKG) 7 a week.
+From Brisbane (BNE): Hong Kong (HKG) 14 a week.
+From Mumbai (BOM): Hong Kong (HKG) 10 a week.
+From Boston (BOS): Hong Kong (HKG) 7 a week.
+From Brussels (BRU): Hong Kong (HKG) 4 a week.
+From Guangzhou (CAN): Hong Kong (HKG) 21 a week.
+From Paris (CDG): Hong Kong (HKG) 7 a week.
+From Cebu (CEB): Hong Kong (HKG) 14 a week.
+From Jakarta (CGK): Hong Kong (HKG) 21 a week.
+From Zhengzhou (CGO): Hong Kong (HKG) 7 a week.
+From Christchurch (CHC): Hong Kong (HKG) 5 a week, until Mar 27, 2027.
+From Chongqing (CKG): Hong Kong (HKG) 6 a week.
+From Colombo (CMB): Hong Kong (HKG) 7 a week.
+From Changsha (CSX): Hong Kong (HKG) 7 a week.
+From Sapporo (CTS): Hong Kong (HKG) 21 a week.
+From Chengdu (CTU): Hong Kong (HKG) 13 a week.
+From Dhaka (DAC): Hong Kong (HKG) 4 a week.
+From New Delhi (DEL): Hong Kong (HKG) 14 a week.
+From Dallas (DFW): Hong Kong (HKG) 10 a week.
+From Bali (DPS): Hong Kong (HKG) 14 a week.
+From Dubai (DXB): Hong Kong (HKG) from Feb 1, 2027.
+From Rome (FCO): Hong Kong (HKG) 4 a week, from Mar 29, 2027.
+From Fuzhou (FOC): Hong Kong (HKG) 14 a week.
+From Frankfurt am Main (FRA): Hong Kong (HKG) 7 a week.
+From Fukuoka (FUK): Hong Kong (HKG) 17 a week.
+From Haikou (HAK): Hong Kong (HKG) 6 a week.
+From Hanoi (HAN): Hong Kong (HKG) 13 a week.
+From Hangzhou (HGH): Hong Kong (HKG) 26 a week.
+From Phuket (HKT): Hong Kong (HKG) 11 a week.
+From Tokyo (HND): Hong Kong (HKG) 14 a week.
+From Harbin (HRB): Hong Kong (HKG) from Jan 8, 2027.
+From Hyderabad (HYD): Hong Kong (HKG) 7 a week.
+From Seoul (ICN): Hong Kong (HKG) 35 a week.
+From New York (JFK): Hong Kong (HKG) 21 a week.
+From Johannesburg (JNB): Hong Kong (HKG) 7 a week.
+From Kaohsiung City (KHH): Hong Kong (HKG) 24 a week.
+From Phnom Penh (Boeng Khyang) (KTI): Hong Kong (HKG) 4 a week.
+From Kathmandu (KTM): Hong Kong (HKG) 7 a week.
+From Kuala Lumpur (KUL): Hong Kong (HKG) 28 a week.
+From Los Angeles (LAX): Hong Kong (HKG) 21 a week.
+From London (LHR): Hong Kong (HKG) 35 a week.
+From Chennai (MAA): Hong Kong (HKG) 7 a week.
+From Madrid (MAD): Hong Kong (HKG) 7 a week.
+From Manchester (MAN): Hong Kong (HKG) 7 a week.
+From Melbourne (MEL): Hong Kong (HKG) 21 a week.
+From Manila (MNL): Hong Kong (HKG) 42 a week.
+From Munich (MUC): Hong Kong (HKG) 4 a week.
+From Milan (MXP): Hong Kong (HKG) 7 a week.
+From Ningbo (NGB): Hong Kong (HKG) 6 a week.
+From Nanjing (NKG): Hong Kong (HKG) 13 a week.
+From Chicago (ORD): Hong Kong (HKG) 7 a week.
+From Beijing (PEK): Hong Kong (HKG) 50 a week.
+From Penang (PEN): Hong Kong (HKG) 7 a week.
+From Perth (PER): Hong Kong (HKG) 14 a week.
+From Shanghai (PVG): Hong Kong (HKG) 48 a week.
+From Riyadh (RUH): Hong Kong (HKG) 4 a week.
+From Seattle (SEA): Hong Kong (HKG) 5 a week.
+From San Francisco (SFO): Hong Kong (HKG) 14 a week.
+From Ho Chi Minh City (SGN): Hong Kong (HKG) 21 a week.
+From Shanghai (SHA): Hong Kong (HKG) 12 a week.
+From Singapore (SIN): Hong Kong (HKG) 56 a week.
+From Surabaya (SUB): Hong Kong (HKG) 7 a week.
+From Sydney (SYD): Hong Kong (HKG) 28 a week.
+From Qingdao (TAO): Hong Kong (HKG) 6 a week.
+From Ürümqi (URC): Hong Kong (HKG) 3 a week.
+From Wenzhou (WNZ): Hong Kong (HKG) 9 a week.
+From Wuhan (WUH): Hong Kong (HKG) 11 a week.
+From Xi'An (XIY): Hong Kong (HKG) 7 a week.
+From Xiamen (XMN): Hong Kong (HKG) 14 a week.
+From Vancouver (YVR): Hong Kong (HKG) 14 a week.
+From Toronto (YYZ): Hong Kong (HKG) 14 a week.
+From Zürich (ZRH): Hong Kong (HKG) 7 a week.

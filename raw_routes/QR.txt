@@ -1,0 +1,164 @@
+Qatar Airways (QR) nonstop routes: 321 from 158 airports.
+
+From Doha (DOH): London (LHR) 59 a week; Jeddah (JED) 49 a week; Sharjah (SHJ) 49 a week; Bangkok (BKK) 42 a week; Dubai (DXB) 42 a week; Abu Dhabi (AUH) 35 a week; Cairo (CAI) 35 a week; Colombo (CMB) 35 a week; Riyadh (RUH) 35 a week; Amman (AMM) 21 a week; Bahrain (BAH) 21 a week; Berlin (BER) 21 a week; Beirut (BEY) 21 a week; Paris (CDG) 21 a week; Jakarta (CGK) 21 a week; Dhaka (DAC) 21 a week; Dammam (DMM) 21 a week; Frankfurt am Main (FRA) 21 a week; Phuket (HKT) 21 a week; Kathmandu (KTM) 21 a week; Madrid (MAD) 21 a week; Manchester (MAN) 21 a week; Muscat (MCT) 21 a week; Maldives (MLE) 21 a week; Manila (MNL) 21 a week; Nairobi (NBO) 21 a week; Singapore (SIN) 21 a week; Barcelona (BCN) 20 a week; São Paulo (GRU) 18 a week; Kuala Lumpur (KUL) 18 a week; Madinah (MED) 18 a week; Milan (MXP) 18 a week; Baghdad (BGW) 17 a week; Dublin (DUB) 17 a week; Istanbul (IST) 17 a week; Johannesburg (JNB) 17 a week; Algiers (ALG) 14 a week; Amsterdam (AMS) 14 a week; Athens (ATH) 14 a week; New Delhi (DEL) 14 a week; Dallas (DFW) 14 a week; Bali (DPS) 14 a week; Rome (FCO) 14 a week; Hanoi (HAN) 14 a week; Hong Kong (HKG) 14 a week; Islamabad (ISB) 14 a week; New York (JFK) 14 a week; Karachi (KHI) 14 a week; Kuwait City (KWI) 14 a week; Lahore (LHE) 14 a week; Lagos (LOS) 14 a week; Melbourne (MEL) 14 a week; Munich (MUC) 14 a week; Bucharest (OTP) 14 a week; Shanghai (PVG) 14 a week; Moscow (SVO) 14 a week; Edinburgh (EDI) 12 a week; Tehran (IKA) 12 a week, from Jan 1, 2027; Tokyo (NRT) 12 a week; Vienna (VIE) 12 a week; Kochi (COK) 11 a week; Ho Chi Minh City (SGN) 11 a week; Copenhagen (CPH) 10 a week; Cape Town (CPT) 10 a week; Entebbe (EBB) 10 a week; Warsaw (WAW) 10 a week; Zürich (ZRH) 10 a week, from Jan 1, 2027; Seoul (ICN) 8 a week; Abuja (ABV) 7 a week; Almaty (ALA) 7 a week; Ahmedabad (AMD) 7 a week; Stockholm (ARN) 7 a week; Amritsar (ATQ) 7 a week; Birmingham (BHX) 7 a week; Bengaluru (BLR) 7 a week; Brisbane (BNE) 7 a week; Mumbai (BOM) 7 a week; Brussels (BRU) 7 a week; Guangzhou (CAN) 7 a week; Kozhikode (CCJ) 7 a week; Kolkata (CCU) 7 a week; Casablanca (CMN) 7 a week; Düsseldorf (DUS) 7 a week; Erbil (EBL) 7 a week; Goa (GOX) 7 a week; Geneva (GVA) 7 a week; Baku (GYD) 7 a week; Helsinki (HEL) 7 a week; Tokyo (HND) 7 a week; Hyderabad (HYD) 7 a week; Washington (IAD) 7 a week; Houston (IAH) 7 a week; Mount Kilimanjaro (JRO) 7 a week; Larnaca (LCA) 7 a week; London (LGW) 7 a week; Chennai (MAA) 7 a week; Miami (MIA) 7 a week; Chicago (ORD) 7 a week; Oslo (OSL) 7 a week; Perth (PER) 7 a week; Philadelphia (PHL) 7 a week; Beijing (PKX) 7 a week; Prague (PRG) 7 a week; Sydney (SYD) 7 a week; Tbilisi (TBS) 7 a week; Thiruvananthapuram (TRV) 7 a week; Tunis (TUN) 7 a week; Montreal (YUL) 7 a week; Toronto (YYZ) 7 a week; Zanzibar (ZNZ) 7 a week; Damascus (DAM) 6 a week; Salalah (SLL) 6 a week; Adelaide (ADL) 5 a week; Sulaymaniyah (ISU) 5 a week; Osaka (KIX) 5 a week; Lisbon (LIS) 5 a week; Lusaka (LUN) 5 a week; Maputo (MPM) 5 a week; Seattle (SEA) 5 a week; Accra (ACC) 4 a week; Atlanta (ATL) 4 a week; Belgrade (BEG) 4 a week; Boston (BOS) 4 a week; Basrah (BSR) 4 a week; Budapest (BUD) 4 a week; Angeles (CRK) 4 a week; Ankara (ESB) 4 a week; Yerevan (EVN) 4 a week; Hangzhou (HGH) 4 a week; Los Angeles (LAX) 4 a week; Multan (MUX) 4 a week; Nice (NCE) 4 a week; Peshawar (PEW) 4 a week; Seychelles (SEZ) 4 a week; San Francisco (SFO) 4 a week; Sialkot (SKT) 4 a week; Tashkent (TAS) 4 a week; Zagreb (ZAG) 4 a week; Addis Ababa (ADD) 3 a week; Málaga (AGP) 3 a week; Chongqing (CKG) 3 a week; Dar es Salaam (DAR) 3 a week; Kinshasa (FIH) 3 a week; Hail (HAS) 3 a week; Najaf (NJF) 3 a week; Port Sudan (PZU) 3 a week, from Jan 2, 2027; Hanak (RSI) 3 a week; Chengdu (TFU) 3 a week, from Jan 2, 2027; AlUla (ULH) 3 a week; Abha (AHB) 2 a week, from Jan 2, 2027; Bogotá (BOG) 2 a week; Kigali (KGL) 2 a week; Shiraz (SYZ) 2 a week, from Jan 14, 2027 to Jan 24, 2027; Taif (TIF) 2 a week; Tabuk (TUU) 2 a week, from Jan 3, 2027; Yanbu (YNB) 2 a week, from Jan 2, 2027; Abidjan (ABJ) 1 a week; Mashhad (MHD) 1 a week, from Jan 7, 2027.
+From Auckland (AKL): Melbourne (MEL) 7 a week, until Jun 25, 2027; Brisbane (BNE) from Jun 26, 2027.
+From Brisbane (BNE): Doha (DOH) 7 a week; Auckland (AKL) from Jun 26, 2027.
+From Casablanca (CMN): Doha (DOH) 7 a week; Marrakesh (RAK) from Mar 28, 2027.
+From Lusaka (LUN): Doha (DOH) 5 a week; Harare (HRE) 5 a week.
+From Melbourne (MEL): Doha (DOH) 14 a week; Auckland (AKL) 7 a week, until Jun 25, 2027.
+From Ho Chi Minh City (SGN): Doha (DOH) 11 a week; Phnom Penh (Boeng Khyang) (KTI) resumes Feb 11, 2027.
+From Abidjan (ABJ): Doha (DOH) 1 a week.
+From Abuja (ABV): Doha (DOH) 7 a week.
+From Accra (ACC): Doha (DOH) 3 a week.
+From Addis Ababa (ADD): Doha (DOH) 3 a week.
+From Adelaide (ADL): Doha (DOH) 5 a week.
+From Málaga (AGP): Doha (DOH) 3 a week.
+From Abha (AHB): Doha (DOH) 2 a week, from Jan 2, 2027.
+From Almaty (ALA): Doha (DOH) 7 a week.
+From Algiers (ALG): Doha (DOH) 14 a week.
+From Ahmedabad (AMD): Doha (DOH) 7 a week.
+From Amman (AMM): Doha (DOH) 21 a week.
+From Amsterdam (AMS): Doha (DOH) 14 a week.
+From Stockholm (ARN): Doha (DOH) 7 a week.
+From Athens (ATH): Doha (DOH) 14 a week.
+From Atlanta (ATL): Doha (DOH) 4 a week.
+From Amritsar (ATQ): Doha (DOH) 7 a week.
+From Abu Dhabi (AUH): Doha (DOH) 35 a week.
+From Bahrain (BAH): Doha (DOH) 21 a week.
+From Barcelona (BCN): Doha (DOH) 20 a week.
+From Belgrade (BEG): Doha (DOH) 4 a week.
+From Berlin (BER): Doha (DOH) 21 a week.
+From Beirut (BEY): Doha (DOH) 21 a week.
+From Baghdad (BGW): Doha (DOH) 17 a week.
+From Birmingham (BHX): Doha (DOH) 7 a week.
+From Bangkok (BKK): Doha (DOH) 42 a week.
+From Bengaluru (BLR): Doha (DOH) 7 a week.
+From Mumbai (BOM): Doha (DOH) 7 a week.
+From Boston (BOS): Doha (DOH) 4 a week.
+From Brussels (BRU): Doha (DOH) 7 a week.
+From Basrah (BSR): Doha (DOH) 4 a week.
+From Budapest (BUD): Doha (DOH) 4 a week.
+From Cairo (CAI): Doha (DOH) 35 a week.
+From Guangzhou (CAN): Doha (DOH) 7 a week.
+From Kozhikode (CCJ): Doha (DOH) 7 a week.
+From Caracas (CCS): Doha (DOH) 1 a week.
+From Kolkata (CCU): Doha (DOH) 7 a week.
+From Paris (CDG): Doha (DOH) 21 a week.
+From Jakarta (CGK): Doha (DOH) 21 a week.
+From Chongqing (CKG): Doha (DOH) 3 a week.
+From Colombo (CMB): Doha (DOH) 35 a week.
+From Kochi (COK): Doha (DOH) 11 a week.
+From Copenhagen (CPH): Doha (DOH) 10 a week.
+From Cape Town (CPT): Doha (DOH) 10 a week.
+From Angeles (CRK): Doha (DOH) 3 a week.
+From Dhaka (DAC): Doha (DOH) 21 a week.
+From Dar es Salaam (DAR): Doha (DOH) 7 a week.
+From New Delhi (DEL): Doha (DOH) 14 a week.
+From Dallas (DFW): Doha (DOH) 14 a week.
+From Dammam (DMM): Doha (DOH) 21 a week.
+From Bali (DPS): Doha (DOH) 14 a week.
+From Dublin (DUB): Doha (DOH) 17 a week.
+From Düsseldorf (DUS): Doha (DOH) 7 a week.
+From Davao City (DVO): Doha (DOH) 1 a week.
+From Dubai (DXB): Doha (DOH) 42 a week.
+From Entebbe (EBB): Doha (DOH) 10 a week.
+From Erbil (EBL): Doha (DOH) 7 a week.
+From Edinburgh (EDI): Doha (DOH) 12 a week.
+From Ankara (ESB): Doha (DOH) 4 a week.
+From Yerevan (EVN): Doha (DOH) 4 a week.
+From Rome (FCO): Doha (DOH) 14 a week.
+From Frankfurt am Main (FRA): Doha (DOH) 21 a week.
+From Goa (GOX): Doha (DOH) 7 a week.
+From São Paulo (GRU): Doha (DOH) 18 a week.
+From Geneva (GVA): Doha (DOH) 7 a week.
+From Baku (GYD): Doha (DOH) 7 a week.
+From Hanoi (HAN): Doha (DOH) 14 a week.
+From Hail (HAS): Doha (DOH) 3 a week.
+From Helsinki (HEL): Doha (DOH) 7 a week.
+From Hangzhou (HGH): Doha (DOH) 4 a week.
+From Hong Kong (HKG): Doha (DOH) 14 a week.
+From Phuket (HKT): Doha (DOH) 21 a week.
+From Tokyo (HND): Doha (DOH) 7 a week.
+From Harare (HRE): Lusaka (LUN) 5 a week.
+From Hyderabad (HYD): Doha (DOH) 7 a week.
+From Washington (IAD): Doha (DOH) 7 a week.
+From Houston (IAH): Doha (DOH) 7 a week.
+From Seoul (ICN): Doha (DOH) 8 a week.
+From Islamabad (ISB): Doha (DOH) 14 a week.
+From Istanbul (IST): Doha (DOH) 17 a week.
+From Sulaymaniyah (ISU): Doha (DOH) 5 a week.
+From Jeddah (JED): Doha (DOH) 49 a week.
+From New York (JFK): Doha (DOH) 14 a week.
+From Johannesburg (JNB): Doha (DOH) 17 a week.
+From Mount Kilimanjaro (JRO): Doha (DOH) 3 a week.
+From Kigali (KGL): Doha (DOH) 2 a week.
+From Karachi (KHI): Doha (DOH) 14 a week.
+From Osaka (KIX): Doha (DOH) 5 a week.
+From Phnom Penh (Boeng Khyang) (KTI): Ho Chi Minh City (SGN) 2 a week.
+From Kathmandu (KTM): Doha (DOH) 21 a week.
+From Kuala Lumpur (KUL): Doha (DOH) 18 a week.
+From Kuwait City (KWI): Doha (DOH) 14 a week.
+From Los Angeles (LAX): Doha (DOH) 4 a week.
+From Larnaca (LCA): Doha (DOH) 7 a week.
+From London (LGW): Doha (DOH) 7 a week.
+From Lahore (LHE): Doha (DOH) 14 a week.
+From London (LHR): Doha (DOH) 59 a week.
+From Lisbon (LIS): Doha (DOH) 5 a week.
+From Lagos (LOS): Doha (DOH) 14 a week.
+From Chennai (MAA): Doha (DOH) 7 a week.
+From Madrid (MAD): Doha (DOH) 21 a week.
+From Manchester (MAN): Doha (DOH) 21 a week.
+From Muscat (MCT): Doha (DOH) 21 a week.
+From Madinah (MED): Doha (DOH) 18 a week.
+From Miami (MIA): Doha (DOH) 7 a week.
+From Maldives (MLE): Doha (DOH) 21 a week.
+From Manila (MNL): Doha (DOH) 19 a week.
+From Maputo (MPM): Doha (DOH) 5 a week.
+From Munich (MUC): Doha (DOH) 14 a week.
+From Multan (MUX): Doha (DOH) 4 a week.
+From Milan (MXP): Doha (DOH) 18 a week.
+From Luanda (Ícolo e Bengo) (NBJ): Doha (DOH) 1 a week.
+From Nairobi (NBO): Doha (DOH) 21 a week.
+From Nice (NCE): Doha (DOH) 4 a week.
+From Najaf (NJF): Doha (DOH) 3 a week.
+From Tokyo (NRT): Doha (DOH) 11 a week.
+From Chicago (ORD): Doha (DOH) 7 a week.
+From Oslo (OSL): Doha (DOH) 7 a week.
+From Bucharest (OTP): Doha (DOH) 14 a week.
+From Perth (PER): Doha (DOH) 7 a week.
+From Peshawar (PEW): Doha (DOH) 4 a week.
+From Philadelphia (PHL): Doha (DOH) 7 a week.
+From Beijing (PKX): Doha (DOH) 7 a week.
+From Prague (PRG): Doha (DOH) 7 a week.
+From Shanghai (PVG): Doha (DOH) 14 a week.
+From Hanak (RSI): Doha (DOH) 2 a week.
+From Riyadh (RUH): Doha (DOH) 35 a week.
+From Seattle (SEA): Doha (DOH) 5 a week.
+From Seychelles (SEZ): Doha (DOH) 4 a week.
+From San Francisco (SFO): Doha (DOH) 4 a week.
+From Sharjah (SHJ): Doha (DOH) 49 a week.
+From Singapore (SIN): Doha (DOH) 21 a week.
+From Sialkot (SKT): Doha (DOH) 4 a week.
+From Salalah (SLL): Doha (DOH) 7 a week.
+From Moscow (SVO): Doha (DOH) 14 a week.
+From Sydney (SYD): Doha (DOH) 7 a week.
+From Tashkent (TAS): Doha (DOH) 4 a week.
+From Tbilisi (TBS): Doha (DOH) 7 a week.
+From Chengdu (TFU): Doha (DOH) 3 a week, from Jan 1, 2027.
+From Taif (TIF): Doha (DOH) 2 a week.
+From Thiruvananthapuram (TRV): Doha (DOH) 7 a week.
+From Tunis (TUN): Doha (DOH) 7 a week.
+From Tabuk (TUU): Doha (DOH) 2 a week, from Jan 3, 2027.
+From AlUla (ULH): Doha (DOH) 3 a week.
+From Vienna (VIE): Doha (DOH) 13 a week.
+From Warsaw (WAW): Doha (DOH) 10 a week.
+From Yanbu (YNB): Doha (DOH) 2 a week, from Jan 2, 2027.
+From Montreal (YUL): Doha (DOH) 7 a week.
+From Toronto (YYZ): Doha (DOH) 7 a week.
+From Zagreb (ZAG): Doha (DOH) 4 a week.
+From Zanzibar (ZNZ): Doha (DOH) 7 a week.
+From Zürich (ZRH): Doha (DOH) 10 a week, from Jan 1, 2027.
+
+Schedules checked between Sep 19, 2026 and Dec 19, 2026.
+Page: https://whatflieswhere.com/airlines/qatar-airways?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

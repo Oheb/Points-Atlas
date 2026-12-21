@@ -1,0 +1,90 @@
+All Nippon Airways (NH) nonstop routes: 313 from 88 airports.
+
+From Tokyo (HND): Fukuoka (FUK) 140 a week; Sapporo (CTS) 133 a week; Osaka (ITM) 98 a week; Okinawa (OKA) 96 a week; Hiroshima (HIJ) 56 a week; Kagoshima (KOJ) 42 a week; Matsuyama (MYJ) 42 a week; Takamatsu (TAK) 42 a week; Yonago (YGJ) 42 a week; Akita (AXT) 35 a week; Saga (HSG) 35 a week; Iwakuni (IWK) 35 a week; Kochi (KCZ) 35 a week; Osaka (KIX) 35 a week; Miyazaki (KMI) 35 a week; Kumamoto (KMJ) 35 a week; Nagasaki (NGS) 35 a week; Okayama (OKJ) 35 a week; Shonai (SYO) 35 a week; Tottori (TTJ) 35 a week; Hakodate (HKD) 28 a week; Oita (OIT) 28 a week; Bangkok (BKK) 21 a week; Seoul (GMP) 21 a week; Hachijō-jima (HAC) 21 a week; Odate (ONJ) 21 a week; Toyama (TOY) 21 a week; Ube (UBJ) 21 a week; Tokushima (TKS) 18 a week; Jakarta (CGK) 14 a week; Frankfurt am Main (FRA) 14 a week; Hong Kong (HKG) 14 a week; Ishigaki (ISG) 14 a week; Masuda (IWJ) 14 a week; New York (JFK) 14 a week; Komatsu (KMQ) 14 a week; Los Angeles (LAX) 14 a week; Wajima (NTQ) 14 a week; Beijing (PEK) 14 a week; Shanghai (PVG) 14 a week; Singapore (SIN) 14 a week; Sydney (SYD) 14 a week; Taipei City (TSA) 14 a week; Kobe (UKB) 14 a week; Miyakojima (MMY) 12 a week; Guangzhou (CAN) 7 a week, until Feb 6, 2027, then again from Jun 7, 2027; Paris (CDG) 7 a week; New Delhi (DEL) 7 a week; Honolulu (HNL) 7 a week; Washington (IAD) 7 a week; Houston (IAH) 7 a week; Kushiro (KUH) 7 a week; Kuala Lumpur (KUL) 7 a week; London (LHR) 7 a week; Mombetsu (MBE) 7 a week; Manila (MNL) 7 a week; Munich (MUC) 7 a week; Nagoya (NGO) 7 a week; Chicago (ORD) 7 a week; Seattle (SEA) 7 a week; San Francisco (SFO) 7 a week; Ho Chi Minh City (SGN) 7 a week; Shanghai (SHA) 7 a week; Nakashibetsu (SHB) 7 a week; Shenzhen (SZX) 7 a week; Qingdao (TAO) 7 a week; Wakkanai (WKJ) 7 a week; Vancouver (YVR) 7 a week; Stockholm (ARN) 3 a week; Istanbul (IST) 3 a week; Milan (MXP) 3 a week; Vienna (VIE) 3 a week.
+From Tokyo (NRT): Bangkok (BKK) 14 a week; Singapore (SIN) 14 a week; Honolulu (HNL) 13 a week; Sapporo (CTS) 12 a week; Mumbai (BOM) 7 a week; Jakarta (CGK) 7 a week; Dalian (DLC) 7 a week; Hanoi (HAN) 7 a week; Hong Kong (HKG) 7 a week; Osaka (ITM) 7 a week; Kuala Lumpur (KUL) 7 a week; Los Angeles (LAX) 7 a week; Mexico City (MEX) 7 a week; Manila (MNL) 7 a week; Nagoya (NGO) 7 a week; Chicago (ORD) 7 a week; Perth (PER) 7 a week; Shanghai (PVG) 7 a week; San Francisco (SFO) 7 a week; Ho Chi Minh City (SGN) 7 a week; Brussels (BRU) 3 a week; Hangzhou (HGH) 3 a week; Fukuoka (FUK) from Feb 4, 2027 to Mar 27, 2027.
+From Sapporo (CTS): Tokyo (HND) 133 a week; Osaka (ITM) 49 a week; Nagoya (NGO) 28 a week; Fukuoka (FUK) 21 a week; Kushiro (KUH) 21 a week; Ozora (MMB) 21 a week; Nakashibetsu (SHB) 21 a week; Aomori (AOJ) 14 a week; Akita (AXT) 14 a week; Hakodate (HKD) 14 a week; Niigata (KIJ) 14 a week; Komatsu (KMQ) 14 a week; Sendai (SDJ) 14 a week; Wakkanai (WKJ) 14 a week; Fukushima (FKS) 7 a week; Hiroshima (HIJ) 7 a week; Okayama (OKJ) 7 a week; Rishiri (RIS) 7 a week; Toyama (TOY) 7 a week; Kobe (UKB) 7 a week; Tokyo (NRT) 6 a week.
+From Osaka (ITM): Tokyo (HND) 98 a week; Sapporo (CTS) 49 a week; Matsuyama (MYJ) 49 a week; Kochi (KCZ) 42 a week; Miyazaki (KMI) 42 a week; Kumamoto (KMJ) 42 a week; Kagoshima (KOJ) 42 a week; Okinawa (OKA) 42 a week; Sendai (SDJ) 35 a week; Fukuoka (FUK) 28 a week; Nagasaki (NGS) 28 a week; Aomori (AOJ) 21 a week; Akita (AXT) 21 a week; Niigata (KIJ) 21 a week; Fukushima (FKS) 14 a week; Hakodate (HKD) 14 a week; Oita (OIT) 14 a week; Tokyo (NRT) 7 a week; Ishigaki (ISG) 1 a week, until Jan 4, 2027, then again from Mar 12, 2027; Miyakojima (MMY) 1 a week, until Jan 4, 2027, then again from Mar 12, 2027.
+From Nagoya (NGO): Sapporo (CTS) 28 a week; Okinawa (OKA) 21 a week; Nagasaki (NGS) 14 a week; Sendai (SDJ) 14 a week; Kagoshima (KOJ) 8 a week; Miyakojima (MMY) 8 a week; Asahikawa (AKJ) 7 a week, from Feb 4, 2027 to Feb 14, 2027; Fukuoka (FUK) 7 a week; Tokyo (HND) 7 a week; Ishigaki (ISG) 7 a week, from Jan 1, 2027; Ozora (MMB) 7 a week; Tokyo (NRT) 7 a week; Hakodate (HKD) 1 a week; Miyazaki (KMI) 1 a week.
+From Okinawa (OKA): Tokyo (HND) 96 a week; Fukuoka (FUK) 63 a week; Osaka (ITM) 42 a week; Ishigaki (ISG) 35 a week; Miyakojima (MMY) 35 a week; Nagoya (NGO) 21 a week; Hiroshima (HIJ) 7 a week; Iwakuni (IWK) 7 a week; Kumamoto (KMJ) 7 a week; Matsuyama (MYJ) 7 a week; Sendai (SDJ) 7 a week; Takamatsu (TAK) 7 a week.
+From Fukuoka (FUK): Tokyo (HND) 140 a week; Okinawa (OKA) 63 a week; Osaka (ITM) 28 a week; Tsushima (TSJ) 22 a week; Sapporo (CTS) 21 a week; Komatsu (KMQ) 14 a week; Fukue Island (FUJ) 7 a week; Miyazaki (KMI) 7 a week; Nagoya (NGO) 7 a week; Tokyo (NRT) from Feb 4, 2027 to Mar 27, 2027.
+From Ishigaki (ISG): Okinawa (OKA) 35 a week; Tokyo (HND) 14 a week; Nagoya (NGO) 8 a week; Miyakojima (MMY) 7 a week; Osaka (ITM) 1 a week, until Jan 4, 2027, then again from Mar 12, 2027.
+From Miyakojima (MMY): Okinawa (OKA) 35 a week; Tokyo (HND) 14 a week; Nagoya (NGO) 8 a week; Ishigaki (ISG) 7 a week; Osaka (ITM) 7 a week, until Jan 4, 2027, then again from Mar 12, 2027.
+From Miyazaki (KMI): Osaka (ITM) 42 a week; Tokyo (HND) 35 a week; Fukuoka (FUK) 7 a week; Nagoya (NGO) 1 a week.
+From Sendai (SDJ): Osaka (ITM) 35 a week; Sapporo (CTS) 14 a week; Nagoya (NGO) 14 a week; Okinawa (OKA) 7 a week.
+From Akita (AXT): Tokyo (HND) 35 a week; Osaka (ITM) 21 a week; Sapporo (CTS) 14 a week.
+From Hiroshima (HIJ): Tokyo (HND) 56 a week; Sapporo (CTS) 7 a week; Okinawa (OKA) 7 a week.
+From Hakodate (HKD): Tokyo (HND) 28 a week; Sapporo (CTS) 14 a week; Osaka (ITM) 14 a week.
+From Osaka (KIX): Tokyo (HND) 35 a week; Shanghai (PVG) 8 a week; Beijing (PEK) 3 a week.
+From Kumamoto (KMJ): Osaka (ITM) 42 a week; Tokyo (HND) 35 a week; Okinawa (OKA) 7 a week.
+From Komatsu (KMQ): Sapporo (CTS) 14 a week; Fukuoka (FUK) 14 a week; Tokyo (HND) 14 a week.
+From Kagoshima (KOJ): Tokyo (HND) 42 a week; Osaka (ITM) 42 a week; Nagoya (NGO) 7 a week.
+From Matsuyama (MYJ): Osaka (ITM) 49 a week; Tokyo (HND) 42 a week; Okinawa (OKA) 7 a week.
+From Nagasaki (NGS): Tokyo (HND) 35 a week; Osaka (ITM) 28 a week; Nagoya (NGO) 14 a week, from Jan 1, 2027.
+From Shanghai (PVG): Tokyo (HND) 14 a week; Osaka (KIX) 8 a week; Tokyo (NRT) 7 a week.
+From Aomori (AOJ): Osaka (ITM) 21 a week; Sapporo (CTS) 14 a week.
+From Bangkok (BKK): Tokyo (HND) 21 a week; Tokyo (NRT) 14 a week.
+From Jakarta (CGK): Tokyo (HND) 14 a week; Tokyo (NRT) 7 a week.
+From Fukushima (FKS): Osaka (ITM) 14 a week; Sapporo (CTS) 7 a week.
+From Hong Kong (HKG): Tokyo (HND) 14 a week; Tokyo (NRT) 7 a week.
+From Honolulu (HNL): Tokyo (NRT) 14 a week; Tokyo (HND) 7 a week.
+From Iwakuni (IWK): Tokyo (HND) 35 a week; Okinawa (OKA) 7 a week.
+From Kochi (KCZ): Osaka (ITM) 42 a week; Tokyo (HND) 35 a week.
+From Niigata (KIJ): Osaka (ITM) 21 a week; Sapporo (CTS) 14 a week.
+From Kushiro (KUH): Sapporo (CTS) 21 a week; Tokyo (HND) 7 a week.
+From Kuala Lumpur (KUL): Tokyo (HND) 7 a week; Tokyo (NRT) 7 a week.
+From Los Angeles (LAX): Tokyo (HND) 14 a week; Tokyo (NRT) 7 a week.
+From Ozora (MMB): Sapporo (CTS) 21 a week; Nagoya (NGO) 7 a week.
+From Manila (MNL): Tokyo (HND) 7 a week; Tokyo (NRT) 7 a week.
+From Oita (OIT): Tokyo (HND) 28 a week; Osaka (ITM) 14 a week.
+From Okayama (OKJ): Tokyo (HND) 35 a week; Sapporo (CTS) 7 a week.
+From Chicago (ORD): Tokyo (HND) 7 a week; Tokyo (NRT) 7 a week.
+From Beijing (PEK): Tokyo (HND) 14 a week; Osaka (KIX) 3 a week.
+From San Francisco (SFO): Tokyo (HND) 7 a week; Tokyo (NRT) 7 a week.
+From Ho Chi Minh City (SGN): Tokyo (HND) 7 a week; Tokyo (NRT) 7 a week.
+From Nakashibetsu (SHB): Sapporo (CTS) 21 a week; Tokyo (HND) 7 a week.
+From Singapore (SIN): Tokyo (HND) 14 a week; Tokyo (NRT) 14 a week.
+From Takamatsu (TAK): Tokyo (HND) 42 a week; Okinawa (OKA) 7 a week.
+From Toyama (TOY): Tokyo (HND) 21 a week; Sapporo (CTS) 7 a week.
+From Kobe (UKB): Tokyo (HND) 14 a week; Sapporo (CTS) 7 a week.
+From Wakkanai (WKJ): Sapporo (CTS) 14 a week; Tokyo (HND) 7 a week.
+From Stockholm (ARN): Tokyo (HND) 3 a week.
+From Mumbai (BOM): Tokyo (NRT) 7 a week.
+From Brussels (BRU): Tokyo (NRT) 3 a week.
+From Guangzhou (CAN): Tokyo (HND) 7 a week.
+From Paris (CDG): Tokyo (HND) 7 a week.
+From New Delhi (DEL): Tokyo (HND) 7 a week.
+From Dalian (DLC): Tokyo (NRT) 7 a week.
+From Frankfurt am Main (FRA): Tokyo (HND) 14 a week.
+From Fukue Island (FUJ): Fukuoka (FUK) 7 a week.
+From Seoul (GMP): Tokyo (HND) 20 a week.
+From Hachijō-jima (HAC): Tokyo (HND) 21 a week.
+From Hanoi (HAN): Tokyo (NRT) 7 a week.
+From Hangzhou (HGH): Tokyo (NRT) 3 a week.
+From Saga (HSG): Tokyo (HND) 35 a week.
+From Washington (IAD): Tokyo (HND) 7 a week.
+From Houston (IAH): Tokyo (HND) 7 a week.
+From Istanbul (IST): Tokyo (HND) 3 a week.
+From Masuda (IWJ): Tokyo (HND) 14 a week.
+From New York (JFK): Tokyo (HND) 14 a week.
+From London (LHR): Tokyo (HND) 7 a week.
+From Mombetsu (MBE): Tokyo (HND) 7 a week.
+From Mexico City (MEX): Tokyo (NRT) 7 a week.
+From Munich (MUC): Tokyo (HND) 7 a week.
+From Milan (MXP): Tokyo (HND) 3 a week.
+From Wajima (NTQ): Tokyo (HND) 14 a week.
+From Odate (ONJ): Tokyo (HND) 21 a week.
+From Perth (PER): Tokyo (NRT) 7 a week.
+From Seattle (SEA): Tokyo (HND) 7 a week.
+From Shanghai (SHA): Tokyo (HND) 7 a week.
+From Sydney (SYD): Tokyo (HND) 14 a week.
+From Shonai (SYO): Tokyo (HND) 35 a week.
+From Shenzhen (SZX): Tokyo (HND) 7 a week.
+From Qingdao (TAO): Tokyo (HND) 7 a week.
+From Tokushima (TKS): Tokyo (HND) 21 a week.
+From Taipei City (TSA): Tokyo (HND) 14 a week.
+From Tsushima (TSJ): Fukuoka (FUK) 21 a week.
+From Tottori (TTJ): Tokyo (HND) 35 a week.
+From Ube (UBJ): Tokyo (HND) 21 a week.
+From Vienna (VIE): Tokyo (HND) 3 a week.
+From Yonago (YGJ): Tokyo (HND) 42 a week.
+From Vancouver (YVR): Tokyo (HND) 7 a week.

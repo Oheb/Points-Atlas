@@ -1,0 +1,31 @@
+Virgin Atlantic (VS) nonstop routes: 64 from 29 airports.
+
+From London (LHR): New York (JFK) 28 a week; Barbados (BGI) 14 a week; Mumbai (BOM) 14 a week; New Delhi (DEL) 14 a week; Los Angeles (LAX) 14 a week; Miami (MIA) 14 a week; Cape Town (CPT) 11 a week, until Apr 25, 2027; Johannesburg (JNB) 10 a week; Las Vegas (LAS) 9 a week; Atlanta (ATL) 7 a week; Washington (IAD) 7 a week; Lagos (LOS) 7 a week; Orlando (MCO) 7 a week; Maldives (MLE) 7 a week, until Apr 18, 2027; San Francisco (SFO) 7 a week; Boston (BOS) 6 a week; Bengaluru (BLR) 5 a week; Montego Bay (MBJ) 4 a week; Antigua (ANU) 3 a week; Cancún (CUN) 3 a week, until Apr 11, 2027; Phuket (HKT) 3 a week; Seoul (ICN) 3 a week; Tampa (TPA) 3 a week; Toronto (YYZ) 3 a week.
+From Manchester (MAN): Orlando (MCO) 7 a week; New York (JFK) 5 a week; Atlanta (ATL) 4 a week; Barbados (BGI) 4 a week, until Mar 19, 2027; Las Vegas (LAS) 3 a week, from May 18, 2027.
+From Barbados (BGI): London (LHR) 14 a week; Manchester (MAN) 4 a week, until Mar 19, 2027; Grenada (GND) 3 a week; St. Vincent (SVD) 3 a week.
+From Orlando (MCO): London (LHR) 7 a week; Manchester (MAN) 7 a week; Edinburgh (EDI) 2 a week, from Mar 31, 2027.
+From Atlanta (ATL): London (LHR) 7 a week; Manchester (MAN) 4 a week.
+From New York (JFK): London (LHR) 28 a week; Manchester (MAN) 5 a week.
+From Las Vegas (LAS): London (LHR) 10 a week; Manchester (MAN) 3 a week, from May 18, 2027.
+From Antigua (ANU): London (LHR) 3 a week, until Apr 13, 2027.
+From Bengaluru (BLR): London (LHR) 6 a week.
+From Mumbai (BOM): London (LHR) 14 a week.
+From Boston (BOS): London (LHR) 7 a week.
+From Cape Town (CPT): London (LHR) 10 a week, until Apr 26, 2027.
+From Cancún (CUN): London (LHR) 3 a week, until Apr 11, 2027.
+From New Delhi (DEL): London (LHR) 14 a week.
+From Edinburgh (EDI): Orlando (MCO) 2 a week, from Mar 31, 2027.
+From Grenada (GND): Barbados (BGI) 3 a week.
+From Phuket (HKT): London (LHR) 3 a week, until Mar 27, 2027.
+From Washington (IAD): London (LHR) 6 a week.
+From Seoul (ICN): London (LHR) 7 a week.
+From Johannesburg (JNB): London (LHR) 9 a week.
+From Los Angeles (LAX): London (LHR) 9 a week.
+From Lagos (LOS): London (LHR) 7 a week.
+From Montego Bay (MBJ): London (LHR) 4 a week.
+From Miami (MIA): London (LHR) 14 a week.
+From Maldives (MLE): London (LHR) 7 a week.
+From San Francisco (SFO): London (LHR) 7 a week.
+From St. Vincent (SVD): Barbados (BGI) 3 a week.
+From Tampa (TPA): London (LHR) 3 a week.
+From Toronto (YYZ): London (LHR) 3 a week.

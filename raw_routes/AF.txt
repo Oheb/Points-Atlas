@@ -1,0 +1,187 @@
+Air France (AF) nonstop routes: 388 from 181 airports.
+
+From Paris (CDG): Nice (NCE) 62 a week; Toulouse (TLS) 60 a week; Marseille (MRS) 59 a week; Geneva (GVA) 57 a week; Barcelona (BCN) 47 a week; Bordeaux (BOD) 42 a week; Rome (FCO) 42 a week; Amsterdam (AMS) 40 a week; London (LHR) 39 a week; Madrid (MAD) 38 a week; Lyon (LYS) 37 a week; Berlin (BER) 36 a week; Milan (LIN) 36 a week; Milan (MXP) 35 a week; Nantes (NTE) 35 a week; Florence (FLR) 34 a week; Venice (VCE) 34 a week; New York (JFK) 31 a week; Munich (MUC) 31 a week; Düsseldorf (DUS) 29 a week; Montpellier (MPL) 29 a week; Algiers (ALG) 28 a week; Brest (BES) 28 a week; Casablanca (CMN) 28 a week; Copenhagen (CPH) 28 a week; Lisbon (LIS) 28 a week; Zürich (ZRH) 28 a week; Frankfurt am Main (FRA) 26 a week; Hamburg (HAM) 26 a week; Prague (PRG) 25 a week; Rabat (RBA) 25 a week; Warsaw (WAW) 25 a week; Bologna (BLQ) 24 a week; Dublin (DUB) 24 a week; Vienna (VIE) 24 a week; Málaga (AGP) 22 a week; Biarritz (BIQ) 22 a week; Manchester (MAN) 22 a week; Stockholm (ARN) 21 a week; Birmingham (BHX) 21 a week; Pau (PUF) 21 a week; Montreal (YUL) 21 a week; Budapest (BUD) 20 a week; Los Angeles (LAX) 20 a week; Tunis (TUN) 20 a week; València (VLC) 20 a week; Turin (TRN) 19 a week; Bilbao (BIO) 16 a week; Newcastle upon Tyne (NCL) 16 a week; Marrakesh (RAK) 16 a week; Clermont-Ferrand (CFE) 15 a week; Bangkok (BKK) 14 a week; Dubai (DXB) 14 a week; Edinburgh (EDI) 14 a week; Martinique (FDF) 14 a week; Gothenburg (GOT) 14 a week; São Paulo (GRU) 14 a week; Tokyo (HND) 14 a week; Miami (MIA) 14 a week; Naples (NAP) 14 a week; Porto (OPO) 14 a week; Oslo (OSL) 14 a week; Bucharest (OTP) 14 a week; Guadeloupe (PTP) 14 a week; St. Maarten (SXM) 14 a week; Mexico City (MEX) 13 a week; Atlanta (ATL) 12 a week; Rio de Janeiro (GIG) 12 a week; Hanover (HAJ) 12 a week; London (LGW) 12 a week; Saint-Denis (RUN) 12 a week; Abidjan (ABJ) 11 a week; Nuremberg (NUE) 11 a week; Billund (BLL) 10 a week; Basel (BSL) 10 a week; New Delhi (DEL) 10 a week; Mauritius (MRU) 10 a week; Santiago (SCL) 10 a week; Singapore (SIN) 10 a week; San José (SJO) 10 a week; Toronto (YYZ) 10 a week; Mumbai (BOM) 9 a week; Dakar (DSS) 9 a week; Cagliari (CAG) 8 a week, from Jun 26, 2027; Athens (ATH) 7 a week; Beirut (BEY) 7 a week; Bogotá (BOG) 7 a week; Boston (BOS) 7 a week; Cairo (CAI) 7 a week; Cayenne (CAY) 7 a week; Conakry (CKY) 7 a week; Cancún (CUN) 7 a week; Newark (EWR) 7 a week; Buenos Aires (EZE) 7 a week; Helsinki (HEL) 7 a week; Hong Kong (HKG) 7 a week; Washington (IAD) 7 a week; Houston (IAH) 7 a week; Istanbul (IST) 7 a week; Johannesburg (JNB) 7 a week; Mount Kilimanjaro (JRO) 7 a week; Santorini (JTR) 7 a week, from Jun 26, 2027; Libreville (LBV) 7 a week; Lima (LIM) 7 a week; Lagos (LOS) 7 a week; Nairobi (NBO) 7 a week; Rennes (RNS) 7 a week; San Francisco (SFO) 7 a week; Tel Aviv-Yafo (TLV) 7 a week; Ottawa (YOW) 7 a week; Vancouver (YVR) 7 a week; Dallas (DFW) 6 a week; Fortaleza (FOR) 6 a week; Ljubljana (LJU) 6 a week; Chicago (ORD) 6 a week; Zagreb (ZAG) 6 a week; Cotonou (COO) 5 a week; Cape Town (CPT) 5 a week, until May 2, 2027; Seoul (ICN) 5 a week; Las Vegas (LAS) 5 a week, until Feb 5, 2027, then again from Mar 30, 2027; Orlando (MCO) 5 a week; Yaoundé (NSI) 5 a week; Shanghai (PVG) 5 a week; Raleigh (RDU) 5 a week; Salvador (SSA) 5 a week, until Mar 6, 2027, then again from May 24, 2027; Seville (SVQ) 5 a week; Verona (VRN) 5 a week, resumes Apr 9, 2027; Bengaluru (BLR) 4 a week; Brazzaville (BZV) 4 a week; Douala (DLA) 4 a week; Detroit (DTW) 4 a week; Lomé (LFW) 4 a week; Olbia (OLB) 4 a week, from May 9, 2027; Cork (ORK) 4 a week; Oran (ORN) 4 a week; Panama City (PTY) 4 a week; Rovaniemi (RVN) 4 a week, until Mar 20, 2027; Nashville (BNA) 3 a week, from May 14, 2027; Bari (BRI) 3 a week, from Mar 28, 2027; Dubrovnik (DBV) 3 a week, from Mar 28, 2027; Yerevan (EVN) 3 a week; Kinshasa (FIH) 3 a week; Genoa (GOA) 3 a week, from Jul 3, 2027; Osaka (KIX) 3 a week; Manila (MNL) 3 a week; N'Djamena (NDJ) 3 a week; Beijing (PEK) 3 a week; Phoenix (PHX) 3 a week; Punta Cana (PUJ) 3 a week, until May 1, 2027; San Diego (SAN) 3 a week, from May 3, 2027; Seattle (SEA) 3 a week; Ho Chi Minh City (SGN) 3 a week; Malabo (SSG) 3 a week; Tenerife (TFS) 3 a week, until Mar 13, 2027; Tangier (TNG) 3 a week; Abuja (ABV) 2 a week, from Jan 1, 2027; Bergen (BGO) 2 a week; Cardiff (CWL) 2 a week, from Jul 2, 2027; Maldives (MLE) 2 a week, until Mar 7, 2027; Nouakchott (NKC) 2 a week; Mallorca (PMI) 2 a week, from Mar 28, 2027; Palermo (PMO) 2 a week, from Apr 3, 2027; Pointe-Noire (PNR) 2 a week; Tiranë (TIA) 2 a week, from May 8, 2027; Antananarivo (TNR) 2 a week; Tromsø (TOS) 2 a week; Catania (CTA) 1 a week, from Apr 17, 2027; Phuket (HKT) 1 a week, until Mar 27, 2027; Ibiza (IBZ) 1 a week, from Apr 3, 2027; Djibouti (JIB) 1 a week; Mykonos (JMK) 1 a week, from May 22, 2027; Luanda (Ícolo e Bengo) (NBJ) 1 a week; Heraklion (HER) from Apr 10, 2027; Kraków (KRK) from Mar 29, 2027; Split (SPU) from Jul 4, 2027.
+From Lyon (LYS): Paris (CDG) 37 a week; Toulouse (TLS) 18 a week; Bordeaux (BOD) 13 a week; Nantes (NTE) 11 a week; Brest (BES) 9 a week; Biarritz (BIQ) 9 a week; Nice (NCE) 9 a week; Marseille (MRS) 5 a week, resumes Jan 4, 2027; Rennes (RNS) 4 a week; Caen (CFR) 3 a week, until Dec 21, 2026, then again from Jan 4, 2027.
+From Cayenne (CAY): Martinique (FDF) 12 a week; Paris (CDG) 7 a week; Belém (BEL) 1 a week; Fortaleza (FOR) 1 a week.
+From Paris (ORY): Ajaccio (AJA) 16 a week; Bastia (BIA) 5 a week; Calvi (CLY) 4 a week; Figari (FSC) 2 a week.
+From Guadeloupe (PTP): Paris (CDG) 14 a week; Martinique (FDF) 14 a week; Miami (MIA) 4 a week; Panama City (PTY) 1 a week, until Mar 5, 2027.
+From Martinique (FDF): Paris (CDG) 14 a week; Guadeloupe (PTP) 14 a week; Cayenne (CAY) 12 a week.
+From Brest (BES): Paris (CDG) 28 a week; Lyon (LYS) 9 a week.
+From Biarritz (BIQ): Paris (CDG) 22 a week; Lyon (LYS) 1 a week.
+From Bordeaux (BOD): Paris (CDG) 41 a week; Lyon (LYS) 14 a week.
+From Kinshasa (FIH): Paris (CDG) 4 a week; Brazzaville (BZV) 3 a week.
+From Fortaleza (FOR): Paris (CDG) 6 a week; Cayenne (CAY) 2 a week.
+From Los Angeles (LAX): Paris (CDG) 20 a week; Tahiti (PPT) 6 a week.
+From Miami (MIA): Paris (CDG) 14 a week; Guadeloupe (PTP) 4 a week.
+From Marseille (MRS): Paris (CDG) 59 a week; Lyon (LYS) 5 a week, resumes Jan 4, 2027.
+From Nice (NCE): Paris (CDG) 62 a week; Lyon (LYS) 9 a week.
+From Nantes (NTE): Paris (CDG) 35 a week; Lyon (LYS) 11 a week.
+From Panama City (PTY): Paris (CDG) 5 a week; Guadeloupe (PTP) 2 a week, until Mar 6, 2027.
+From Rennes (RNS): Paris (CDG) 7 a week; Lyon (LYS) 4 a week.
+From Toulouse (TLS): Paris (CDG) 78 a week; Lyon (LYS) 16 a week.
+From Abidjan (ABJ): Paris (CDG) 14 a week.
+From Málaga (AGP): Paris (CDG) 22 a week.
+From Ajaccio (AJA): Paris (ORY) 16 a week.
+From Algiers (ALG): Paris (CDG) 28 a week.
+From Amsterdam (AMS): Paris (CDG) 40 a week.
+From Stockholm (ARN): Paris (CDG) 21 a week.
+From Athens (ATH): Paris (CDG) 7 a week.
+From Atlanta (ATL): Paris (CDG) 12 a week.
+From Barcelona (BCN): Paris (CDG) 47 a week.
+From Belém (BEL): Cayenne (CAY) 1 a week.
+From Berlin (BER): Paris (CDG) 36 a week.
+From Beirut (BEY): Paris (CDG) 7 a week.
+From Bergen (BGO): Paris (CDG) 2 a week.
+From Birmingham (BHX): Paris (CDG) 21 a week.
+From Bastia (BIA): Paris (ORY) 5 a week.
+From Bilbao (BIO): Paris (CDG) 16 a week.
+From Bangkok (BKK): Paris (CDG) 14 a week.
+From Billund (BLL): Paris (CDG) 10 a week.
+From Bologna (BLQ): Paris (CDG) 24 a week.
+From Bengaluru (BLR): Paris (CDG) 5 a week.
+From Nashville (BNA): Paris (CDG) 3 a week, from May 14, 2027.
+From Bogotá (BOG): Paris (CDG) 7 a week.
+From Mumbai (BOM): Paris (CDG) 9 a week.
+From Boston (BOS): Paris (CDG) 7 a week.
+From Bari (BRI): Paris (CDG) 3 a week, from Mar 28, 2027.
+From Basel (BSL): Paris (CDG) 10 a week.
+From Budapest (BUD): Paris (CDG) 20 a week.
+From Brazzaville (BZV): Paris (CDG) 3 a week.
+From Cagliari (CAG): Paris (CDG) 8 a week, from Jun 19, 2027.
+From Cairo (CAI): Paris (CDG) 7 a week.
+From Clermont-Ferrand (CFE): Paris (CDG) 15 a week.
+From Caen (CFR): Lyon (LYS) 3 a week, until Dec 21, 2026, then again from Jan 4, 2027.
+From Conakry (CKY): Paris (CDG) 7 a week.
+From Calvi (CLY): Paris (ORY) 4 a week.
+From Casablanca (CMN): Paris (CDG) 28 a week.
+From Cotonou (COO): Paris (CDG) 5 a week.
+From Copenhagen (CPH): Paris (CDG) 28 a week.
+From Cape Town (CPT): Paris (CDG) 5 a week, until May 2, 2027.
+From Catania (CTA): Paris (CDG) 1 a week, from Apr 17, 2027.
+From Cancún (CUN): Paris (CDG) 7 a week.
+From Cardiff (CWL): Paris (CDG) 3 a week, from Jul 2, 2027.
+From Dubrovnik (DBV): Paris (CDG) 3 a week, from Mar 28, 2027.
+From New Delhi (DEL): Paris (CDG) 10 a week.
+From Dallas (DFW): Paris (CDG) 7 a week.
+From Douala (DLA): Paris (CDG) 7 a week.
+From Dakar (DSS): Paris (CDG) 10 a week.
+From Detroit (DTW): Paris (CDG) 3 a week.
+From Dublin (DUB): Paris (CDG) 24 a week.
+From Düsseldorf (DUS): Paris (CDG) 29 a week.
+From Dubai (DXB): Paris (CDG) 14 a week.
+From Edinburgh (EDI): Paris (CDG) 14 a week.
+From Yerevan (EVN): Paris (CDG) 3 a week.
+From Newark (EWR): Paris (CDG) 7 a week.
+From Buenos Aires (EZE): Paris (CDG) 7 a week.
+From Rome (FCO): Paris (CDG) 42 a week.
+From Florence (FLR): Paris (CDG) 34 a week.
+From Frankfurt am Main (FRA): Paris (CDG) 26 a week.
+From Figari (FSC): Paris (ORY) 2 a week.
+From Rio de Janeiro (GIG): Paris (CDG) 12 a week.
+From Genoa (GOA): Paris (CDG) 3 a week, from Jul 3, 2027.
+From Gothenburg (GOT): Paris (CDG) 14 a week.
+From São Paulo (GRU): Paris (CDG) 14 a week.
+From Geneva (GVA): Paris (CDG) 57 a week.
+From Hanover (HAJ): Paris (CDG) 12 a week.
+From Hamburg (HAM): Paris (CDG) 26 a week.
+From Helsinki (HEL): Paris (CDG) 7 a week.
+From Heraklion (HER): Paris (CDG) from Apr 10, 2027.
+From Hong Kong (HKG): Paris (CDG) 7 a week.
+From Phuket (HKT): Paris (CDG) 5 a week, until Mar 28, 2027.
+From Tokyo (HND): Paris (CDG) 12 a week.
+From Washington (IAD): Paris (CDG) 7 a week.
+From Houston (IAH): Paris (CDG) 7 a week.
+From Ibiza (IBZ): Paris (CDG) 1 a week, from Apr 3, 2027.
+From Seoul (ICN): Paris (CDG) 5 a week.
+From Istanbul (IST): Paris (CDG) 7 a week.
+From New York (JFK): Paris (CDG) 32 a week.
+From Djibouti (JIB): Paris (CDG) 1 a week.
+From Mykonos (JMK): Paris (CDG) 1 a week, from May 22, 2027.
+From Johannesburg (JNB): Paris (CDG) 7 a week.
+From Santorini (JTR): Paris (CDG) 1 a week, from May 29, 2027.
+From Osaka (KIX): Paris (CDG) 3 a week.
+From Kraków (KRK): Paris (CDG) from Mar 29, 2027.
+From Las Vegas (LAS): Paris (CDG) 3 a week, until Feb 5, 2027, then again from Mar 30, 2027.
+From Libreville (LBV): Paris (CDG) 7 a week.
+From Lomé (LFW): Paris (CDG) 5 a week.
+From London (LGW): Paris (CDG) 14 a week.
+From London (LHR): Paris (CDG) 42 a week.
+From Lima (LIM): Paris (CDG) 7 a week.
+From Milan (LIN): Paris (CDG) 36 a week.
+From Lisbon (LIS): Paris (CDG) 28 a week.
+From Ljubljana (LJU): Paris (CDG) 6 a week.
+From Lagos (LOS): Paris (CDG) 7 a week.
+From Madrid (MAD): Paris (CDG) 38 a week.
+From Manchester (MAN): Paris (CDG) 22 a week.
+From Orlando (MCO): Paris (CDG) 7 a week.
+From Mexico City (MEX): Paris (CDG) 13 a week.
+From Maldives (MLE): Paris (CDG) 2 a week, until Mar 8, 2027.
+From Manila (MNL): Paris (CDG) 3 a week.
+From Montpellier (MPL): Paris (CDG) 29 a week.
+From Mauritius (MRU): Paris (CDG) 10 a week.
+From Munich (MUC): Paris (CDG) 32 a week.
+From Milan (MXP): Paris (CDG) 35 a week.
+From Naples (NAP): Paris (CDG) 14 a week.
+From Luanda (Ícolo e Bengo) (NBJ): Paris (CDG) 2 a week.
+From Nairobi (NBO): Paris (CDG) 7 a week.
+From Newcastle upon Tyne (NCL): Paris (CDG) 16 a week.
+From Nouakchott (NKC): Paris (CDG) 4 a week.
+From Yaoundé (NSI): Paris (CDG) 6 a week.
+From Nuremberg (NUE): Paris (CDG) 11 a week.
+From Olbia (OLB): Paris (CDG) 4 a week, from May 9, 2027.
+From Porto (OPO): Paris (CDG) 14 a week.
+From Chicago (ORD): Paris (CDG) 6 a week.
+From Cork (ORK): Paris (CDG) 4 a week.
+From Oran (ORN): Paris (CDG) 4 a week.
+From Oslo (OSL): Paris (CDG) 14 a week.
+From Bucharest (OTP): Paris (CDG) 14 a week.
+From Beijing (PEK): Paris (CDG) 4 a week.
+From Phoenix (PHX): Paris (CDG) 3 a week.
+From Mallorca (PMI): Paris (CDG) 2 a week, from Mar 28, 2027.
+From Palermo (PMO): Paris (CDG) 2 a week, from Apr 3, 2027.
+From Pointe-Noire (PNR): Paris (CDG) 2 a week.
+From Tahiti (PPT): Los Angeles (LAX) 7 a week.
+From Prague (PRG): Paris (CDG) 25 a week.
+From Pau (PUF): Paris (CDG) 22 a week, until Jul 18, 2027, then again from Aug 30, 2027.
+From Punta Cana (PUJ): Paris (CDG) 3 a week, until May 1, 2027.
+From Shanghai (PVG): Paris (CDG) 5 a week.
+From Marrakesh (RAK): Paris (CDG) 16 a week.
+From Rabat (RBA): Paris (CDG) 25 a week.
+From Raleigh (RDU): Paris (CDG) 7 a week.
+From Saint-Denis (RUN): Paris (CDG) 19 a week.
+From Rovaniemi (RVN): Paris (CDG) 4 a week, until Mar 20, 2027.
+From San Diego (SAN): Paris (CDG) 3 a week, from May 3, 2027.
+From Santiago (SCL): Paris (CDG) 10 a week.
+From Seattle (SEA): Paris (CDG) 3 a week.
+From San Francisco (SFO): Paris (CDG) 7 a week.
+From Ho Chi Minh City (SGN): Paris (CDG) 3 a week.
+From Singapore (SIN): Paris (CDG) 10 a week.
+From San José (SJO): Paris (CDG) 10 a week.
+From Split (SPU): Paris (CDG) from Jul 4, 2027.
+From Salvador (SSA): Paris (CDG) 5 a week, until Mar 6, 2027, then again from May 24, 2027.
+From Seville (SVQ): Paris (CDG) 5 a week.
+From St. Maarten (SXM): Paris (CDG) 14 a week.
+From Tenerife (TFS): Paris (CDG) 3 a week, until Mar 13, 2027.
+From Tiranë (TIA): Paris (CDG) 2 a week, from May 8, 2027.
+From Tel Aviv-Yafo (TLV): Paris (CDG) 7 a week.
+From Tangier (TNG): Paris (CDG) 4 a week.
+From Antananarivo (TNR): Paris (CDG) 2 a week.
+From Tromsø (TOS): Paris (CDG) 2 a week, until Mar 27, 2027.
+From Turin (TRN): Paris (CDG) 19 a week.
+From Tunis (TUN): Paris (CDG) 20 a week.
+From Venice (VCE): Paris (CDG) 34 a week.
+From Vienna (VIE): Paris (CDG) 24 a week.
+From València (VLC): Paris (CDG) 20 a week.
+From Verona (VRN): Paris (CDG) 2 a week, from Apr 9, 2027.
+From Warsaw (WAW): Paris (CDG) 24 a week.
+From Ottawa (YOW): Paris (CDG) 7 a week.
+From Montreal (YUL): Paris (CDG) 21 a week.
+From Vancouver (YVR): Paris (CDG) 6 a week.
+From Toronto (YYZ): Paris (CDG) 10 a week.
+From Zagreb (ZAG): Paris (CDG) 6 a week.
+From Zanzibar (ZNZ): Paris (CDG) 6 a week, from Jan 1, 2027.
+From Zürich (ZRH): Paris (CDG) 28 a week.
+
+Schedules checked between Sep 19, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/air-france?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

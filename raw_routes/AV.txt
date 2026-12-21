@@ -1,0 +1,91 @@
+Avianca (AV) nonstop routes: 304 from 85 airports.
+
+From Bogotá (BOG): Medellín (MDE) 177 a week; Cali (CLO) 136 a week; Pereira (PEI) 111 a week; Cartagena (CTG) 104 a week; Barranquilla (BAQ) 88 a week; Bucaramanga (BGA) 86 a week; Santa Marta (SMR) 75 a week; Cúcuta (CUC) 73 a week; Montería (MTR) 51 a week; Armenia (AXM) 48 a week; San Andrés (ADZ) 39 a week; Lima (LIM) 35 a week; Mexico City (MEX) 35 a week; Riohacha (RCH) 35 a week; Quito (UIO) 33 a week; Valledupar (VUP) 33 a week; São Paulo (GRU) 28 a week; Madrid (MAD) 28 a week; Miami (MIA) 28 a week; Pasto (PSO) 28 a week; Panama City (PTY) 28 a week; Guayaquil (GYE) 27 a week; Neiva (NVA) 26 a week; Cancún (CUN) 21 a week; Barrancabermeja (EJA) 21 a week; Yopal (EYP) 21 a week; Buenos Aires (EZE) 21 a week; Rio de Janeiro (GIG) 21 a week; Guatemala City (GUA) 21 a week; Punta Cana (PUJ) 21 a week; Santiago (SCL) 21 a week; San José (SJO) 21 a week; Villavicencio (VVC) 21 a week; New York (JFK) 20 a week; San Salvador (SAL) 20 a week; Orlando (MCO) 18 a week; Aruba (AUA) 14 a week; Barcelona (BCN) 14 a week; Caracas (CCS) 14 a week; Curaçao (CUR) 14 a week; Fort Lauderdale (FLL) 14 a week; Washington (IAD) 14 a week; Ibagué (IBE) 14 a week; Ipiales (IPI) 14 a week; Popayán (PPN) 14 a week; Santo Domingo (SDQ) 14 a week; Toronto (YYZ) 14 a week; Leticia (LET) 13 a week; San Juan (SJU) 10 a week; Buenos Aires (AEP) 7 a week; Asunción (ASU) 7 a week; Arauca (AUC) 7 a week; Paris (CDG) 7 a week; Córdoba (COR) 7 a week; Cusco (CUZ) 7 a week; London (LHR) 7 a week; La Paz (LPB) 7 a week; Maracaibo (MAR) 7 a week; Montevideo (MVD) 7 a week; Chicago (ORD) 7 a week; Tampa (TPA) 7 a week; Quibdo (UIB) 7 a week; Valencia (VLN) 7 a week; Santa Cruz de la Sierra (VVI) 7 a week; Montreal (YUL) 7 a week; Dallas (DFW) 4 a week; Manaus (MAO) 4 a week; Monterrey (MTY) 4 a week; Belém (BEL) 3 a week; Boston (BOS) 3 a week; Georgetown (GEO) 3 a week.
+From Medellín (MDE): Bogotá (BOG) 174 a week; Cartagena (CTG) 57 a week; Cali (CLO) 30 a week; Santa Marta (SMR) 26 a week; Barranquilla (BAQ) 25 a week; Bucaramanga (BGA) 14 a week; New York (JFK) 14 a week; Pereira (PEI) 14 a week; San Andrés (ADZ) 13 a week; Cúcuta (CUC) 13 a week; Miami (MIA) 12 a week; Montería (MTR) 9 a week; Armenia (AXM) 7 a week; Cancún (CUN) 7 a week; Fort Lauderdale (FLL) 7 a week; Orlando (MCO) 7 a week, until Mar 27, 2027; Mexico City (MEX) 7 a week; Pasto (PSO) 7 a week; Punta Cana (PUJ) 7 a week; Riohacha (RCH) 7 a week; San Salvador (SAL) 7 a week; San José (SJO) 7 a week; San Juan (SJU) 7 a week; Quito (UIO) 7 a week; Madrid (MAD) 4 a week; Guayaquil (GYE) 3 a week.
+From San Salvador (SAL): San José (SJO) 28 a week; Washington (IAD) 27 a week; Guatemala City (GUA) 22 a week; New York (JFK) 21 a week; Bogotá (BOG) 20 a week; Managua (MGA) 20 a week; Los Angeles (LAX) 18 a week; San Pedro Sula (SAP) 15 a week; Houston (IAH) 14 a week; San Francisco (SFO) 14 a week; Palmerola (XPL) 12 a week; Dallas (DFW) 10 a week; Toronto (YYZ) 10 a week; Lima (LIM) 7 a week; Medellín (MDE) 7 a week; Mexico City (MEX) 7 a week; Miami (MIA) 7 a week; Panama City (PTY) 7 a week; Orlando (MCO) 4 a week; Quito (UIO) 4 a week; Montreal (YUL) 4 a week, until Jan 31, 2027; Boston (BOS) 3 a week; Las Vegas (LAS) 3 a week, until Jan 30, 2027, then again from Jun 1, 2027; Ontario (ONT) 3 a week.
+From Cali (CLO): Bogotá (BOG) 136 a week; Medellín (MDE) 30 a week; Cartagena (CTG) 7 a week; Miami (MIA) 7 a week; San Andrés (ADZ) 4 a week; Santa Marta (SMR) 4 a week; Barranquilla (BAQ) 3 a week; Madrid (MAD) 3 a week; Pasto (PSO) 3 a week.
+From Guatemala City (GUA): San Salvador (SAL) 22 a week; Bogotá (BOG) 21 a week; Flores (FRS) 21 a week; San José (SJO) 21 a week; Washington (IAD) 7 a week; New York (JFK) 7 a week; Los Angeles (LAX) 7 a week; Chicago (ORD) 6 a week; San Francisco (SFO) 4 a week.
+From New York (JFK): San Salvador (SAL) 21 a week; Bogotá (BOG) 20 a week; Medellín (MDE) 14 a week; Guayaquil (GYE) 12 a week; Guatemala City (GUA) 7 a week; Quito (UIO) 7 a week; Cartagena (CTG) 4 a week, until Jan 19, 2027; Pereira (PEI) 4 a week, until Feb 1, 2027, then again from Jun 2, 2027.
+From Quito (UIO): Guayaquil (GYE) 60 a week; Bogotá (BOG) 33 a week; Cuenca (CUE) 28 a week; Manta (MEC) 21 a week; Baltra Island (GPS) 7 a week; New York (JFK) 7 a week; Medellín (MDE) 7 a week; San Salvador (SAL) 4 a week.
+From Cartagena (CTG): Bogotá (BOG) 103 a week; Medellín (MDE) 57 a week; Cali (CLO) 7 a week; Pereira (PEI) 7 a week; Bucaramanga (BGA) 4 a week; New York (JFK) 4 a week, until Jan 18, 2027; Santiago (SCL) 3 a week, until Mar 27, 2027.
+From Guayaquil (GYE): Quito (UIO) 60 a week; Bogotá (BOG) 28 a week; Baltra Island (GPS) 12 a week; New York (JFK) 12 a week; San Cristóbal Island (SCY) 9 a week; Cuenca (CUE) 7 a week; Medellín (MDE) 3 a week.
+From Miami (MIA): Bogotá (BOG) 28 a week; Managua (MGA) 14 a week; Medellín (MDE) 12 a week; Barranquilla (BAQ) 7 a week; Cali (CLO) 7 a week; San Salvador (SAL) 7 a week; San José (SJO) 7 a week.
+From San José (SJO): San Salvador (SAL) 28 a week; Bogotá (BOG) 21 a week; Guatemala City (GUA) 21 a week; Medellín (MDE) 7 a week; Mexico City (MEX) 7 a week; Miami (MIA) 7 a week.
+From Pereira (PEI): Bogotá (BOG) 111 a week; Medellín (MDE) 14 a week; Cartagena (CTG) 7 a week; Santa Marta (SMR) 7 a week; New York (JFK) 4 a week, until Jan 31, 2027, then again from Jun 1, 2027.
+From Barranquilla (BAQ): Bogotá (BOG) 89 a week; Medellín (MDE) 24 a week; Miami (MIA) 7 a week; Cali (CLO) 3 a week.
+From Mexico City (MEX): Bogotá (BOG) 35 a week; Medellín (MDE) 7 a week; San Salvador (SAL) 7 a week; San José (SJO) 7 a week.
+From Santa Marta (SMR): Bogotá (BOG) 75 a week; Medellín (MDE) 26 a week; Pereira (PEI) 7 a week; Cali (CLO) 4 a week.
+From San Andrés (ADZ): Bogotá (BOG) 39 a week; Medellín (MDE) 13 a week; Cali (CLO) 3 a week.
+From Bucaramanga (BGA): Bogotá (BOG) 86 a week; Medellín (MDE) 14 a week; Cartagena (CTG) 4 a week.
+From Washington (IAD): San Salvador (SAL) 27 a week; Bogotá (BOG) 14 a week; Guatemala City (GUA) 7 a week.
+From Madrid (MAD): Bogotá (BOG) 28 a week; Medellín (MDE) 4 a week; Cali (CLO) 3 a week.
+From Orlando (MCO): Bogotá (BOG) 19 a week; Medellín (MDE) 7 a week; San Salvador (SAL) 4 a week.
+From Pasto (PSO): Bogotá (BOG) 24 a week; Medellín (MDE) 7 a week; Cali (CLO) 2 a week.
+From Armenia (AXM): Bogotá (BOG) 48 a week; Medellín (MDE) 7 a week.
+From Boston (BOS): Bogotá (BOG) 3 a week; San Salvador (SAL) 3 a week.
+From Cúcuta (CUC): Bogotá (BOG) 73 a week; Medellín (MDE) 13 a week.
+From Cuenca (CUE): Quito (UIO) 28 a week; Guayaquil (GYE) 7 a week.
+From Cancún (CUN): Bogotá (BOG) 21 a week; Medellín (MDE) 7 a week.
+From Cusco (CUZ): Bogotá (BOG) 7 a week; La Paz (LPB) 7 a week.
+From Dallas (DFW): San Salvador (SAL) 10 a week; Bogotá (BOG) 4 a week.
+From Fort Lauderdale (FLL): Bogotá (BOG) 14 a week; Medellín (MDE) 7 a week.
+From Baltra Island (GPS): Guayaquil (GYE) 12 a week; Quito (UIO) 7 a week.
+From Los Angeles (LAX): San Salvador (SAL) 17 a week; Guatemala City (GUA) 8 a week.
+From Lima (LIM): Bogotá (BOG) 35 a week; San Salvador (SAL) 7 a week.
+From La Paz (LPB): Bogotá (BOG) 7 a week; Cusco (CUZ) 7 a week.
+From Managua (MGA): San Salvador (SAL) 20 a week; Miami (MIA) 14 a week.
+From Montería (MTR): Bogotá (BOG) 51 a week; Medellín (MDE) 11 a week.
+From Chicago (ORD): Bogotá (BOG) 7 a week; Guatemala City (GUA) 6 a week.
+From Panama City (PTY): Bogotá (BOG) 28 a week; San Salvador (SAL) 7 a week.
+From Punta Cana (PUJ): Bogotá (BOG) 21 a week; Medellín (MDE) 7 a week.
+From Riohacha (RCH): Bogotá (BOG) 35 a week; Medellín (MDE) 7 a week.
+From Santiago (SCL): Bogotá (BOG) 21 a week; Cartagena (CTG) 3 a week, until Mar 26, 2027.
+From San Francisco (SFO): San Salvador (SAL) 14 a week; Guatemala City (GUA) 4 a week.
+From San Juan (SJU): Bogotá (BOG) 10 a week; Medellín (MDE) 7 a week.
+From Montreal (YUL): Bogotá (BOG) 7 a week; San Salvador (SAL) 4 a week, until Jan 31, 2027, then again from Jun 2, 2027.
+From Toronto (YYZ): Bogotá (BOG) 14 a week; San Salvador (SAL) 10 a week.
+From Buenos Aires (AEP): Bogotá (BOG) 7 a week.
+From Asunción (ASU): Bogotá (BOG) 7 a week.
+From Aruba (AUA): Bogotá (BOG) 14 a week.
+From Arauca (AUC): Bogotá (BOG) 7 a week.
+From Barcelona (BCN): Bogotá (BOG) 14 a week.
+From Belém (BEL): Bogotá (BOG) 3 a week.
+From Caracas (CCS): Bogotá (BOG) 4 a week.
+From Paris (CDG): Bogotá (BOG) 7 a week.
+From Córdoba (COR): Bogotá (BOG) 7 a week.
+From Curaçao (CUR): Bogotá (BOG) 14 a week.
+From Barrancabermeja (EJA): Bogotá (BOG) 21 a week.
+From Yopal (EYP): Bogotá (BOG) 21 a week.
+From Buenos Aires (EZE): Bogotá (BOG) 21 a week.
+From Flores (FRS): Guatemala City (GUA) 21 a week.
+From Georgetown (GEO): Bogotá (BOG) 3 a week.
+From Rio de Janeiro (GIG): Bogotá (BOG) 21 a week.
+From São Paulo (GRU): Bogotá (BOG) 28 a week.
+From Houston (IAH): San Salvador (SAL) 14 a week.
+From Ibagué (IBE): Bogotá (BOG) 14 a week.
+From Ipiales (IPI): Bogotá (BOG) 14 a week.
+From Las Vegas (LAS): San Salvador (SAL) 3 a week, until Jan 30, 2027.
+From Leticia (LET): Bogotá (BOG) 13 a week.
+From London (LHR): Bogotá (BOG) 7 a week.
+From Manaus (MAO): Bogotá (BOG) 4 a week.
+From Maracaibo (MAR): Bogotá (BOG) 7 a week.
+From Manta (MEC): Quito (UIO) 21 a week.
+From Monterrey (MTY): Bogotá (BOG) 4 a week.
+From Montevideo (MVD): Bogotá (BOG) 7 a week.
+From Neiva (NVA): Bogotá (BOG) 27 a week.
+From Ontario (ONT): San Salvador (SAL) 3 a week.
+From Popayán (PPN): Bogotá (BOG) 14 a week.
+From San Pedro Sula (SAP): San Salvador (SAL) 15 a week.
+From San Cristóbal Island (SCY): Guayaquil (GYE) 9 a week.
+From Santo Domingo (SDQ): Bogotá (BOG) 14 a week.
+From Tampa (TPA): Bogotá (BOG) 7 a week.
+From Quibdo (UIB): Bogotá (BOG) 7 a week.
+From Valencia (VLN): Bogotá (BOG) 6 a week.
+From Valledupar (VUP): Bogotá (BOG) 33 a week.
+From Villavicencio (VVC): Bogotá (BOG) 21 a week.
+From Santa Cruz de la Sierra (VVI): Bogotá (BOG) 7 a week.
+From Palmerola (XPL): San Salvador (SAL) 12 a week.
+
+Schedules checked between Dec 5, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/avianca?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

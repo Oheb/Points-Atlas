@@ -1,0 +1,266 @@
+import { useMemo, useState } from 'react';
+import { ExternalLink, AlertCircle, Info, ArrowRightLeft, Search } from 'lucide-react';
+import { REMOVED_PARTNERS_HISTORY, TRANSFER_PARTNERS } from '../data/partners';
+import type { Alliance } from '../types';
+
+interface PartnersViewProps {
+  routeCountByAirline: Record<string, number>;
+  onExploreAirline: (code: string) => void;
+}
+
+export function PartnersView({ routeCountByAirline, onExploreAirline }: PartnersViewProps) {
+  const [allianceFilter, setAllianceFilter] = useState<Alliance | 'All'>('All');
+  const [search, setSearch] = useState('');
+
+  const filtered = useMemo(() => {
+    const q = search.trim().toLowerCase();
+    return TRANSFER_PARTNERS.filter((p) => {
+      if (allianceFilter !== 'All' && p.alliance !== allianceFilter) return false;
+      if (!q) return true;
+      return `${p.airline} ${p.program} ${p.code} ${p.alliance} ${p.currency} ${p.hubs.join(' ')}`
+        .toLowerCase()
+        .includes(q);
+    });
+  }, [allianceFilter, search]);
+
+  const alliances: (Alliance | 'All')[] = ['All', 'Star Alliance', 'oneworld', 'SkyTeam', 'Independent'];
+
+  return (
+    <div className="mx-auto max-w-[1440px] px-4 py-6 sm:px-6 animate-fade-in">
+      {/* Intro Header */}
+      <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+        <div>
+          <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#006FCF]">
+            U.S. Membership Rewards · Reference Guide
+          </p>
+          <h1 className="mt-1 font-serif text-4xl tracking-tight text-[#141C24]">
+            Airline Transfer Partners &amp; Ratios
+          </h1>
+          <p className="mt-1.5 max-w-2xl text-sm text-[#52606D]">
+            16 direct airline loyalty programs covering 17 operating airlines (Flying Blue combines Air France &amp; KLM).
+            Regional availability varies by card country — confirm your exact local lineup on{' '}
+            <a
+              href="https://global.americanexpress.com/rewards/transfer"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-medium text-[#006FCF] underline underline-offset-2 hover:text-[#004F96]"
+            >
+              global.americanexpress.com/rewards/transfer
+            </a>
+            .
+          </p>
+        </div>
+        <a
+          href="https://global.americanexpress.com/rewards/transfer"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#006FCF] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#0058A8]"
+        >
+          Open Amex Transfer Portal
+          <ExternalLink className="h-4 w-4" />
+        </a>
+      </div>
+
+      {/* Key Callout Strip */}
+      <div className="mt-6 grid gap-3 md:grid-cols-3">
+        <div className="rounded-2xl border border-[#DCE1E7] bg-white p-4">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0058A8]">
+            <ArrowRightLeft className="h-4 w-4" />
+            Avios 1:1 Pooling
+          </div>
+          <p className="mt-1.5 text-xs leading-relaxed text-[#52606D]">
+            British Airways, Aer Lingus, Iberia, and Qatar Airways all use <strong>Avios</strong>. Linked accounts can move Avios freely 1:1 between programs (and also onward to Finnair Plus).
+          </p>
+        </div>
+
+        <div className="rounded-2xl border border-[#F2DEC2] bg-[#FFFBF5] p-4">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#9A3412]">
+            <AlertCircle className="h-4 w-4" />
+            U.S. Excise Tax Offset Fee
+          </div>
+          <p className="mt-1.5 text-xs leading-relaxed text-[#7C2D12]">
+            Transfers from U.S. Amex cards to domestic airlines (<strong>Delta SkyMiles</strong> &amp; <strong>JetBlue TrueBlue</strong>) incur a federal offset fee of <strong>$0.0006/pt</strong> (capped at $99).
+          </p>
+        </div>
+
+        <div className="rounded-2xl border border-[#DCE1E7] bg-white p-4">
+          <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#52606D]">
+            <Info className="h-4 w-4" />
+            Recent Program Changes (2025–2026)
+          </div>
+          <ul className="mt-1.5 space-y-1 text-xs leading-relaxed text-[#52606D]">
+            <li>• <strong>Cathay Asia Miles</strong> moved from 1:1 → <strong>5:4</strong> (Mar 1, 2026).</li>
+            {REMOVED_PARTNERS_HISTORY.map((item) => (
+              <li key={item.airline}>
+                • <strong>{item.airline}</strong> removed ({item.ended}).
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+
+      {/* Filters */}
+      <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-wrap items-center gap-1.5">
+          {alliances.map((a) => (
+            <button
+              key={a}
+              type="button"
+              onClick={() => setAllianceFilter(a)}
+              className={`rounded-full px-3 py-1.5 text-xs font-medium transition-all cursor-pointer ${
+                allianceFilter === a
+                  ? 'bg-[#141C24] text-white'
+                  : 'border border-[#E2E5EA] bg-white text-[#52606D] hover:border-[#9AA5B1] hover:text-[#141C24]'
+              }`}
+            >
+              {a}
+            </button>
+          ))}
+        </div>
+
+        <div className="relative w-full sm:w-64">
+          <Search className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-[#94A3B8]" />
+          <input
+            type="text"
+            value={search}
+            onChange={(e) => setSearch(e.target.value)}
+            placeholder="Filter airline, program, hub…"
+            className="w-full rounded-xl border border-[#D7DCE2] bg-white py-2 pl-9 pr-3 text-sm focus:border-[#006FCF] focus:outline-none focus:ring-2 focus:ring-[#006FCF]/15"
+          />
+        </div>
+      </div>
+
+      {/* Table */}
+      <div className="mt-4 overflow-hidden rounded-2xl border border-[#DCE1E7] bg-white shadow-sm">
+        <div className="overflow-x-auto">
+          <table className="w-full border-collapse text-left text-sm">
+            <thead>
+              <tr className="border-b border-[#E2E5EA] bg-[#FAF9F6] font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52606D]">
+                <th className="px-3.5 py-3">Airline &amp; Program</th>
+                <th className="px-3 py-3">MR Ratio</th>
+                <th className="hidden px-3 py-3 lg:table-cell">Min / Inc.</th>
+                <th className="hidden px-3 py-3 sm:table-cell">Transfer Time</th>
+                <th className="hidden px-3 py-3 md:table-cell">Alliance</th>
+                <th className="hidden px-3 py-3 xl:table-cell">Major Hubs</th>
+                <th className="px-3 py-3 text-right">Routes</th>
+                <th className="px-3.5 py-3 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#EDF0F3]">
+              {filtered.map((p) => {
+                const loaded = routeCountByAirline[p.code] ?? 0;
+                const isBoosted = p.ratioMultiplier > 1;
+                const isReduced = p.ratioMultiplier < 1;
+                return (
+                  <tr key={p.code} className="transition-colors hover:bg-[#FAF9F6]">
+                    <td className="px-3.5 py-3">
+                      <div className="flex items-center gap-2.5">
+                        <div
+                          className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg font-mono text-[11px] font-bold text-white"
+                          style={{ backgroundColor: p.color }}
+                        >
+                          {p.code}
+                        </div>
+                        <div className="min-w-0">
+                          <div className="flex flex-wrap items-center gap-1.5 font-semibold text-[#141C24]">
+                            <span>{p.airline}</span>
+                            {p.exciseFee && (
+                              <span
+                                title="US Excise Tax Offset Fee ($0.0006/pt, max $99)"
+                                className="rounded bg-[#FFF1E6] px-1.5 py-0.5 font-mono text-[9px] font-semibold text-[#9A3412]"
+                              >
+                                FEE
+                              </span>
+                            )}
+                          </div>
+                          <div className="text-xs text-[#64748B]">{p.program}</div>
+                          {p.recentChange && (
+                            <div className="mt-0.5 text-[10px] font-medium text-[#B45309]">
+                              {p.recentChange}
+                            </div>
+                          )}
+                        </div>
+                      </div>
+                    </td>
+                    <td className="px-3 py-3 whitespace-nowrap">
+                      <span
+                        className={`inline-flex rounded-md px-2 py-0.5 font-mono text-xs font-bold tabular-nums ${
+                          isBoosted
+                            ? 'bg-[#0A7B5C]/12 text-[#0A7B5C]'
+                            : isReduced
+                              ? 'bg-[#D97706]/12 text-[#B45309]'
+                              : 'bg-[#006FCF]/10 text-[#0058A8]'
+                        }`}
+                      >
+                        {p.ratioLabel}
+                      </span>
+                      <div className="mt-0.5 text-[10px] text-[#64748B] tabular-nums">
+                        1,000 → {Math.round(1000 * p.ratioMultiplier).toLocaleString()}
+                      </div>
+                    </td>
+                    <td className="hidden px-3 py-3 font-mono text-xs text-[#52606D] tabular-nums lg:table-cell">
+                      {p.minTransfer.toLocaleString()} / {p.increment.toLocaleString()}
+                    </td>
+                    <td className="hidden px-3 py-3 text-xs text-[#334155] sm:table-cell">{p.transferTime}</td>
+                    <td className="hidden px-3 py-3 md:table-cell">
+                      <span className="whitespace-nowrap rounded-full bg-[#F0F2F5] px-2 py-0.5 text-[11px] font-medium text-[#334155]">
+                        {p.alliance}
+                      </span>
+                    </td>
+                    <td className="hidden px-3 py-3 font-mono text-[11px] text-[#52606D] xl:table-cell">
+                      {p.hubs.slice(0, 4).join(', ')}
+                      {p.hubs.length > 4 ? ` +${p.hubs.length - 4}` : ''}
+                    </td>
+                    <td className="px-3 py-3 text-right font-mono text-xs font-semibold text-[#141C24] tabular-nums whitespace-nowrap">
+                      {loaded.toLocaleString()}
+                      {loaded < p.totalRoutesOnSource && (
+                        <div className="text-[10px] font-normal text-[#64748B]">
+                          of {p.totalRoutesOnSource.toLocaleString()}
+                        </div>
+                      )}
+                    </td>
+                    <td className="px-3.5 py-3 text-right whitespace-nowrap">
+                      <div className="flex items-center justify-end gap-1.5">
+                        <button
+                          type="button"
+                          onClick={() => onExploreAirline(p.code)}
+                          className="rounded-lg border border-[#D7DCE2] bg-white px-2.5 py-1 text-xs font-medium text-[#141C24] hover:border-[#006FCF] hover:text-[#006FCF] cursor-pointer"
+                        >
+                          Map
+                        </button>
+                        <a
+                          href={p.bookingUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1 rounded-lg bg-[#006FCF] px-2.5 py-1 text-xs font-semibold text-white hover:bg-[#0058A8]"
+                        >
+                          Site
+                          <ExternalLink className="h-3 w-3" />
+                        </a>
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      {/* Removed partners footer */}
+      <div className="mt-4 text-xs text-[#64748B]">
+        Transfers are irreversible once submitted — always confirm award space directly on the airline site first.
+        Route data compiled from{' '}
+        <a
+          href="https://whatflieswhere.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#006FCF] hover:underline"
+        >
+          WhatFliesWhere
+        </a>{' '}
+        (schedules checked as of Dec 20, 2026). Note: Points Atlas intentionally excludes fares, award pricing, and booking checkout.
+      </div>
+    </div>
+  );
+}

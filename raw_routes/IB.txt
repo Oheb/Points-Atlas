@@ -1,0 +1,116 @@
+Iberia (IB) nonstop routes: 280 from 110 airports.
+
+From Madrid (MAD): Barcelona (BCN) 87 a week; London (LHR) 56 a week; Paris (ORY) 52 a week; Rome (FCO) 44 a week; Lisbon (LIS) 42 a week; Geneva (GVA) 40 a week; Málaga (AGP) 34 a week; Bilbao (BIO) 34 a week; Porto (OPO) 28 a week; Seville (SVQ) 28 a week; A Coruña (LCG) 27 a week; Zürich (ZRH) 27 a week; Amsterdam (AMS) 25 a week; Jerez de la Frontera (XRY) 25 a week; Brussels (BRU) 24 a week; Milan (LIN) 24 a week; Melilla (MLN) 24 a week; València (VLC) 24 a week; Aviles (OVD) 23 a week; Düsseldorf (DUS) 22 a week; Vigo (VGO) 22 a week; Vienna (VIE) 22 a week; Alicante (ALC) 21 a week; Berlin (BER) 21 a week; Bologna (BLQ) 21 a week; Bogotá (BOG) 21 a week; Paris (CDG) 21 a week; Buenos Aires (EZE) 21 a week; Lyon (LYS) 21 a week; Menorca (MAH) 21 a week; Mexico City (MEX) 21 a week; Marseille (MRS) 21 a week; Milan (MXP) 21 a week; Nice (NCE) 21 a week; Santander (SDR) 21 a week; Venice (VCE) 21 a week; Donostia / San Sebastián (EAS) 20 a week; Frankfurt am Main (FRA) 20 a week; Almería (LEI) 20 a week; Munich (MUC) 20 a week; Pamplona (PNA) 20 a week; Toulouse (TLS) 20 a week; Granada (GRX) 18 a week, until May 5, 2027, then again from May 27, 2027; Santo Domingo (SDQ) 18 a week; Lima (LIM) 16 a week; Santiago de Compostela (SCQ) 16 a week; Bordeaux (BOD) 14 a week; São Paulo (GRU) 14 a week; Hamburg (HAM) 14 a week; New York (JFK) 14 a week; Miami (MIA) 14 a week; Naples (NAP) 14 a week; San Juan (SJU) 14 a week; London (LGW) 13 a week; Santiago (SCL) 13 a week; Athens (ATH) 11 a week; Badajoz (BJZ) 11 a week, from Jan 1, 2027; Prague (PRG) 11 a week; Recife (REC) 11 a week; Dakar (DSS) 10 a week; Fortaleza (FOR) 10 a week; Stockholm (ARN) 7 a week; Boston (BOS) 7 a week; Budapest (BUD) 7 a week; Casablanca (CMN) 7 a week; Copenhagen (CPH) 7 a week; Guatemala City (GUA) 7 a week; Montevideo (MVD) 7 a week; Chicago (ORD) 7 a week; San José (SJO) 7 a week; Tangier (TNG) 7 a week; Turin (TRN) 7 a week; Quito (UIO) 7 a week; Oslo (OSL) 6 a week; Nantes (NTE) 5 a week; Strasbourg (SXB) 5 a week, until Jul 15, 2027, then again from Aug 30, 2027; Caracas (CCS) 4 a week; Castelló de la Plana (CDT) 4 a week; Dallas (DFW) 4 a week; Rio de Janeiro (GIG) 4 a week; Washington (IAD) 4 a week; Orlando (MCO) 4 a week; San Francisco (SFO) 4 a week, from Apr 7, 2027; Toronto (YYZ) 4 a week, from Mar 28, 2027; Florence (FLR) 3 a week; Guayaquil (GYE) 3 a week; Los Angeles (LAX) 3 a week; Monterrey (MTY) 3 a week; Tokyo (NRT) 3 a week; Panama City (PTY) 3 a week; Logroño (RJL) 3 a week, until Dec 22, 2026, then again from Jan 6, 2027; Rovaniemi (RVN) 3 a week, until Feb 27, 2027; Algiers (ALG) 2 a week, until Mar 27, 2027; Dubrovnik (DBV) 2 a week, from Mar 4, 2027; Madeira (FNC) 2 a week, from Feb 24, 2027; Santorini (JTR) 2 a week, from Jun 4, 2027; La Seu d'Urgell Pyrenees and Andorra (LEU) 2 a week, until Dec 27, 2026; Manchester (MAN) 2 a week; Split (SPU) 2 a week, from Mar 31, 2027; Tivat (TIV) 2 a week, from Aug 7, 2027; Tromsø (TOS) 2 a week, until Feb 28, 2027; Ibiza (IBZ) 1 a week; Reykjavík (KEF) 1 a week, from Feb 27, 2027; Doha (DOH) from Jan 1, 2027; Newark (EWR) from Mar 28, 2027; Malta (MLA) from Jul 17, 2027.
+From Mallorca (PMI): Menorca (MAH) 65 a week; Ibiza (IBZ) 64 a week; València (VLC) 5 a week; León (LEN) 4 a week; Lleida (ILD) 3 a week; Almería (LEI) 3 a week, from Dec 22, 2026; Valladolid (VLL) 3 a week, until Jan 6, 2027, then again from Jul 16, 2027; Bilbao (BIO) 2 a week; La Seu d'Urgell Pyrenees and Andorra (LEU) 2 a week, until Dec 27, 2026; Badajoz (BJZ) 1 a week, until Jan 5, 2027; Melilla (MLN) 1 a week, from Dec 29, 2026; Vigo (VGO) 1 a week, until Jan 6, 2027; Nice (NCE) from Jun 5, 2027.
+From Melilla (MLN): Málaga (AGP) 54 a week; Madrid (MAD) 24 a week; Almería (LEI) 7 a week; Granada (GRX) 5 a week, until May 3, 2027, then again from May 27, 2027; Seville (SVQ) 3 a week; Barcelona (BCN) 1 a week, until Jan 30, 2027, then again from Feb 13, 2027; Gran Canaria (LPA) 1 a week; Mallorca (PMI) 1 a week, until Mar 25, 2027.
+From Barcelona (BCN): Madrid (MAD) 87 a week; Badajoz (BJZ) 5 a week; León (LEN) 5 a week; València (VLC) 5 a week; Pamplona (PNA) 3 a week; Melilla (MLN) 1 a week, until Jan 30, 2027, then again from Feb 13, 2027; Buenos Aires (EZE).
+From València (VLC): Madrid (MAD) 24 a week; Ibiza (IBZ) 11 a week; Mallorca (PMI) 7 a week; Seville (SVQ) 7 a week; Málaga (AGP) 5 a week; Barcelona (BCN) 4 a week; Menorca (MAH) 4 a week.
+From Bilbao (BIO): Madrid (MAD) 34 a week; Ibiza (IBZ) 2 a week; Santiago de Compostela (SCQ) 2 a week, until Dec 22, 2026, then again from Jan 7, 2027; Mallorca (PMI) 1 a week; Strasbourg (SXB) 1 a week, until Dec 22, 2026.
+From Málaga (AGP): Melilla (MLN) 54 a week; Madrid (MAD) 41 a week; València (VLC) 5 a week; Nice (NCE) from Apr 3, 2027.
+From Ibiza (IBZ): Mallorca (PMI) 65 a week; València (VLC) 11 a week; Alicante (ALC) 6 a week; Bilbao (BIO) 2 a week.
+From Almería (LEI): Madrid (MAD) 20 a week; Melilla (MLN) 8 a week; Seville (SVQ) 8 a week; Mallorca (PMI) 2 a week.
+From Seville (SVQ): Madrid (MAD) 23 a week; València (VLC) 9 a week; Almería (LEI) 8 a week; Melilla (MLN) 3 a week.
+From Badajoz (BJZ): Madrid (MAD) 11 a week, from Jan 1, 2027; Barcelona (BCN) 4 a week; Mallorca (PMI) 3 a week, from Dec 22, 2026 to Jan 5, 2027.
+From León (LEN): Barcelona (BCN) 5 a week; Mallorca (PMI) 4 a week; Gran Canaria (LPA) 1 a week, until Jan 4, 2027.
+From Menorca (MAH): Mallorca (PMI) 65 a week; Madrid (MAD) 21 a week; València (VLC) 4 a week.
+From Nice (NCE): Madrid (MAD) 21 a week; Ibiza (IBZ) 1 a week, from Apr 3, 2027; Mallorca (PMI) from Jun 5, 2027.
+From Alicante (ALC): Madrid (MAD) 21 a week; Ibiza (IBZ) 6 a week.
+From Granada (GRX): Madrid (MAD) 18 a week, until May 5, 2027, then again from May 27, 2027; Melilla (MLN) 6 a week.
+From Geneva (GVA): Madrid (MAD) 41 a week; Ibiza (IBZ) from Jul 17, 2027.
+From La Seu d'Urgell Pyrenees and Andorra (LEU): Madrid (MAD) 2 a week, until Dec 27, 2026; Mallorca (PMI) 2 a week, until Dec 27, 2026.
+From Gran Canaria (LPA): León (LEN) 1 a week, until Jan 4, 2027; Melilla (MLN) 1 a week.
+From Pamplona (PNA): Madrid (MAD) 21 a week; Barcelona (BCN) 3 a week.
+From Logroño (RJL): Madrid (MAD) 3 a week, until Dec 23, 2026, then again from Jan 7, 2027; Mallorca (PMI) 2 a week, from Aug 10, 2027.
+From Santiago de Compostela (SCQ): Madrid (MAD) 16 a week; Bilbao (BIO) 2 a week, until Dec 22, 2026, then again from Jan 7, 2027.
+From Strasbourg (SXB): Madrid (MAD) 7 a week; Bilbao (BIO) 2 a week.
+From Vigo (VGO): Madrid (MAD) 22 a week; Mallorca (PMI) 2 a week, until Jan 6, 2027.
+From Algiers (ALG): Madrid (MAD) 2 a week, until Mar 27, 2027.
+From Amsterdam (AMS): Madrid (MAD) 25 a week.
+From Stockholm (ARN): Madrid (MAD) 7 a week.
+From Athens (ATH): Madrid (MAD) 11 a week.
+From Berlin (BER): Madrid (MAD) 21 a week.
+From Bologna (BLQ): Madrid (MAD) 21 a week.
+From Bordeaux (BOD): Madrid (MAD) 14 a week.
+From Bogotá (BOG): Madrid (MAD) 21 a week.
+From Boston (BOS): Madrid (MAD) 7 a week.
+From Brussels (BRU): Madrid (MAD) 24 a week.
+From Budapest (BUD): Madrid (MAD) 7 a week.
+From Caracas (CCS): Madrid (MAD) 5 a week.
+From Paris (CDG): Madrid (MAD) 21 a week.
+From Castelló de la Plana (CDT): Madrid (MAD) 4 a week.
+From Casablanca (CMN): Madrid (MAD) 7 a week.
+From Copenhagen (CPH): Madrid (MAD) 7 a week.
+From Dubrovnik (DBV): Madrid (MAD) 2 a week, from Mar 4, 2027.
+From Dallas (DFW): Madrid (MAD) 4 a week.
+From Dakar (DSS): Madrid (MAD) 10 a week.
+From Düsseldorf (DUS): Madrid (MAD) 22 a week.
+From Donostia / San Sebastián (EAS): Madrid (MAD) 20 a week.
+From Edinburgh (EDI): Madrid (MAD) from Mar 20, 2027.
+From Newark (EWR): Madrid (MAD) from Mar 28, 2027.
+From Buenos Aires (EZE): Madrid (MAD) 21 a week.
+From Rome (FCO): Madrid (MAD) 44 a week.
+From Florence (FLR): Madrid (MAD) 3 a week.
+From Madeira (FNC): Madrid (MAD) 2 a week, from Feb 24, 2027.
+From Fortaleza (FOR): Madrid (MAD) 10 a week.
+From Frankfurt am Main (FRA): Madrid (MAD) 21 a week.
+From Rio de Janeiro (GIG): Madrid (MAD) 4 a week.
+From São Paulo (GRU): Madrid (MAD) 14 a week.
+From Guayaquil (GYE): Madrid (MAD) 3 a week.
+From Hamburg (HAM): Madrid (MAD) 14 a week.
+From Washington (IAD): Madrid (MAD) 4 a week.
+From Lleida (ILD): Mallorca (PMI) 3 a week.
+From New York (JFK): Madrid (MAD) 14 a week.
+From Santorini (JTR): Madrid (MAD) 4 a week, from Jun 4, 2027.
+From Los Angeles (LAX): Madrid (MAD) 2 a week, from Dec 23, 2026.
+From A Coruña (LCG): Madrid (MAD) 27 a week.
+From London (LGW): Madrid (MAD) 13 a week.
+From London (LHR): Madrid (MAD) 56 a week.
+From Lima (LIM): Madrid (MAD) 16 a week.
+From Milan (LIN): Madrid (MAD) 24 a week.
+From Lisbon (LIS): Madrid (MAD) 51 a week.
+From Lyon (LYS): Madrid (MAD) 21 a week.
+From Manchester (MAN): Madrid (MAD) 2 a week.
+From Orlando (MCO): Madrid (MAD) 4 a week.
+From Mexico City (MEX): Madrid (MAD) 21 a week.
+From Miami (MIA): Madrid (MAD) 14 a week.
+From Malta (MLA): Madrid (MAD) from Jul 17, 2027.
+From Marseille (MRS): Madrid (MAD) 21 a week.
+From Monterrey (MTY): Madrid (MAD) 3 a week.
+From Munich (MUC): Madrid (MAD) 21 a week.
+From Montevideo (MVD): Madrid (MAD) 7 a week.
+From Milan (MXP): Madrid (MAD) 21 a week.
+From Naples (NAP): Madrid (MAD) 14 a week.
+From Tokyo (NRT): Madrid (MAD) 3 a week.
+From Nantes (NTE): Madrid (MAD) 7 a week.
+From Porto (OPO): Madrid (MAD) 28 a week.
+From Chicago (ORD): Madrid (MAD) 7 a week.
+From Paris (ORY): Madrid (MAD) 52 a week.
+From Oslo (OSL): Madrid (MAD) 6 a week.
+From Aviles (OVD): Madrid (MAD) 24 a week.
+From Prague (PRG): Madrid (MAD) 11 a week.
+From Panama City (PTY): Madrid (MAD) 3 a week.
+From Recife (REC): Madrid (MAD) 11 a week.
+From Rovaniemi (RVN): Madrid (MAD) 3 a week, until Feb 27, 2027.
+From San Salvador (SAL): Madrid (MAD) 7 a week.
+From Santiago (SCL): Madrid (MAD) 13 a week.
+From Santo Domingo (SDQ): Madrid (MAD) 18 a week.
+From Santander (SDR): Madrid (MAD) 21 a week.
+From San Francisco (SFO): Madrid (MAD) 4 a week, from Apr 7, 2027.
+From San José (SJO): Madrid (MAD) 7 a week.
+From San Juan (SJU): Madrid (MAD) 14 a week.
+From Split (SPU): Madrid (MAD) 2 a week, from Mar 31, 2027.
+From Toulouse (TLS): Madrid (MAD) 20 a week.
+From Tangier (TNG): Madrid (MAD) 7 a week.
+From Tromsø (TOS): Madrid (MAD) 2 a week, until Feb 28, 2027.
+From Turin (TRN): Madrid (MAD) 7 a week.
+From Quito (UIO): Madrid (MAD) 7 a week.
+From Venice (VCE): Madrid (MAD) 21 a week.
+From Vienna (VIE): Madrid (MAD) 22 a week.
+From Valladolid (VLL): Mallorca (PMI) 4 a week, until Jan 6, 2027, then again from Jul 16, 2027.
+From Jerez de la Frontera (XRY): Madrid (MAD) 25 a week.
+From Toronto (YYZ): Madrid (MAD) 5 a week, from Mar 29, 2027.
+From Zürich (ZRH): Madrid (MAD) 27 a week.
+
+Schedules checked between Oct 26, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/iberia?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

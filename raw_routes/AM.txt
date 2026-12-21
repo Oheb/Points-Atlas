@@ -1,0 +1,117 @@
+Aeroméxico (AM) nonstop routes: 267 from 111 airports.
+
+From Mexico City (MEX): Cancún (CUN) 107 a week; Monterrey (MTY) 73 a week; Guadalajara (GDL) 70 a week; Merida (MID) 66 a week; Tijuana (TIJ) 62 a week; Heroica Veracruz (VER) 40 a week; Villahermosa (VSA) 39 a week; Puerto Vallarta (PVR) 37 a week; Cabo (SJD) 35 a week; Los Angeles (LAX) 34 a week; Chihuahua (CUU) 33 a week; Hermosillo (HMO) 33 a week; Oaxaca (OAX) 33 a week; Leon (BJX) 32 a week; Ciudad Juárez (CJS) 28 a week; Tuxtla Gutiérrez (TGZ) 27 a week; Aguascalientes (AGU) 26 a week; Miami (MIA) 26 a week; Santiago de Querétaro (QRO) 26 a week; San Luis Potosi (SLP) 26 a week; Torreón (TRC) 26 a week; Tampico (TAM) 25 a week; Bogotá (BOG) 21 a week; Guatemala City (GUA) 21 a week; La Paz (LAP) 21 a week; San Francisco (SFO) 21 a week; Culiacán (CUL) 20 a week; New York (JFK) 20 a week; Minatitlán (MTT) 20 a week; Durango (DGO) 19 a week; Orlando (MCO) 19 a week; Chicago (ORD) 19 a week; Tapachula (TAP) 19 a week; Madrid (MAD) 18 a week; Mexicali (MXL) 16 a week; Huatulco (HUX) 15 a week; Ixtapa (ZIH) 15 a week; Acapulco (ACA) 14 a week; Cozumel (CZM) 14 a week; Houston (IAH) 14 a week; Morelia (MLM) 14 a week; Mazatlán (MZT) 14 a week; Puerto Escondido (PXM) 14 a week; San José (SJO) 14 a week; Vancouver (YVR) 14 a week; Manzanillo (ZLO) 14 a week; Ciudad Obregón (CEN) 13 a week; Ciudad del Carmen (CME) 13 a week; Las Vegas (LAS) 13 a week; Campeche (CPE) 12 a week; Denver (DEN) 12 a week; Los Mochis (LMM) 12 a week; Zacatecas (ZCL) 12 a week; Buenos Aires (EZE) 10 a week; Amsterdam (AMS) 7 a week; Austin (AUS) 7 a week; Boston (BOS) 7 a week; Paris (CDG) 7 a week; Colima (CLQ) 7 a week; Cartagena (CTG) 7 a week; Chetumal (CTM) 7 a week; Dallas (DFW) 7 a week; Newark (EWR) 7 a week; Fort Lauderdale (FLL) 7 a week, from Jan 14, 2027; São Paulo (GRU) 7 a week; Havana (HAV) 7 a week; Washington (IAD) 7 a week; London (LHR) 7 a week; Lima (LIM) 7 a week; Matamoros (MAM) 7 a week; Medellín (MDE) 7 a week; Nuevo Laredo (NLD) 7 a week; Portland (PDX) 7 a week, from Jan 21, 2027; Philadelphia (PHL) 7 a week; Phoenix (PHX) 7 a week; Panama City (PTY) 7 a week; Punta Cana (PUJ) 7 a week; Raleigh (RDU) 7 a week; Reynosa (REX) 7 a week; San Salvador (SAL) 7 a week; San Antonio (SAT) 7 a week; Santo Domingo (SDQ) 7 a week; Seattle (SEA) 7 a week; Santa Ana (SNA) 7 a week, from Jan 11, 2027; Tampa (TPA) 7 a week; Tepic (TPQ) 7 a week; Montreal (YUL) 7 a week; Toronto (YYZ) 7 a week; Barcelona (BCN) 6 a week; Salt Lake City (SLC) 6 a week; Quito (UIO) 6 a week; Nashville (BNA) 4 a week, from Jun 13, 2027; Caracas (CCS) 4 a week, from Apr 2, 2027; Cali (CLO) 4 a week; Rome (FCO) 4 a week; New Orleans (MSY) 4 a week, from Jun 17, 2027; Milan (MXP) 4 a week, from Mar 28, 2027; San Pedro Sula (SAP) 4 a week; Santiago (SCL) 4 a week, until Apr 11, 2027; Palmerola (XPL) 4 a week; Managua (MGA) 3 a week; Nassau (NAS) 3 a week, from Mar 19, 2027; Montego Bay (MBJ) 2 a week, from Mar 18, 2027.
+From Guadalajara (GDL): Mexico City (MEX) 72 a week; Los Angeles (LAX) 13 a week; Fresno (FAT) 7 a week, from Jan 1, 2027; New York (JFK) 7 a week, until Jan 2, 2027; San Francisco (SFO) 7 a week, until Jan 17, 2027, then again from Jun 24, 2027; Salt Lake City (SLC) 7 a week; Sacramento (SMF) 7 a week, until Jan 17, 2027, then again from Apr 1, 2027; Seattle (SEA) 6 a week, until Jan 10, 2027; Madrid (MAD) 5 a week; Chicago (ORD) 5 a week, until Jan 17, 2027, then again from Apr 1, 2027; Paris (CDG) 3 a week, from Apr 13, 2027; Mexico City (NLU) 2 a week.
+From Monterrey (MTY): Mexico City (MEX) 72 a week; Atlanta (ATL) 7 a week; Detroit (DTW) 7 a week; Seoul (ICN) 7 a week; Orlando (MCO) 7 a week, until Jan 3, 2027; Tokyo (NRT) 7 a week, from Jan 1, 2027; Madrid (MAD) 5 a week; Mexico City (NLU) 4 a week; Paris (CDG) 3 a week.
+From Mexico City (NLU): Cancún (CUN) 7 a week; Durango (DGO) 7 a week; Merida (MID) 7 a week; Oaxaca (OAX) 7 a week; Puerto Vallarta (PVR) 7 a week; Heroica Veracruz (VER) 7 a week; Guadalajara (GDL) 4 a week; Monterrey (MTY) 4 a week.
+From Cancún (CUN): Mexico City (MEX) 109 a week; Mexico City (NLU) 6 a week; Miami (MIA) 4 a week, until Jan 10, 2027; Raleigh (RDU) 4 a week, until Apr 11, 2027.
+From Atlanta (ATL): Leon (BJX) 7 a week; Monterrey (MTY) 7 a week; Santiago de Querétaro (QRO) 7 a week.
+From Paris (CDG): Mexico City (MEX) 7 a week; Guadalajara (GDL) 3 a week, from Apr 14, 2027; Monterrey (MTY) 3 a week.
+From New York (JFK): Mexico City (MEX) 21 a week; Guadalajara (GDL) 7 a week, until Jan 3, 2027; Monterrey (MTY) 7 a week, until Jan 3, 2027, then again from Jun 25, 2027.
+From Madrid (MAD): Mexico City (MEX) 19 a week; Guadalajara (GDL) 5 a week; Monterrey (MTY) 5 a week.
+From Santiago de Querétaro (QRO): Mexico City (MEX) 26 a week; Atlanta (ATL) 7 a week; Detroit (DTW) 6 a week.
+From Leon (BJX): Mexico City (MEX) 32 a week; Atlanta (ATL) 7 a week.
+From Durango (DGO): Mexico City (MEX) 19 a week; Mexico City (NLU) 7 a week.
+From Detroit (DTW): Monterrey (MTY) 7 a week; Santiago de Querétaro (QRO) 5 a week.
+From Los Angeles (LAX): Mexico City (MEX) 34 a week; Guadalajara (GDL) 14 a week.
+From Orlando (MCO): Mexico City (MEX) 19 a week; Monterrey (MTY) 7 a week, until Jan 3, 2027.
+From Miami (MIA): Mexico City (MEX) 26 a week; Cancún (CUN) 5 a week, until Jan 11, 2027.
+From Merida (MID): Mexico City (MEX) 66 a week; Mexico City (NLU) 7 a week.
+From Oaxaca (OAX): Mexico City (MEX) 33 a week; Mexico City (NLU) 7 a week.
+From Chicago (ORD): Mexico City (MEX) 20 a week; Guadalajara (GDL) 5 a week, until Jan 17, 2027.
+From Puerto Vallarta (PVR): Mexico City (MEX) 37 a week; Mexico City (NLU) 7 a week.
+From Raleigh (RDU): Mexico City (MEX) 7 a week; Cancún (CUN) 4 a week.
+From Seattle (SEA): Mexico City (MEX) 7 a week; Guadalajara (GDL) 6 a week, until Jan 10, 2027, then again from Jun 24, 2027.
+From San Francisco (SFO): Mexico City (MEX) 20 a week; Guadalajara (GDL) 5 a week, until Jan 17, 2027.
+From Salt Lake City (SLC): Guadalajara (GDL) 7 a week; Mexico City (MEX) 6 a week.
+From Heroica Veracruz (VER): Mexico City (MEX) 40 a week; Mexico City (NLU) 7 a week.
+From Acapulco (ACA): Mexico City (MEX) 14 a week.
+From Aguascalientes (AGU): Mexico City (MEX) 26 a week.
+From Amsterdam (AMS): Mexico City (MEX) 7 a week.
+From Austin (AUS): Mexico City (MEX) 7 a week.
+From Barcelona (BCN): Mexico City (MEX) 6 a week.
+From Nashville (BNA): Mexico City (MEX) 4 a week, from Jun 14, 2027.
+From Bogotá (BOG): Mexico City (MEX) 21 a week.
+From Boston (BOS): Mexico City (MEX) 7 a week.
+From Caracas (CCS): Mexico City (MEX) 4 a week, from Apr 2, 2027.
+From Ciudad Obregón (CEN): Mexico City (MEX) 13 a week.
+From Ciudad Juárez (CJS): Mexico City (MEX) 28 a week.
+From Cali (CLO): Mexico City (MEX) 4 a week.
+From Colima (CLQ): Mexico City (MEX) 7 a week.
+From Ciudad del Carmen (CME): Mexico City (MEX) 13 a week.
+From Campeche (CPE): Mexico City (MEX) 12 a week.
+From Cartagena (CTG): Mexico City (MEX) 7 a week.
+From Chetumal (CTM): Mexico City (MEX) 7 a week.
+From Culiacán (CUL): Mexico City (MEX) 20 a week.
+From Chihuahua (CUU): Mexico City (MEX) 33 a week.
+From Cozumel (CZM): Mexico City (MEX) 7 a week.
+From Denver (DEN): Mexico City (MEX) 12 a week.
+From Dallas (DFW): Mexico City (MEX) 7 a week.
+From Newark (EWR): Mexico City (MEX) 7 a week.
+From Buenos Aires (EZE): Mexico City (MEX) 10 a week.
+From Fresno (FAT): Guadalajara (GDL) 7 a week, from Jan 1, 2027 to Jan 17, 2027.
+From Rome (FCO): Mexico City (MEX) 4 a week.
+From Fort Lauderdale (FLL): Mexico City (MEX) 7 a week, from Jan 14, 2027.
+From São Paulo (GRU): Mexico City (MEX) 7 a week.
+From Guatemala City (GUA): Mexico City (MEX) 21 a week.
+From Havana (HAV): Mexico City (MEX) 7 a week.
+From Hermosillo (HMO): Mexico City (MEX) 33 a week.
+From Huatulco (HUX): Mexico City (MEX) 15 a week.
+From Washington (IAD): Mexico City (MEX) 7 a week.
+From Houston (IAH): Mexico City (MEX) from Mar 30, 2027.
+From Seoul (ICN): Mexico City (MEX) 7 a week.
+From La Paz (LAP): Mexico City (MEX) 21 a week.
+From Las Vegas (LAS): Mexico City (MEX) 12 a week.
+From London (LHR): Mexico City (MEX) 7 a week.
+From Lima (LIM): Mexico City (MEX) 7 a week.
+From Los Mochis (LMM): Mexico City (MEX) 10 a week.
+From Matamoros (MAM): Mexico City (MEX) 7 a week.
+From Montego Bay (MBJ): Mexico City (MEX) 1 a week, from Mar 18, 2027.
+From Medellín (MDE): Mexico City (MEX) 7 a week.
+From Managua (MGA): Mexico City (MEX) 3 a week.
+From Morelia (MLM): Mexico City (MEX) 14 a week.
+From New Orleans (MSY): Mexico City (MEX) 4 a week, from Jun 17, 2027.
+From Minatitlán (MTT): Mexico City (MEX) 20 a week.
+From Mexicali (MXL): Mexico City (MEX) 17 a week.
+From Milan (MXP): Mexico City (MEX) 1 a week, from Mar 29, 2027.
+From Mazatlán (MZT): Mexico City (MEX) 14 a week.
+From Nassau (NAS): Mexico City (MEX) 1 a week, from Mar 19, 2027.
+From Nuevo Laredo (NLD): Mexico City (MEX) 7 a week.
+From Tokyo (NRT): Mexico City (MEX) 7 a week.
+From Portland (PDX): Mexico City (MEX) 7 a week, from Jan 22, 2027.
+From Philadelphia (PHL): Mexico City (MEX) 7 a week.
+From Phoenix (PHX): Mexico City (MEX) 7 a week.
+From Panama City (PTY): Mexico City (MEX) 7 a week.
+From Punta Cana (PUJ): Mexico City (MEX) 7 a week.
+From Puerto Escondido (PXM): Mexico City (MEX) 14 a week.
+From Reynosa (REX): Mexico City (MEX) 7 a week.
+From San Salvador (SAL): Mexico City (MEX) 7 a week.
+From San Pedro Sula (SAP): Mexico City (MEX) 4 a week.
+From San Antonio (SAT): Mexico City (MEX) 7 a week.
+From Santiago (SCL): Mexico City (MEX) 4 a week.
+From Santo Domingo (SDQ): Mexico City (MEX) 7 a week.
+From Cabo (SJD): Mexico City (MEX) 35 a week.
+From San José (SJO): Mexico City (MEX) 14 a week.
+From San Luis Potosi (SLP): Mexico City (MEX) 26 a week.
+From Sacramento (SMF): Guadalajara (GDL) 7 a week, until Jan 18, 2027, then again from Apr 2, 2027.
+From Santa Ana (SNA): Mexico City (MEX) 7 a week, from Jan 11, 2027.
+From Tampico (TAM): Mexico City (MEX) 25 a week.
+From Tapachula (TAP): Mexico City (MEX) 19 a week.
+From Tuxtla Gutiérrez (TGZ): Mexico City (MEX) 26 a week.
+From Tijuana (TIJ): Mexico City (MEX) 63 a week.
+From Tampa (TPA): Mexico City (MEX) 7 a week.
+From Tepic (TPQ): Mexico City (MEX) 6 a week.
+From Torreón (TRC): Mexico City (MEX) 26 a week.
+From Quito (UIO): Mexico City (MEX) 6 a week.
+From Villahermosa (VSA): Mexico City (MEX) 39 a week.
+From Palmerola (XPL): Mexico City (MEX) 4 a week.
+From Montreal (YUL): Mexico City (MEX) 7 a week.
+From Vancouver (YVR): Mexico City (MEX) 14 a week.
+From Toronto (YYZ): Mexico City (MEX) 7 a week.
+From Zacatecas (ZCL): Mexico City (MEX) 12 a week.
+From Ixtapa (ZIH): Mexico City (MEX) 15 a week.
+From Manzanillo (ZLO): Mexico City (MEX) 14 a week.
+
+Schedules checked between Nov 28, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/aeromexico?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.

@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+
+# Large downloaded airport reference CSV (re-downloaded via OurAirports in scripts/build_data.py)
+raw_routes/airports.csv

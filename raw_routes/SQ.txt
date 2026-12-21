@@ -1,0 +1,83 @@
+Singapore Airlines (SQ) nonstop routes: 164 from 81 airports.
+
+From Singapore (SIN): Jakarta (CGK) 58 a week; Kuala Lumpur (KUL) 54 a week, until Jul 21, 2027, then again from Aug 5, 2027; Bangkok (BKK) 49 a week; Bali (DPS) 42 a week; Phuket (HKT) 42 a week; Hong Kong (HKG) 35 a week; Melbourne (MEL) 35 a week; Manila (MNL) 35 a week, until May 2, 2027, then again from Jun 4, 2027; Penang (PEN) 35 a week, until Apr 9, 2027, then again from Apr 25, 2027; London (LHR) 28 a week; Perth (PER) 28 a week; Shanghai (PVG) 28 a week; Sydney (SYD) 28 a week; Ho Chi Minh City (SGN) 27 a week, until Jun 27, 2027, then again from Jul 27, 2027; Seoul (ICN) 26 a week; Brisbane (BNE) 23 a week; Da Nang (DAD) 21 a week; Hanoi (HAN) 21 a week, until Jul 6, 2027, then again from Aug 3, 2027; Tokyo (HND) 21 a week; Osaka (KIX) 21 a week; Phnom Penh (Boeng Khyang) (KTI) 21 a week; Beijing (PEK) 21 a week; Surabaya (SUB) 21 a week; Frankfurt am Main (FRA) 20 a week; Medan (KNO) 15 a week; Auckland (AKL) 14 a week; Mumbai (BOM) 14 a week; Guangzhou (CAN) 14 a week, until Jul 12, 2027, then again from Aug 5, 2027; Kochi (COK) 14 a week; New Delhi (DEL) 14 a week; London (LGW) 14 a week, until Mar 26, 2027, then again from Apr 9, 2027; Chennai (MAA) 14 a week; Maldives (MLE) 14 a week; Tokyo (NRT) 14 a week; Taipei City (TPE) 14 a week, until Jun 20, 2027, then again from Jul 13, 2027; Adelaide (ADL) 12 a week; Bengaluru (BLR) 12 a week, until Jul 8, 2027, then again from Jul 29, 2027; Christchurch (CHC) 12 a week, until Mar 27, 2027, then again from Apr 15, 2027; Hyderabad (HYD) 12 a week, until Jun 19, 2027, then again from Jul 13, 2027; Siem Reap (SAI) 12 a week; Paris (CDG) 11 a week; Los Angeles (LAX) 10 a week; Munich (MUC) 10 a week, until Jul 11, 2027, then again from Jul 25, 2027; Amsterdam (AMS) 7 a week; Bandar Seri Begawan (BWN) 7 a week, from Jan 1, 2027; Kolkata (CCU) 7 a week; Cebu (CEB) 7 a week, until Jun 30, 2027, then again from Jul 21, 2027; Chongqing (CKG) 7 a week; Colombo (CMB) 7 a week, until May 13, 2027, then again from Jun 19, 2027; Cairns (CNS) 7 a week, until May 13, 2027, then again from Jun 1, 2027; Copenhagen (CPH) 7 a week; Sapporo (CTS) 7 a week, until Feb 28, 2027; Dhaka (DAC) 7 a week; Fukuoka (FUK) 7 a week; Hangzhou (HGH) 7 a week, until Mar 26, 2027; Kathmandu (KTM) 7 a week; Manchester (MAN) 7 a week, until May 2, 2027, then again from May 21, 2027; Milan (MXP) 7 a week; Nagoya (NGO) 7 a week; Beijing (PKX) 7 a week; Busan (PUS) 7 a week, from Jan 1, 2027; Yangon (RGN) 7 a week, until Mar 10, 2027, then again from Mar 25, 2027; Shenzhen (SZX) 7 a week; Chengdu (TFU) 7 a week, until Jun 20, 2027, then again from Jul 11, 2027; Sydney (WSI) 7 a week, until Mar 2, 2027, then again from Mar 18, 2027; Xiamen (XMN) 7 a week, until Apr 10, 2027, then again from Apr 30, 2027; Zürich (ZRH) 7 a week; New York (JFK) 6 a week; Johannesburg (JNB) 6 a week; San Francisco (SFO) 6 a week; Ahmedabad (AMD) 5 a week; Barcelona (BCN) 5 a week; Darwin (DRW) 5 a week, until May 25, 2027, then again from Jun 10, 2027; Seattle (SEA) 5 a week; Brussels (BRU) 4 a week; Istanbul (IST) 4 a week, until Jul 9, 2027, then again from Jul 23, 2027; Rome (FCO) 3 a week; Riyadh (RUH) 3 a week, from Mar 28, 2027; Newark (EWR) 2 a week; Dubai (DXB) from May 4, 2027.
+From Frankfurt am Main (FRA): Singapore (SIN) 20 a week; New York (JFK) 7 a week.
+From New York (JFK): Frankfurt am Main (FRA) 7 a week, until May 23, 2027, then again from Jun 17, 2027; Singapore (SIN) 5 a week.
+From Los Angeles (LAX): Singapore (SIN) 10 a week; Tokyo (NRT) 7 a week.
+From Tokyo (NRT): Singapore (SIN) 14 a week; Los Angeles (LAX) 5 a week.
+From Adelaide (ADL): Singapore (SIN) 12 a week.
+From Auckland (AKL): Singapore (SIN) 14 a week.
+From Ahmedabad (AMD): Singapore (SIN) 7 a week.
+From Amsterdam (AMS): Singapore (SIN) 7 a week.
+From Barcelona (BCN): Singapore (SIN) 5 a week.
+From Bangkok (BKK): Singapore (SIN) 49 a week.
+From Bengaluru (BLR): Singapore (SIN) 14 a week.
+From Brisbane (BNE): Singapore (SIN) 28 a week.
+From Mumbai (BOM): Singapore (SIN) 14 a week.
+From Brussels (BRU): Singapore (SIN) 4 a week.
+From Bandar Seri Begawan (BWN): Singapore (SIN) 7 a week.
+From Guangzhou (CAN): Singapore (SIN) 14 a week.
+From Kolkata (CCU): Singapore (SIN) 5 a week.
+From Paris (CDG): Singapore (SIN) 11 a week.
+From Cebu (CEB): Singapore (SIN) 7 a week.
+From Jakarta (CGK): Singapore (SIN) 63 a week, until Apr 19, 2027, then again from May 8, 2027.
+From Christchurch (CHC): Singapore (SIN) 12 a week.
+From Chongqing (CKG): Singapore (SIN) 7 a week, until Jul 1, 2027, then again from Aug 11, 2027.
+From Colombo (CMB): Singapore (SIN) 6 a week, until May 8, 2027, then again from May 24, 2027.
+From Cairns (CNS): Singapore (SIN) 4 a week.
+From Kochi (COK): Singapore (SIN) 1 a week.
+From Copenhagen (CPH): Singapore (SIN) 7 a week.
+From Sapporo (CTS): Singapore (SIN) 7 a week, until Mar 1, 2027.
+From Dhaka (DAC): Singapore (SIN) 7 a week, until Apr 1, 2027, then again from Apr 25, 2027.
+From Da Nang (DAD): Singapore (SIN) 21 a week.
+From New Delhi (DEL): Singapore (SIN) 13 a week.
+From Bali (DPS): Singapore (SIN) 42 a week.
+From Darwin (DRW): Singapore (SIN) 5 a week.
+From Dubai (DXB): Singapore (SIN) from May 1, 2027.
+From Newark (EWR): Singapore (SIN) 6 a week.
+From Rome (FCO): Singapore (SIN) 3 a week.
+From Fukuoka (FUK): Singapore (SIN) 7 a week.
+From Hanoi (HAN): Singapore (SIN) 21 a week.
+From Hangzhou (HGH): Singapore (SIN) 7 a week, until Mar 27, 2027.
+From Hong Kong (HKG): Singapore (SIN) 35 a week.
+From Phuket (HKT): Singapore (SIN) 41 a week.
+From Tokyo (HND): Singapore (SIN) 21 a week.
+From Hyderabad (HYD): Singapore (SIN) 11 a week, until Jun 3, 2027, then again from Jun 26, 2027.
+From Seoul (ICN): Singapore (SIN) 23 a week.
+From Istanbul (IST): Singapore (SIN) 4 a week, until Jul 28, 2027, then again from Aug 22, 2027.
+From Johannesburg (JNB): Singapore (SIN) 7 a week, until Apr 25, 2027, then again from May 9, 2027.
+From Osaka (KIX): Singapore (SIN) 20 a week.
+From Medan (KNO): Singapore (SIN) 15 a week.
+From Phnom Penh (Boeng Khyang) (KTI): Singapore (SIN) 21 a week.
+From Kathmandu (KTM): Singapore (SIN) 7 a week.
+From Kuala Lumpur (KUL): Singapore (SIN) 54 a week.
+From London (LGW): Singapore (SIN) 14 a week.
+From London (LHR): Singapore (SIN) 28 a week, until Dec 31, 2026, then again from Jan 15, 2027.
+From Chennai (MAA): Singapore (SIN) 5 a week.
+From Manchester (MAN): Singapore (SIN) 7 a week, until Jul 30, 2027, then again from Aug 31, 2027.
+From Melbourne (MEL): Singapore (SIN) 35 a week.
+From Maldives (MLE): Singapore (SIN) 14 a week.
+From Manila (MNL): Singapore (SIN) 35 a week, until May 3, 2027, then again from May 23, 2027.
+From Munich (MUC): Singapore (SIN) 10 a week.
+From Milan (MXP): Singapore (SIN) 7 a week.
+From Nagoya (NGO): Singapore (SIN) 6 a week.
+From Beijing (PEK): Singapore (SIN) 21 a week.
+From Penang (PEN): Singapore (SIN) 35 a week.
+From Perth (PER): Singapore (SIN) 28 a week.
+From Beijing (PKX): Singapore (SIN) 7 a week, until Dec 28, 2026, then again from Jan 19, 2027.
+From Busan (PUS): Singapore (SIN) 7 a week, from Jan 3, 2027.
+From Shanghai (PVG): Singapore (SIN) 28 a week.
+From Yangon (RGN): Singapore (SIN) 7 a week, until Mar 4, 2027, then again from Apr 5, 2027.
+From Riyadh (RUH): Singapore (SIN) 1 a week, from Mar 28, 2027.
+From Siem Reap (SAI): Singapore (SIN) 12 a week.
+From Seattle (SEA): Singapore (SIN) 5 a week.
+From San Francisco (SFO): Singapore (SIN) 13 a week.
+From Ho Chi Minh City (SGN): Singapore (SIN) 28 a week, until May 24, 2027, then again from Jun 7, 2027.
+From Surabaya (SUB): Singapore (SIN) 21 a week.
+From Sydney (SYD): Singapore (SIN) 28 a week.
+From Shenzhen (SZX): Singapore (SIN) 7 a week, until Jun 27, 2027, then again from Aug 1, 2027.
+From Chengdu (TFU): Singapore (SIN) 7 a week.
+From Taipei City (TPE): Singapore (SIN) 6 a week.
+From Sydney (WSI): Singapore (SIN) 7 a week, until Mar 26, 2027.
+From Xiamen (XMN): Singapore (SIN) 7 a week.
+From Zürich (ZRH): Singapore (SIN) 7 a week, until Jun 1, 2027, then again from Jun 20, 2027.

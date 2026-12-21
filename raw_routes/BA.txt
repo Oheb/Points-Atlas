@@ -1,0 +1,108 @@
+British Airways (BA) nonstop routes: 507 from 208 airports.
+Showing 400 of 507, from the airports with the most routes.
+
+From London (LHR): Geneva (GVA) 75 a week; Edinburgh (EDI) 70 a week; Glasgow (GLA) 68 a week; New York (JFK) 56 a week; Amsterdam (AMS) 54 a week; Paris (CDG) 53 a week; Barcelona (BCN) 52 a week; Milan (LIN) 51 a week; Manchester (MAN) 50 a week; Zürich (ZRH) 46 a week; Dublin (DUB) 44 a week; Aberdeen (ABZ) 43 a week; Rome (FCO) 43 a week; Nice (NCE) 42 a week; Madrid (MAD) 39 a week; Berlin (BER) 37 a week; Newcastle upon Tyne (NCL) 37 a week; Copenhagen (CPH) 35 a week; Belfast (BHD) 34 a week; Lisbon (LIS) 31 a week; Prague (PRG) 31 a week; Stockholm (ARN) 29 a week; Düsseldorf (DUS) 29 a week; Venice (VCE) 29 a week; Munich (MUC) 27 a week; Budapest (BUD) 24 a week; Hamburg (HAM) 24 a week; Jersey (JER) 24 a week; Brussels (BRU) 23 a week; Vienna (VIE) 23 a week; Athens (ATH) 22 a week; Frankfurt am Main (FRA) 22 a week; Bologna (BLQ) 21 a week; Mumbai (BOM) 21 a week; Cairo (CAI) 21 a week; Cape Town (CPT) 21 a week; New Delhi (DEL) 21 a week; Los Angeles (LAX) 21 a week; Istanbul (IST) 19 a week; Larnaca (LCA) 19 a week; Warsaw (WAW) 19 a week; Basel (BSL) 18 a week; Oslo (OSL) 18 a week; Pisa (PSA) 17 a week, from Mar 28, 2027; Gothenburg (GOT) 15 a week; Marseille (MRS) 15 a week; San Francisco (SFO) 15 a week; Málaga (AGP) 14 a week; Barbados (BGI) 14 a week; Bengaluru (BLR) 14 a week; Boston (BOS) 14 a week; Newark (EWR) 14 a week; Hanover (HAJ) 14 a week; Tokyo (HND) 14 a week; Washington (IAD) 14 a week; Johannesburg (JNB) 14 a week; Lyon (LYS) 14 a week; Miami (MIA) 14 a week; Chicago (ORD) 14 a week; Riyadh (RUH) 14 a week; Singapore (SIN) 14 a week; Toronto (YYZ) 14 a week; Toulouse (TLS) 13 a week; Gibraltar (GIB) 12 a week; Houston (IAH) 12 a week; Inverness (INV) 12 a week; Milan (MXP) 12 a week; Bucharest (OTP) 12 a week; Reykjavík (KEF) 11 a week; Luxembourg (LUX) 11 a week; Seattle (SEA) 10 a week; Billund (BLL) 9 a week; Abuja (ABV) 7 a week; Accra (ACC) 7 a week; Atlanta (ATL) 7 a week; Austin (AUS) 7 a week; Nashville (BNA) 7 a week; Baltimore (BWI) 7 a week; Denver (DEN) 7 a week; Dallas (DFW) 7 a week; Doha (DOH) 7 a week; Dubai (DXB) 7 a week; Florence (FLR) 7 a week; Guernsey (GCI) 7 a week; Rio de Janeiro (GIG) 7 a week; São Paulo (GRU) 7 a week; Hong Kong (HKG) 7 a week; Hyderabad (HYD) 7 a week; Kuala Lumpur (KUL) 7 a week; Las Vegas (LAS) 7 a week; Lagos (LOS) 7 a week; Chennai (MAA) 7 a week; Maldives (MLE) 7 a week; Nassau (NAS) 7 a week; Nairobi (NBO) 7 a week; Philadelphia (PHL) 7 a week; Phoenix (PHX) 7 a week; Shanghai (PVG) 7 a week; Marrakesh (RAK) 7 a week, until May 19, 2027, then again from Sep 27, 2027; San Diego (SAN) 7 a week; Tel Aviv-Yafo (TLV) 7 a week; Tromsø (TOS) 7 a week, until Apr 11, 2027; Montreal (YUL) 7 a week; Vancouver (YVR) 7 a week; Ibiza (IBZ) 6 a week, from Mar 28, 2027; Ljubljana (LJU) 6 a week, from Mar 28, 2027; Bermuda (BDA) 5 a week; Corfu (CFU) 5 a week, from Mar 28, 2027; Kefalonia (EFL) 5 a week, from May 21, 2027; Mexico City (MEX) 5 a week; Naples (NAP) 5 a week; San José (SJO) 5 a week; St. Louis (STL) 5 a week, resumes Mar 28, 2027; Tampa (TPA) 5 a week; València (VLC) 5 a week; Amman (AMM) 4 a week; Cologne (CGN) 4 a week, until Dec 28, 2026; Cincinnati (CVG) 4 a week; Figari (FSC) 4 a week, from May 20, 2027; Heraklion (HER) 4 a week, from Mar 28, 2027; Mykonos (JMK) 4 a week, from Apr 29, 2027; New Orleans (MSY) 4 a week; Nuremberg (NUE) 4 a week, until Dec 28, 2026; Olbia (OLB) 4 a week, from Apr 10, 2027; Portland (PDX) 4 a week; Perugia (PEG) 4 a week, from May 20, 2027; Pittsburgh (PIT) 4 a week; Preveza (PVK) 4 a week, from May 21, 2027; Santiago (SCL) 4 a week, until Mar 27, 2027; Salzburg (SZG) 4 a week; Tenerife (TFS) 4 a week; Tiranë (TIA) 4 a week; Brindisi (BDS) 3 a week, from Apr 30, 2027; Chania (CHQ) 3 a week, from Mar 28, 2027; Faro (FAO) 3 a week, from Mar 6, 2027; Kraków (KRK) 3 a week, until Jan 2, 2027, then again from Feb 9, 2027; Sofia (SOF) 3 a week; Zakynthos (ZTH) 3 a week, from May 20, 2027; Bodrum (BJV) 2 a week, from May 1, 2027; Fuerteventura (FUE) 2 a week; Santorini (JTR) 2 a week, from Mar 28, 2027; Paphos (PFO) 2 a week, from Mar 6, 2027; Mallorca (PMI) 2 a week, from Mar 7, 2027; Palermo (PMO) 2 a week; Rhodes (RHO) 2 a week, from May 20, 2027; Rimini (RMI) 2 a week, from May 20, 2027; Thessaloniki (SKG) 2 a week, from Mar 5, 2027; Tbilisi (TBS) 2 a week; Dubrovnik (DBV) 1 a week, from Apr 3, 2027; Dalaman (DLM) 1 a week, from Apr 3, 2027; Ponta Delgada (PDL) 1 a week, from Apr 3, 2027; Tivat (TIV) 1 a week, from May 1, 2027; Bahrain (BAH) from Mar 28, 2027; Split (SPU) from Apr 29, 2027; Zagreb (ZAG) resumes Mar 28, 2027.
+From London (LGW): Geneva (GVA) 22 a week, until Apr 11, 2027; Innsbruck (INN) 16 a week, until Apr 11, 2027; Tenerife (TFS) 14 a week; Málaga (AGP) 12 a week; Marrakesh (RAK) 12 a week; Jersey (JER) 11 a week; Cagliari (CAG) 10 a week, from May 20, 2027; Turin (TRN) 10 a week; Ibiza (IBZ) 9 a week, from Mar 28, 2027; Salzburg (SZG) 9 a week; Lanzarote (ACE) 8 a week; Faro (FAO) 8 a week; Madeira (FNC) 8 a week; Algiers (ALG) 7 a week; Antigua (ANU) 7 a week; Barbados (BGI) 7 a week; Cancún (CUN) 7 a week; Glasgow (GLA) 7 a week; Kalamata (KLX) 7 a week; Orlando (MCO) 7 a week; Porto (OPO) 7 a week; St. Lucia (UVF) 7 a week; Vancouver (YVR) 7 a week, from May 1, 2027; Alicante (ALC) 6 a week; Bangkok (BKK) 6 a week; Gran Canaria (LPA) 6 a week; Verona (VRN) 6 a week; Lyon (LYS) 5 a week, until Mar 27, 2027; Malta (MLA) 5 a week; Accra (ACC) 4 a week; Bordeaux (BOD) 4 a week; Kingston (KIN) 4 a week; Punta Cana (PUJ) 4 a week; Agadir (AGA) 3 a week, until Mar 27, 2027; Colombo (CMB) 3 a week, until Mar 26, 2027; Grenoble (GNB) 3 a week; Graz (GRZ) 3 a week; Islamabad (ISB) 3 a week; Mount Kilimanjaro (JRO) 3 a week, from May 29, 2027; Mauritius (MRU) 3 a week; Trinidad (POS) 3 a week; Seville (SVQ) 3 a week; Ivalo (IVL) 2 a week, until Feb 26, 2027; Mallorca (PMI) 2 a week; Rabat (RBA) 2 a week; Sharm El-Sheikh (SSH) 2 a week, until May 18, 2027; Chambéry (CMF) 1 a week, until Apr 10, 2027; Rhodes (RHO) 1 a week, from Mar 30, 2027; Rovaniemi (RVN) 1 a week, until Jan 4, 2027; Bari (BRI) from Mar 28, 2027; Corfu (CFU) from Mar 29, 2027; Chania (CHQ) from May 23, 2027; Catania (CTA) from Mar 28, 2027; Dubrovnik (DBV) from Mar 29, 2027; Heraklion (HER) from Mar 31, 2027; Kos (KGS) from May 1, 2027; Paphos (PFO) from Mar 28, 2027.
+From London (LCY): Dublin (DUB) 39 a week; Amsterdam (AMS) 29 a week; Edinburgh (EDI) 25 a week; Glasgow (GLA) 18 a week; Belfast (BHD) 12 a week; Florence (FLR) 12 a week; Berlin (BER) 11 a week; Zürich (ZRH) 11 a week; Milan (LIN) 10 a week; Madrid (MAD) 10 a week; Geneva (GVA) 7 a week, until Apr 18, 2027; Ibiza (IBZ) 7 a week; Rotterdam (RTM) 6 a week; Barcelona (BCN) 5 a week, from Mar 28, 2027; Bergerac (EGC) 4 a week, from Dec 27, 2026 to Jan 3, 2027; Olbia (OLB) 4 a week, from May 21, 2027; Málaga (AGP) 3 a week; Chambéry (CMF) 3 a week, until Apr 10, 2027; Nice (NCE) 3 a week, from Mar 7, 2027; Innsbruck (INN) 2 a week, until Apr 4, 2027; Aviles (OVD) 2 a week, from May 21, 2027; Split (SPU) 2 a week, from Aug 13, 2027; Toulon (TLN) 2 a week, from May 22, 2027; Donostia / San Sebastián (EAS) 1 a week, until Jan 4, 2027, then again from Mar 12, 2027; Faro (FAO) 1 a week, from May 7, 2027; Mallorca (PMI) 1 a week, until Jan 4, 2027, then again from Feb 7, 2027.
+From Barbados (BGI): London (LHR) 14 a week; London (LGW) 7 a week; Grenada (GND) 3 a week; Georgetown (GEO) 2 a week; Tobago (TAB) 2 a week.
+From Edinburgh (EDI): London (LHR) 71 a week; London (LCY) 23 a week; Florence (FLR) 1 a week, from Apr 4, 2027; Mallorca (PMI) from May 8, 2027; Split (SPU) from May 15, 2027.
+From Florence (FLR): London (LCY) 11 a week; London (LHR) 7 a week; Edinburgh (EDI) 1 a week, from Apr 3, 2027; London (STN) 1 a week, from Dec 26, 2026 to Apr 10, 2027.
+From Geneva (GVA): London (LHR) 75 a week; London (LGW) 22 a week, until Apr 11, 2027; London (LCY) 7 a week, until Apr 18, 2027; London (STN) 1 a week, until Jan 2, 2027, then again from Jan 16, 2027.
+From Mallorca (PMI): London (LGW) 3 a week; London (LHR) 2 a week, from Mar 7, 2027; London (LCY) 1 a week, until Jan 4, 2027, then again from Feb 7, 2027; Glasgow (GLA) from May 1, 2027.
+From Málaga (AGP): London (LGW) 12 a week; London (LHR) 11 a week; London (LCY) 3 a week.
+From Chambéry (CMF): London (LCY) 3 a week, until Apr 11, 2027; London (LGW) 1 a week, resumes Dec 26, 2026, until Apr 10, 2027; London (STN) 1 a week, until Apr 10, 2027.
+From Faro (FAO): London (LGW) 8 a week; London (LCY) 4 a week, from May 9, 2027; London (LHR) 3 a week, from Mar 6, 2027.
+From Glasgow (GLA): London (LHR) 68 a week; London (LCY) 19 a week; London (LGW) 7 a week.
+From Ibiza (IBZ): London (LGW) 9 a week, from Mar 28, 2027; London (LCY) 7 a week; London (LHR) 6 a week, from Mar 28, 2027.
+From Nassau (NAS): London (LHR) 7 a week; Grand Cayman (GCM) 5 a week; Turks and Caicos (PLS) 2 a week.
+From Split (SPU): London (LCY) 2 a week, from Aug 13, 2027; Edinburgh (EDI) from May 15, 2027; London (LHR) from Apr 29, 2027.
+From London (STN): Chambéry (CMF) 1 a week, until Apr 11, 2027; Florence (FLR) 1 a week, resumes Dec 27, 2026; Geneva (GVA) 1 a week, until Jan 3, 2027, then again from Jan 17, 2027.
+From Accra (ACC): London (LHR) 7 a week; London (LGW) 4 a week.
+From Amsterdam (AMS): London (LHR) 57 a week; London (LCY) 34 a week.
+From Antigua (ANU): London (LGW) 7 a week; St. Kitts (SKB) 2 a week.
+From Barcelona (BCN): London (LHR) 51 a week; London (LCY) 5 a week, from Mar 28, 2027.
+From Berlin (BER): London (LHR) 37 a week; London (LCY) 11 a week.
+From Belfast (BHD): London (LHR) 36 a week; London (LCY) 11 a week.
+From Corfu (CFU): London (LHR) 5 a week, from Mar 28, 2027; London (LGW) from Mar 29, 2027.
+From Chania (CHQ): London (LHR) 1 a week, from Mar 28, 2027; London (LGW) from May 23, 2027.
+From Dubrovnik (DBV): London (LHR) 3 a week, from Apr 3, 2027; London (LGW) from Mar 29, 2027.
+From Dublin (DUB): London (LHR) 39 a week; London (LCY) 20 a week.
+From Buenos Aires (EZE): Rio de Janeiro (GIG) 7 a week, until Mar 28, 2027; Santiago (SCL) from Mar 29, 2027.
+From Rio de Janeiro (GIG): Buenos Aires (EZE) 7 a week, until Mar 28, 2027; London (LHR) 7 a week.
+From Heraklion (HER): London (LHR) 4 a week, from Mar 28, 2027; London (LGW) 1 a week, from Mar 31, 2027.
+From Innsbruck (INN): London (LGW) 15 a week, until Apr 11, 2027; London (LCY) 2 a week, until Apr 4, 2027.
+From Jersey (JER): London (LHR) 21 a week; London (LGW) 11 a week.
+From Kuala Lumpur (KUL): London (LHR) 7 a week; Melbourne (MEL) from Jan 10, 2027.
+From Milan (LIN): London (LHR) 51 a week; London (LCY) 10 a week.
+From Lyon (LYS): London (LHR) 14 a week; London (LGW) 5 a week, until Mar 27, 2027.
+From Madrid (MAD): London (LHR) 39 a week; London (LCY) 11 a week.
+From Nice (NCE): London (LHR) 42 a week; London (LCY) 3 a week, from Mar 7, 2027.
+From Olbia (OLB): London (LCY) 4 a week, from May 21, 2027; London (LHR) 4 a week, from Apr 10, 2027.
+From Paphos (PFO): London (LHR) 2 a week, from Mar 6, 2027; London (LGW) from Mar 28, 2027.
+From Marrakesh (RAK): London (LGW) 13 a week; London (LHR) 7 a week, until May 19, 2027.
+From Rhodes (RHO): London (LGW) 2 a week, from Mar 30, 2027; London (LHR) 2 a week, from May 20, 2027.
+From Santiago (SCL): London (LHR) 4 a week; Buenos Aires (EZE) from Mar 29, 2027.
+From Singapore (SIN): London (LHR) 14 a week; Sydney (SYD) 7 a week.
+From Thessaloniki (SKG): London (LHR) 2 a week, from Mar 5, 2027; London (LCY) 1 a week, from May 23, 2027.
+From Salzburg (SZG): London (LGW) 9 a week; London (LHR) 4 a week, until Apr 11, 2027.
+From Tenerife (TFS): London (LGW) 12 a week; London (LHR) 4 a week.
+From Vancouver (YVR): London (LGW) 7 a week, from May 1, 2027; London (LHR) 7 a week.
+From Zürich (ZRH): London (LHR) 46 a week; London (LCY) 11 a week.
+From Abuja (ABV): London (LHR) 7 a week.
+From Aberdeen (ABZ): London (LHR) 40 a week.
+From Lanzarote (ACE): London (LGW) 7 a week.
+From Agadir (AGA): London (LGW) 3 a week, until Mar 27, 2027.
+From Alicante (ALC): London (LGW) 6 a week.
+From Algiers (ALG): London (LGW) 7 a week.
+From Amman (AMM): London (LHR) 4 a week.
+From Stockholm (ARN): London (LHR) 29 a week.
+From Athens (ATH): London (LHR) 22 a week.
+From Atlanta (ATL): London (LHR) 7 a week.
+From Austin (AUS): London (LHR) 7 a week.
+From Bahrain (BAH): London (LHR) from Mar 29, 2027.
+From Bermuda (BDA): London (LHR) 5 a week.
+From Brindisi (BDS): London (LHR) 6 a week, from May 20, 2027.
+From Bodrum (BJV): London (LHR) 2 a week, from May 1, 2027.
+From Bangkok (BKK): London (LGW) 6 a week.
+From Billund (BLL): London (LHR) 9 a week.
+From Bologna (BLQ): London (LHR) 21 a week.
+From Bengaluru (BLR): London (LHR) 14 a week.
+From Nashville (BNA): London (LHR) 7 a week.
+From Bordeaux (BOD): London (LGW) 5 a week.
+From Mumbai (BOM): London (LHR) 21 a week.
+From Boston (BOS): London (LHR) 21 a week.
+From Bari (BRI): London (LGW) from Mar 28, 2027.
+From Brussels (BRU): London (LHR) 23 a week.
+From Basel (BSL): London (LHR) 18 a week.
+From Budapest (BUD): London (LHR) 16 a week.
+From Baltimore (BWI): London (LHR) 7 a week.
+From Cagliari (CAG): London (LGW) 10 a week, from May 20, 2027.
+From Cairo (CAI): London (LHR) 21 a week.
+From Paris (CDG): London (LHR) 46 a week.
+From Cologne (CGN): London (LHR) 5 a week, until Dec 28, 2026.
+From Colombo (CMB): London (LGW) 3 a week, until Mar 27, 2027.
+From Copenhagen (CPH): London (LHR) 35 a week.
+From Cape Town (CPT): London (LHR) 21 a week.
+From Catania (CTA): London (LGW) resumes Mar 28, 2027.
+From Cancún (CUN): London (LGW) 7 a week.
+From Cincinnati (CVG): London (LHR) 4 a week.
+From New Delhi (DEL): London (LHR) 21 a week.
+From Denver (DEN): London (LHR) 7 a week.
+From Dallas (DFW): London (LHR) 7 a week.
+From Dalaman (DLM): London (LHR) 1 a week, from Apr 3, 2027.
+From Doha (DOH): London (LHR) 7 a week.
+From Düsseldorf (DUS): London (LHR) 29 a week.
+From Dubai (DXB): London (LHR) 7 a week.
+From Donostia / San Sebastián (EAS): London (LCY) 1 a week, until Jan 4, 2027, then again from Mar 12, 2027.
+From Kefalonia (EFL): London (LHR) 2 a week, from May 1, 2027.
+From Bergerac (EGC): London (LCY) 4 a week, until Jan 3, 2027.
+From Newark (EWR): London (LHR) 14 a week.
+From Rome (FCO): London (LHR) 41 a week.
+From Madeira (FNC): London (LGW) 8 a week.
+From Frankfurt am Main (FRA): London (LHR) 22 a week.
+From Figari (FSC): London (LHR) 4 a week, from May 20, 2027.
+From Fuerteventura (FUE): London (LHR) 2 a week, until Apr 11, 2027.
+
+Schedules checked between Jul 31, 2026 and Dec 20, 2026.
+Page: https://whatflieswhere.com/airlines/british-airways?ref=mcp
+Source: WhatFliesWhere (whatflieswhere.com). The schedules come from the flights airlines have on sale, as of Dec 20, 2026.
