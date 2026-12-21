@@ -2,6 +2,9 @@ import type {
   AirportMeta,
   ComputedItinerary,
   DestinationSummary,
+  LocationSelection,
+  MultiLegPlan,
+  MultiLegSegment,
   RouteEdge,
   RouteLeg,
 } from '../types';
@@ -424,4 +427,162 @@ export function discoverDestinations(
   // Nonstop first, then 1-stop, then 2-stop; within tier sort by estimated flight time
   summaries.sort((a, b) => a.bestStops - b.bestStops || a.bestEstTotalMinutes - b.bestEstTotalMinutes);
   return summaries;
+}
+
+export interface MultiLegSearchResult {
+  singleAirlinePlans: MultiLegPlan[];
+  hackerFarePlans: MultiLegPlan[];
+  segmentOptions: ComputedItinerary[][];
+  missingLegIndices: number[];
+}
+
+function buildMultiLegPlan(
+  stops: LocationSelection[],
+  itineraries: ComputedItinerary[]
+): MultiLegPlan {
+  const segments: MultiLegSegment[] = itineraries.map((itinerary, index) => ({
+    index,
+    fromSelection: stops[index],
+    toSelection: stops[index + 1],
+    itinerary,
+  }));
+  const airlinesUsed = Array.from(new Set(itineraries.map((i) => i.airline)));
+  const totalStops = itineraries.reduce((s, i) => s + i.stops, 0);
+  return {
+    id: itineraries.map((i) => i.id).join('||'),
+    segments,
+    isSingleAirline: airlinesUsed.length === 1,
+    airlinesUsed,
+    totalStops,
+    hasAnyLayover: totalStops > 0,
+    totalDistanceKm: itineraries.reduce((s, i) => s + i.totalDistanceKm, 0),
+    estFlightMinutes: itineraries.reduce((s, i) => s + i.estFlightMinutes, 0),
+    estTotalMinutes: itineraries.reduce((s, i) => s + i.estTotalMinutes, 0),
+    hasExciseFee: itineraries.some((i) => i.partner.exciseFee),
+  };
+}
+
+/**
+ * Multi-Leg Pathway Finder:
+ * Given an ordered sequence of stops [S0, S1, S2, ...], computes:
+ *   1. singleAirlinePlans: every Amex partner airline that can fly ALL legs on its own metal
+ *      (nonstop first on each leg, then single-airline layovers).
+ *   2. hackerFarePlans: curated multi-airline combinations ("Hacker Fares") mixing different
+ *      Amex transfer partners across legs, prioritized by fewest stops & shortest flight time.
+ */
+export function findMultiLegPlans(
+  graph: RouteGraph,
+  stops: LocationSelection[],
+  options?: {
+    airlineFilter?: string[];
+    includeTwoStop?: boolean;
+    maxHackerPlans?: number;
+  }
+): MultiLegSearchResult {
+  if (stops.length < 2) {
+    return { singleAirlinePlans: [], hackerFarePlans: [], segmentOptions: [], missingLegIndices: [] };
+  }
+
+  const maxHackerPlans = options?.maxHackerPlans ?? 16;
+  const segmentOptions: ComputedItinerary[][] = [];
+  const missingLegIndices: number[] = [];
+
+  for (let i = 0; i < stops.length - 1; i++) {
+    const legItins = findRoutesBetween(graph, stops[i].codes, stops[i + 1].codes, {
+      airlineFilter: options?.airlineFilter,
+      includeTwoStop: options?.includeTwoStop,
+      maxLayoversPerAirline: 2,
+    });
+    segmentOptions.push(legItins);
+    if (legItins.length === 0) missingLegIndices.push(i);
+  }
+
+  if (missingLegIndices.length > 0) {
+    return { singleAirlinePlans: [], hackerFarePlans: [], segmentOptions, missingLegIndices };
+  }
+
+  // 1. Single-Airline Plans: find every airline present in ALL segments
+  const bestByAirlinePerSeg = segmentOptions.map((legList) => {
+    const map = new Map<string, ComputedItinerary>();
+    for (const it of legList) {
+      const existing = map.get(it.airline);
+      if (
+        !existing ||
+        it.stops < existing.stops ||
+        (it.stops === existing.stops && it.estTotalMinutes < existing.estTotalMinutes)
+      ) {
+        map.set(it.airline, it);
+      }
+    }
+    return map;
+  });
+
+  const commonAirlines = Array.from(bestByAirlinePerSeg[0].keys()).filter((al) =>
+    bestByAirlinePerSeg.slice(1).every((m) => m.has(al))
+  );
+
+  const singleAirlinePlans: MultiLegPlan[] = commonAirlines.map((al) => {
+    const chain = bestByAirlinePerSeg.map((m) => m.get(al)!);
+    return buildMultiLegPlan(stops, chain);
+  });
+
+  singleAirlinePlans.sort(
+    (a, b) => a.totalStops - b.totalStops || a.estTotalMinutes - b.estTotalMinutes
+  );
+
+  // 2. Multi-Airline "Hacker Fare" Plans
+  // Keep top distinct airline option per segment so combinations stay diverse and fast
+  const topDistinctPerSeg = segmentOptions.map((segList) => {
+    const seenAirline = new Set<string>();
+    const picked: ComputedItinerary[] = [];
+    for (const it of segList) {
+      if (seenAirline.has(it.airline)) continue;
+      seenAirline.add(it.airline);
+      picked.push(it);
+      if (picked.length >= 6) break;
+    }
+    return picked;
+  });
+
+  // Beam-search combinations across segments (keeps best combos without explosion even on 5 legs)
+  const BEAM = 48;
+  let partials: ComputedItinerary[][] = topDistinctPerSeg[0].map((it) => [it]);
+  for (let i = 1; i < topDistinctPerSeg.length; i++) {
+    const next: ComputedItinerary[][] = [];
+    for (const chain of partials) {
+      for (const candidate of topDistinctPerSeg[i]) {
+        next.push([...chain, candidate]);
+      }
+    }
+    next.sort((a, b) => {
+      const stopsA = a.reduce((s, x) => s + x.stops, 0);
+      const stopsB = b.reduce((s, x) => s + x.stops, 0);
+      if (stopsA !== stopsB) return stopsA - stopsB;
+      const timeA = a.reduce((s, x) => s + x.estTotalMinutes, 0);
+      const timeB = b.reduce((s, x) => s + x.estTotalMinutes, 0);
+      return timeA - timeB;
+    });
+    partials = next.slice(0, BEAM);
+  }
+
+  const seenComboKeys = new Set<string>();
+  const hackerFarePlans: MultiLegPlan[] = [];
+  for (const chain of partials) {
+    const uniqueAirlines = new Set(chain.map((i) => i.airline));
+    if (uniqueAirlines.size < 2) continue; // single-airline plans live in singleAirlinePlans
+    const comboKey = chain.map((i) => i.airline).join('-');
+    if (seenComboKeys.has(comboKey)) continue;
+    seenComboKeys.add(comboKey);
+    hackerFarePlans.push(buildMultiLegPlan(stops, chain));
+    if (hackerFarePlans.length >= maxHackerPlans) break;
+  }
+
+  hackerFarePlans.sort(
+    (a, b) =>
+      a.totalStops - b.totalStops ||
+      a.airlinesUsed.length - b.airlinesUsed.length ||
+      a.estTotalMinutes - b.estTotalMinutes
+  );
+
+  return { singleAirlinePlans, hackerFarePlans, segmentOptions, missingLegIndices: [] };
 }

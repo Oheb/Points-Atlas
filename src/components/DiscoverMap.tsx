@@ -4,7 +4,7 @@ import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import worldAtlas from 'world-atlas/countries-110m.json';
 import { Plus, Minus, RotateCcw, Crosshair, X } from 'lucide-react';
-import type { AirportMeta, DestinationSummary } from '../types';
+import type { AirportMeta, DestinationSummary, MultiLegPlan } from '../types';
 import { PARTNER_BY_CODE } from '../data/partners';
 import { formatDistance, formatDuration } from '../utils/geo';
 
@@ -21,6 +21,8 @@ interface DiscoverMapProps {
   showAllArcs?: boolean;
   /** Automatically frame & zoom the map proportionally to the active route */
   autoFitRoute?: boolean;
+  /** Optional multi-leg plan preview (color-coded green single-airline vs orange hacker fare) */
+  multiLegPreview?: MultiLegPlan | null;
 }
 
 const WIDTH = 960;
@@ -72,6 +74,7 @@ export function DiscoverMap({
   distanceUnit,
   showAllArcs = true,
   autoFitRoute = false,
+  multiLegPreview = null,
 }: DiscoverMapProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<{ zoom: number; pan: { x: number; y: number } }>({
@@ -259,12 +262,15 @@ export function DiscoverMap({
   // Auto-fit & proportionally zoom to active route when enabled (e.g. Direct Route builder)
   const routeFitKey = useMemo(() => {
     if (!autoFitRoute) return '';
+    if (multiLegPreview) {
+      return `ml:${multiLegPreview.id}`;
+    }
     const origKey = origins.map((o) => o.code).join(',');
     const dest = selectedCode ? destinations.find((d) => d.code === selectedCode) ?? destinations[0] : destinations[0];
     if (!dest) return origKey;
     const viaKey = dest.bestItinerary.via.join(',');
     return `${origKey}|${viaKey}|${dest.code}`;
-  }, [autoFitRoute, origins, destinations, selectedCode]);
+  }, [autoFitRoute, multiLegPreview, origins, destinations, selectedCode]);
 
   useEffect(() => {
     if (!autoFitRoute) return;
@@ -277,9 +283,14 @@ export function DiscoverMap({
     const pts: [number, number][] = [];
     let crossesAntimeridian = false;
 
-    if (targetDest) {
-      const legs = targetDest.bestItinerary.legs;
-      for (const leg of legs) {
+    const allLegs = multiLegPreview
+      ? multiLegPreview.segments.flatMap((s) => s.itinerary.legs)
+      : targetDest
+        ? targetDest.bestItinerary.legs
+        : [];
+
+    if (allLegs.length > 0) {
+      for (const leg of allLegs) {
         const a = airports[leg.from];
         const b = airports[leg.to];
         if (!a || !b) continue;
@@ -509,17 +520,51 @@ export function DiscoverMap({
 
           {/* Highlighted route arc(s) */}
           <g pointerEvents="none">
-            {activeArcSegments.map((seg) => (
-              <path
-                key={seg.key}
-                d={seg.path}
-                fill="none"
-                stroke={seg.stops === 0 ? '#0A7B5C' : seg.color}
-                strokeWidth={2.6 / Math.sqrt(zoom)}
-                strokeLinecap="round"
-                strokeOpacity={0.95}
-              />
-            ))}
+            {multiLegPreview ? (
+              multiLegPreview.segments.flatMap((seg) => {
+                const lineColor = multiLegPreview.isSingleAirline ? '#0A7B5C' : '#D97706';
+                const isLayoverLeg = seg.itinerary.stops > 0;
+                return seg.itinerary.legs.map((leg, i) => {
+                  const a = airports[leg.from];
+                  const b = airports[leg.to];
+                  if (!a || !b) return null;
+                  const path = pathGen({
+                    type: 'LineString',
+                    coordinates: [
+                      [a.lon, a.lat],
+                      [b.lon, b.lat],
+                    ],
+                  });
+                  if (!path) return null;
+                  return (
+                    <path
+                      key={`ml-${seg.index}-${i}`}
+                      d={path}
+                      fill="none"
+                      stroke={lineColor}
+                      strokeWidth={2.7 / Math.sqrt(zoom)}
+                      strokeLinecap="round"
+                      strokeOpacity={0.95}
+                      strokeDasharray={
+                        isLayoverLeg ? `${5 / Math.sqrt(zoom)},${3.5 / Math.sqrt(zoom)}` : undefined
+                      }
+                    />
+                  );
+                });
+              })
+            ) : (
+              activeArcSegments.map((seg) => (
+                <path
+                  key={seg.key}
+                  d={seg.path}
+                  fill="none"
+                  stroke={seg.stops === 0 ? '#0A7B5C' : seg.color}
+                  strokeWidth={2.6 / Math.sqrt(zoom)}
+                  strokeLinecap="round"
+                  strokeOpacity={0.95}
+                />
+              ))
+            )}
           </g>
 
           {/* Destination dots */}
@@ -589,71 +634,205 @@ export function DiscoverMap({
             })}
           </g>
 
-          {/* Via hub markers when inspecting a connecting itinerary */}
-          <g pointerEvents="none">
-            {activeViaMarkers.map(({ ap, x, y }) => (
-              <g key={`via-${ap.code}`}>
-                <circle
-                  cx={x}
-                  cy={y}
-                  r={4.5 / Math.sqrt(zoom)}
-                  fill="#FFFFFF"
-                  stroke="#B45309"
-                  strokeWidth={2 / Math.sqrt(zoom)}
-                />
-                <text
-                  x={x}
-                  y={y + 13 / Math.sqrt(zoom)}
-                  textAnchor="middle"
-                  fontSize={9 / Math.sqrt(zoom)}
-                  fontWeight={700}
-                  fontFamily="JetBrains Mono, monospace"
-                  fill="#92400E"
-                  stroke="#FFFFFF"
-                  strokeWidth={2.5 / Math.sqrt(zoom)}
-                  paintOrder="stroke"
-                >
-                  via {ap.code}
-                </text>
-              </g>
-            ))}
-          </g>
+          {/* Multi-leg stop & layover markers */}
+          {multiLegPreview ? (
+            <g pointerEvents="none">
+              {/* Intermediate layover hubs inside legs */}
+              {multiLegPreview.segments.flatMap((seg) =>
+                seg.itinerary.via.map((hubCode) => {
+                  const ap = airports[hubCode];
+                  if (!ap) return null;
+                  const pt = projection([ap.lon, ap.lat]);
+                  if (!pt) return null;
+                  const [x, y] = pt;
+                  return (
+                    <g key={`ml-via-${seg.index}-${hubCode}`}>
+                      <circle
+                        cx={x}
+                        cy={y}
+                        r={4.2 / Math.sqrt(zoom)}
+                        fill="#FFFFFF"
+                        stroke={multiLegPreview.isSingleAirline ? '#0A7B5C' : '#B45309'}
+                        strokeWidth={1.8 / Math.sqrt(zoom)}
+                      />
+                      <text
+                        x={x}
+                        y={y + 12 / Math.sqrt(zoom)}
+                        textAnchor="middle"
+                        fontSize={8.5 / Math.sqrt(zoom)}
+                        fontWeight={700}
+                        fontFamily="JetBrains Mono, monospace"
+                        fill={multiLegPreview.isSingleAirline ? '#065F46' : '#92400E'}
+                        stroke="#FFFFFF"
+                        strokeWidth={2.5 / Math.sqrt(zoom)}
+                        paintOrder="stroke"
+                      >
+                        via {hubCode}
+                      </text>
+                    </g>
+                  );
+                })
+              )}
 
-          {/* Origin marker(s) */}
-          <g pointerEvents="none">
-            {projectedOrigins.map(({ o, x, y }) => (
-              <g key={`orig-${o.code}`}>
-                <circle cx={x} cy={y} r={9.5 / Math.sqrt(zoom)} fill="#006FCF" fillOpacity={0.2} />
-                <circle
-                  cx={x}
-                  cy={y}
-                  r={5.2 / Math.sqrt(zoom)}
-                  fill="#006FCF"
-                  stroke="#FFFFFF"
-                  strokeWidth={2 / Math.sqrt(zoom)}
-                />
-                <text
-                  x={x}
-                  y={y - 9 / Math.sqrt(zoom)}
-                  textAnchor="middle"
-                  fontSize={9.5 / Math.sqrt(zoom)}
-                  fontWeight={700}
-                  fontFamily="JetBrains Mono, monospace"
-                  fill="#004A8F"
-                  stroke="#FFFFFF"
-                  strokeWidth={2.8 / Math.sqrt(zoom)}
-                  paintOrder="stroke"
-                >
-                  {o.code}
-                </text>
+              {/* Numbered trip stops (origin -> stop 1 -> stop 2 -> ...) */}
+              {(() => {
+                const orderedCodes: string[] = [];
+                if (multiLegPreview.segments.length > 0) {
+                  orderedCodes.push(multiLegPreview.segments[0].itinerary.origin);
+                  for (const seg of multiLegPreview.segments) {
+                    orderedCodes.push(seg.itinerary.destination);
+                  }
+                }
+                const fillColor = multiLegPreview.isSingleAirline ? '#0A7B5C' : '#D97706';
+                return orderedCodes.map((code, idx) => {
+                  const ap = airports[code];
+                  if (!ap) return null;
+                  const pt = projection([ap.lon, ap.lat]);
+                  if (!pt) return null;
+                  const [x, y] = pt;
+                  const isStart = idx === 0;
+                  const r = (isStart ? 6.5 : 5.8) / Math.sqrt(zoom);
+                  return (
+                    <g key={`ml-stop-${idx}-${code}`}>
+                      <circle
+                        cx={x}
+                        cy={y}
+                        r={r * 1.65}
+                        fill={isStart ? '#006FCF' : fillColor}
+                        fillOpacity={0.2}
+                      />
+                      <circle
+                        cx={x}
+                        cy={y}
+                        r={r}
+                        fill={isStart ? '#006FCF' : fillColor}
+                        stroke="#FFFFFF"
+                        strokeWidth={1.8 / Math.sqrt(zoom)}
+                      />
+                      <text
+                        x={x}
+                        y={y + 2.5 / Math.sqrt(zoom)}
+                        textAnchor="middle"
+                        fontSize={6.8 / Math.sqrt(zoom)}
+                        fontWeight={700}
+                        fontFamily="JetBrains Mono, monospace"
+                        fill="#FFFFFF"
+                      >
+                        {idx + 1}
+                      </text>
+                      <text
+                        x={x}
+                        y={y - r - 3.5 / Math.sqrt(zoom)}
+                        textAnchor="middle"
+                        fontSize={9.5 / Math.sqrt(zoom)}
+                        fontWeight={700}
+                        fontFamily="JetBrains Mono, monospace"
+                        fill="#141C24"
+                        stroke="#FFFFFF"
+                        strokeWidth={2.6 / Math.sqrt(zoom)}
+                        paintOrder="stroke"
+                      >
+                        {code}
+                      </text>
+                    </g>
+                  );
+                });
+              })()}
+            </g>
+          ) : (
+            <>
+              {/* Via hub markers when inspecting a connecting itinerary */}
+              <g pointerEvents="none">
+                {activeViaMarkers.map(({ ap, x, y }) => (
+                  <g key={`via-${ap.code}`}>
+                    <circle
+                      cx={x}
+                      cy={y}
+                      r={4.5 / Math.sqrt(zoom)}
+                      fill="#FFFFFF"
+                      stroke="#B45309"
+                      strokeWidth={2 / Math.sqrt(zoom)}
+                    />
+                    <text
+                      x={x}
+                      y={y + 13 / Math.sqrt(zoom)}
+                      textAnchor="middle"
+                      fontSize={9 / Math.sqrt(zoom)}
+                      fontWeight={700}
+                      fontFamily="JetBrains Mono, monospace"
+                      fill="#92400E"
+                      stroke="#FFFFFF"
+                      strokeWidth={2.5 / Math.sqrt(zoom)}
+                      paintOrder="stroke"
+                    >
+                      via {ap.code}
+                    </text>
+                  </g>
+                ))}
               </g>
-            ))}
-          </g>
+
+              {/* Origin marker(s) */}
+              <g pointerEvents="none">
+                {projectedOrigins.map(({ o, x, y }) => (
+                  <g key={`orig-${o.code}`}>
+                    <circle cx={x} cy={y} r={9.5 / Math.sqrt(zoom)} fill="#006FCF" fillOpacity={0.2} />
+                    <circle
+                      cx={x}
+                      cy={y}
+                      r={5.2 / Math.sqrt(zoom)}
+                      fill="#006FCF"
+                      stroke="#FFFFFF"
+                      strokeWidth={2 / Math.sqrt(zoom)}
+                    />
+                    <text
+                      x={x}
+                      y={y - 9 / Math.sqrt(zoom)}
+                      textAnchor="middle"
+                      fontSize={9.5 / Math.sqrt(zoom)}
+                      fontWeight={700}
+                      fontFamily="JetBrains Mono, monospace"
+                      fill="#004A8F"
+                      stroke="#FFFFFF"
+                      strokeWidth={2.8 / Math.sqrt(zoom)}
+                      paintOrder="stroke"
+                    >
+                      {o.code}
+                    </text>
+                  </g>
+                ))}
+              </g>
+            </>
+          )}
         </g>
       </svg>
 
+      {/* Multi-leg Status Chip (top-left) */}
+      {multiLegPreview && (
+        <div
+          className={`pointer-events-none absolute left-3 top-3 z-10 inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-[11px] font-semibold shadow-sm backdrop-blur-sm ${
+            multiLegPreview.isSingleAirline
+              ? 'border-[#0A7B5C]/30 bg-[#F2FBF7]/95 text-[#065F46]'
+              : 'border-[#D97706]/35 bg-[#FFFBEB]/95 text-[#92400E]'
+          }`}
+        >
+          <span
+            className={`h-2 w-2 rounded-full ${
+              multiLegPreview.isSingleAirline ? 'bg-[#0A7B5C]' : 'bg-[#D97706]'
+            }`}
+          />
+          {multiLegPreview.isSingleAirline ? (
+            <span>Single airline · {multiLegPreview.airlinesUsed[0]}</span>
+          ) : (
+            <span>
+              Hacker fare · {multiLegPreview.airlinesUsed.length} airlines (
+              {multiLegPreview.airlinesUsed.join(' + ')})
+            </span>
+          )}
+        </div>
+      )}
+
       {/* Selected Destination Clear Chip (top-left) */}
-      {selectedDestObj && onClearSelection && (
+      {!multiLegPreview && selectedDestObj && onClearSelection && (
         <div className="absolute left-3 top-3 z-10 flex items-center gap-2 rounded-xl border border-[#006FCF]/25 bg-white/95 py-1.5 pl-3 pr-1.5 text-xs font-medium text-[#141C24] shadow-sm backdrop-blur-sm">
           <span className="h-2 w-2 rounded-full bg-[#006FCF]" />
           <span className="font-mono text-[11px] font-bold text-[#0058A8]">{selectedDestObj.code}</span>
@@ -677,22 +856,41 @@ export function DiscoverMap({
       <div className="pointer-events-none absolute inset-x-3 bottom-3 flex flex-wrap items-end justify-between gap-2">
         {/* Legend */}
         <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-[#DCE1E7] bg-white/92 px-2.5 py-1.5 text-[11px] font-medium text-[#334155] backdrop-blur-sm shadow-sm">
-          <span className="flex items-center gap-1.5 whitespace-nowrap">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#006FCF] ring-2 ring-[#006FCF]/20" />
-            Origin
-          </span>
-          <span className="flex items-center gap-1.5 whitespace-nowrap">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#0A7B5C]" />
-            Nonstop
-          </span>
-          <span className="flex items-center gap-1.5 whitespace-nowrap">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#D97706]" />
-            {autoFitRoute ? '1-stop' : '1-stop (same airline)'}
-          </span>
-          <span className="flex items-center gap-1.5 whitespace-nowrap">
-            <span className="h-2.5 w-2.5 rounded-full bg-[#64748B]" />
-            2-stop
-          </span>
+          {multiLegPreview ? (
+            <>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#006FCF]" />
+                Start
+              </span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#0A7B5C]" />
+                Single airline
+              </span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#D97706]" />
+                Hacker fare
+              </span>
+            </>
+          ) : (
+            <>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#006FCF] ring-2 ring-[#006FCF]/20" />
+                Origin
+              </span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#0A7B5C]" />
+                Nonstop
+              </span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#D97706]" />
+                {autoFitRoute ? '1-stop' : '1-stop (same airline)'}
+              </span>
+              <span className="flex items-center gap-1.5 whitespace-nowrap">
+                <span className="h-2.5 w-2.5 rounded-full bg-[#64748B]" />
+                2-stop
+              </span>
+            </>
+          )}
         </div>
 
         {/* Zoom & Pointer-Lock Controls */}

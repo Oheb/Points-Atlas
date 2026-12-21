@@ -9,14 +9,18 @@ import {
   Plane,
   ChevronDown,
   ChevronUp,
+  Plus,
+  X,
+  Shuffle,
+  CheckCircle2,
 } from 'lucide-react';
-import type { AirportMeta, ComputedItinerary, LocationSelection } from '../types';
+import type { AirportMeta, ComputedItinerary, LocationSelection, MultiLegPlan } from '../types';
 import { TRANSFER_PARTNERS } from '../data/partners';
 import { formatDistance, formatDuration } from '../utils/geo';
 import { AirportPicker } from './AirportPicker';
 import { DiscoverMap } from './DiscoverMap';
 import type { RouteGraph } from '../utils/router';
-import { findRoutesBetween } from '../utils/router';
+import { findMultiLegPlans, findRoutesBetween } from '../utils/router';
 
 interface DirectRouteViewProps {
   origin: LocationSelection | null;
@@ -29,13 +33,70 @@ interface DirectRouteViewProps {
   distanceUnit: 'mi' | 'km';
 }
 
-const EXAMPLE_PAIRS = [
-  { label: 'NYC → London', orig: { id: 'city:NYC', codes: ['JFK', 'LGA', 'EWR'], isCity: true }, dest: { id: 'city:LON', codes: ['LHR', 'LGW', 'LCY', 'STN'], isCity: true } },
-  { label: 'LAX → Tokyo', orig: { id: 'LAX', codes: ['LAX'], isCity: false }, dest: { id: 'city:TYO', codes: ['HND', 'NRT'], isCity: true } },
-  { label: 'MIA → Madrid', orig: { id: 'MIA', codes: ['MIA'], isCity: false }, dest: { id: 'MAD', codes: ['MAD'], isCity: false } },
-  { label: 'BOS → Paris', orig: { id: 'BOS', codes: ['BOS'], isCity: false }, dest: { id: 'city:PAR', codes: ['CDG', 'ORY'], isCity: true } },
-  { label: 'ORD → Singapore', orig: { id: 'ORD', codes: ['ORD'], isCity: false }, dest: { id: 'SIN', codes: ['SIN'], isCity: false } },
+interface ExampleStop {
+  id: string;
+  codes: string[];
+  isCity: boolean;
+}
+
+const EXAMPLE_TRIPS: { label: string; stops: ExampleStop[] }[] = [
+  {
+    label: 'NYC → London',
+    stops: [
+      { id: 'city:NYC', codes: ['JFK', 'LGA', 'EWR'], isCity: true },
+      { id: 'city:LON', codes: ['LHR', 'LGW', 'LCY', 'STN'], isCity: true },
+    ],
+  },
+  {
+    label: 'LAX → Tokyo',
+    stops: [
+      { id: 'LAX', codes: ['LAX'], isCity: false },
+      { id: 'city:TYO', codes: ['HND', 'NRT'], isCity: true },
+    ],
+  },
+  {
+    label: 'MIA → Madrid',
+    stops: [
+      { id: 'MIA', codes: ['MIA'], isCity: false },
+      { id: 'MAD', codes: ['MAD'], isCity: false },
+    ],
+  },
+  {
+    label: 'NYC → LON → PAR',
+    stops: [
+      { id: 'city:NYC', codes: ['JFK', 'LGA', 'EWR'], isCity: true },
+      { id: 'city:LON', codes: ['LHR', 'LGW', 'LCY', 'STN'], isCity: true },
+      { id: 'city:PAR', codes: ['CDG', 'ORY'], isCity: true },
+    ],
+  },
+  {
+    label: 'LAX → TYO → SIN',
+    stops: [
+      { id: 'LAX', codes: ['LAX'], isCity: false },
+      { id: 'city:TYO', codes: ['HND', 'NRT'], isCity: true },
+      { id: 'SIN', codes: ['SIN'], isCity: false },
+    ],
+  },
 ];
+
+const MAX_EXTRA_STOPS = 4; // up to 6 total stops (5 flight legs)
+
+function toLocationSelection(
+  stop: ExampleStop,
+  airports: Record<string, AirportMeta>
+): LocationSelection | null {
+  const valid = stop.codes.filter((c) => airports[c]);
+  if (valid.length === 0) return null;
+  return {
+    id: stop.id,
+    label: stop.isCity
+      ? `${stop.id.replace('city:', '')} — All Airports`
+      : `${airports[valid[0]].city} (${valid[0]})`,
+    sublabel: stop.isCity ? valid.join(', ') : airports[valid[0]].country,
+    codes: valid,
+    isCity: stop.isCity,
+  };
+}
 
 export function DirectRouteView({
   origin,
@@ -47,40 +108,93 @@ export function DirectRouteView({
   routeCounts,
   distanceUnit,
 }: DirectRouteViewProps) {
+  const [extraStops, setExtraStops] = useState<(LocationSelection | null)[]>([]);
   const [airlineFilter, setAirlineFilter] = useState<string[]>([]);
   const [includeTwoStop, setIncludeTwoStop] = useState(false);
   const [showAllLayovers, setShowAllLayovers] = useState(true);
+  const [showHackerFares, setShowHackerFares] = useState(true);
   const [selectedItinId, setSelectedItinId] = useState<string | null>(null);
+  const [selectedPlanId, setSelectedPlanId] = useState<string | null>(null);
 
+  const isMultiLegMode = extraStops.length > 0;
+  const allStopsRaw = useMemo(
+    () => [origin, destination, ...extraStops],
+    [origin, destination, extraStops]
+  );
+  const allStopsFilled = useMemo(
+    () => allStopsRaw.every((s): s is LocationSelection => s !== null),
+    [allStopsRaw]
+  );
+
+  // Single-leg itineraries (when extraStops is empty)
   const itineraries = useMemo(() => {
-    if (!origin || !destination) return [];
+    if (isMultiLegMode || !origin || !destination) return [];
     return findRoutesBetween(graph, origin.codes, destination.codes, {
       airlineFilter: airlineFilter.length > 0 ? airlineFilter : undefined,
       includeTwoStop,
       maxLayoversPerAirline: 5,
     });
-  }, [graph, origin, destination, airlineFilter, includeTwoStop]);
+  }, [graph, isMultiLegMode, origin, destination, airlineFilter, includeTwoStop]);
 
   const nonstops = useMemo(() => itineraries.filter((i) => i.stops === 0), [itineraries]);
   const oneStops = useMemo(() => itineraries.filter((i) => i.stops === 1), [itineraries]);
   const twoStops = useMemo(() => itineraries.filter((i) => i.stops === 2), [itineraries]);
 
+  // Multi-leg plans (when extraStops has >= 1 stop and all stops are chosen)
+  const multiLegResult = useMemo(() => {
+    if (!isMultiLegMode || !allStopsFilled) {
+      return {
+        singleAirlinePlans: [] as MultiLegPlan[],
+        hackerFarePlans: [] as MultiLegPlan[],
+        segmentOptions: [] as ComputedItinerary[][],
+        missingLegIndices: [] as number[],
+      };
+    }
+    return findMultiLegPlans(graph, allStopsRaw as LocationSelection[], {
+      airlineFilter: airlineFilter.length > 0 ? airlineFilter : undefined,
+      includeTwoStop,
+      maxHackerPlans: 16,
+    });
+  }, [graph, isMultiLegMode, allStopsFilled, allStopsRaw, airlineFilter, includeTwoStop]);
+
+  const allPlans = useMemo(
+    () => [...multiLegResult.singleAirlinePlans, ...multiLegResult.hackerFarePlans],
+    [multiLegResult]
+  );
+
+  const highlightedPlan = useMemo(
+    () => allPlans.find((p) => p.id === selectedPlanId) ?? allPlans[0] ?? null,
+    [allPlans, selectedPlanId]
+  );
+
   // Unique airlines represented for quick filter pills
   const activeAirlines = useMemo(() => {
+    if (!allStopsFilled) return [];
+    if (isMultiLegMode) {
+      const res = findMultiLegPlans(graph, allStopsRaw as LocationSelection[], {
+        includeTwoStop: false,
+        maxHackerPlans: 20,
+      });
+      const set = new Set<string>();
+      for (const list of res.segmentOptions) {
+        for (const it of list) set.add(it.airline);
+      }
+      return Array.from(set);
+    }
     if (!origin || !destination) return [];
     const all = findRoutesBetween(graph, origin.codes, destination.codes, {
       includeTwoStop: false,
       maxLayoversPerAirline: 2,
     });
     return Array.from(new Set(all.map((i) => i.airline)));
-  }, [graph, origin, destination]);
+  }, [graph, allStopsFilled, isMultiLegMode, allStopsRaw, origin, destination]);
 
   const highlightedItin = useMemo(
     () => itineraries.find((i) => i.id === selectedItinId) ?? itineraries[0] ?? null,
     [itineraries, selectedItinId]
   );
 
-  // Build synthetic DestinationSummary for reusing DiscoverMap cleanly
+  // Build synthetic DestinationSummary for single-leg map preview
   const mapOrigins = useMemo(
     () =>
       highlightedItin && airports[highlightedItin.origin]
@@ -90,7 +204,7 @@ export function DirectRouteView({
   );
 
   const mapDestinations = useMemo(() => {
-    if (!highlightedItin || !airports[highlightedItin.destination]) return [];
+    if (isMultiLegMode || !highlightedItin || !airports[highlightedItin.destination]) return [];
     return [
       {
         code: highlightedItin.destination,
@@ -106,35 +220,51 @@ export function DirectRouteView({
         bestItinerary: highlightedItin,
       },
     ];
-  }, [highlightedItin, airports]);
+  }, [isMultiLegMode, highlightedItin, airports]);
 
   const handleSwap = () => {
+    if (isMultiLegMode) {
+      const reversed = [...allStopsRaw].reverse();
+      onChangeOrigin(reversed[0] ?? null);
+      onChangeDestination(reversed[1] ?? null);
+      setExtraStops(reversed.slice(2));
+      setSelectedPlanId(null);
+      return;
+    }
     const prevO = origin;
     onChangeOrigin(destination);
     onChangeDestination(prevO);
     setSelectedItinId(null);
   };
 
-  const applyExample = (ex: (typeof EXAMPLE_PAIRS)[number]) => {
-    const oValid = ex.orig.codes.filter((c) => airports[c]);
-    const dValid = ex.dest.codes.filter((c) => airports[c]);
-    if (oValid.length === 0 || dValid.length === 0) return;
-    onChangeOrigin({
-      id: ex.orig.id,
-      label: ex.orig.isCity ? `${ex.orig.id.replace('city:', '')} — All Airports` : `${airports[oValid[0]].city} (${oValid[0]})`,
-      sublabel: ex.orig.isCity ? oValid.join(', ') : airports[oValid[0]].country,
-      codes: oValid,
-      isCity: ex.orig.isCity,
-    });
-    onChangeDestination({
-      id: ex.dest.id,
-      label: ex.dest.isCity ? `${ex.dest.id.replace('city:', '')} — All Airports` : `${airports[dValid[0]].city} (${dValid[0]})`,
-      sublabel: ex.dest.isCity ? dValid.join(', ') : airports[dValid[0]].country,
-      codes: dValid,
-      isCity: ex.dest.isCity,
-    });
+  const handleAddStop = () => {
+    if (extraStops.length >= MAX_EXTRA_STOPS) return;
+    setExtraStops((prev) => [...prev, null]);
+    setSelectedItinId(null);
+    setSelectedPlanId(null);
+  };
+
+  const handleUpdateExtraStop = (idx: number, loc: LocationSelection | null) => {
+    setExtraStops((prev) => prev.map((item, i) => (i === idx ? loc : item)));
+    setSelectedPlanId(null);
+  };
+
+  const handleRemoveExtraStop = (idx: number) => {
+    setExtraStops((prev) => prev.filter((_, i) => i !== idx));
+    setSelectedPlanId(null);
+  };
+
+  const applyExample = (ex: (typeof EXAMPLE_TRIPS)[number]) => {
+    const built = ex.stops
+      .map((s) => toLocationSelection(s, airports))
+      .filter((x): x is LocationSelection => Boolean(x));
+    if (built.length < 2) return;
+    onChangeOrigin(built[0]);
+    onChangeDestination(built[1]);
+    setExtraStops(built.slice(2));
     setAirlineFilter([]);
     setSelectedItinId(null);
+    setSelectedPlanId(null);
   };
 
   const renderItineraryCard = (it: ComputedItinerary) => {
@@ -272,6 +402,163 @@ export function DirectRouteView({
     );
   };
 
+  const renderMultiLegPlanCard = (plan: MultiLegPlan) => {
+    const isSelected = highlightedPlan?.id === plan.id;
+    const isSingle = plan.isSingleAirline;
+    return (
+      <div
+        key={plan.id}
+        onClick={() => setSelectedPlanId(plan.id)}
+        className={`rounded-2xl border bg-white p-4 transition-all cursor-pointer ${
+          isSelected
+            ? isSingle
+              ? 'border-[#0A7B5C] shadow-md ring-2 ring-[#0A7B5C]/15'
+              : 'border-[#D97706] shadow-md ring-2 ring-[#D97706]/15'
+            : 'border-[#DCE1E7] hover:border-[#9AA5B1] hover:shadow-sm'
+        }`}
+      >
+        {/* Plan summary header */}
+        <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#EDF0F3] pb-3">
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-[11px] font-semibold ${
+                isSingle
+                  ? 'bg-[#0A7B5C]/12 text-[#0A7B5C]'
+                  : 'bg-[#D97706]/12 text-[#B45309]'
+              }`}
+            >
+              {isSingle ? (
+                <>
+                  <CheckCircle2 className="h-3 w-3" />
+                  Single airline
+                </>
+              ) : (
+                <>
+                  <Shuffle className="h-3 w-3" />
+                  Hacker fare · {plan.airlinesUsed.length} airlines
+                </>
+              )}
+            </span>
+
+            <span className="text-sm font-semibold text-[#141C24]">
+              {isSingle
+                ? `${plan.segments[0].itinerary.partner.airline} (${plan.segments[0].itinerary.partner.ratioLabel})`
+                : plan.segments.map((s) => s.itinerary.partner.airline).join(' + ')}
+            </span>
+
+            {plan.totalStops === 0 ? (
+              <span className="rounded bg-[#F0F2F5] px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#0A7B5C]">
+                All nonstop legs
+              </span>
+            ) : (
+              <span className="rounded bg-[#FFFBEB] px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#92400E]">
+                {plan.totalStops} layover{plan.totalStops > 1 ? 's' : ''} total
+              </span>
+            )}
+          </div>
+
+          <div className="flex items-center gap-2 font-mono text-xs text-[#334155] tabular-nums">
+            <span className="inline-flex items-center gap-1 font-semibold">
+              <Clock className="h-3.5 w-3.5 text-[#64748B]" />~{formatDuration(plan.estTotalMinutes)}
+            </span>
+            <span className="text-[#CBD5E1]">|</span>
+            <span className="text-[#64748B]">{formatDistance(plan.totalDistanceKm, distanceUnit)}</span>
+          </div>
+        </div>
+
+        {/* Individual legs */}
+        <div className="mt-3 space-y-2.5">
+          {plan.segments.map((seg) => {
+            const it = seg.itinerary;
+            const legNonstop = it.stops === 0;
+            return (
+              <div
+                key={`${plan.id}-seg-${seg.index}`}
+                className="flex flex-col gap-2 rounded-xl bg-[#F6F5F1] px-3 py-2.5 sm:flex-row sm:items-center sm:justify-between"
+              >
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center gap-1.5 text-xs">
+                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#64748B]">
+                      Leg {seg.index + 1}
+                    </span>
+                    <span
+                      className="inline-flex h-5 items-center rounded px-1.5 font-mono text-[10px] font-bold text-white"
+                      style={{ backgroundColor: it.partner.color }}
+                    >
+                      {it.airline}
+                    </span>
+                    <span className="font-semibold text-[#141C24]">{it.partner.airline}</span>
+                    <span className="rounded bg-white px-1.5 py-0.5 font-mono text-[10px] font-semibold text-[#0058A8]">
+                      MR {it.partner.ratioLabel}
+                    </span>
+                    <span
+                      className={`rounded-full px-1.5 py-0.5 text-[10px] font-semibold ${
+                        legNonstop
+                          ? 'bg-[#0A7B5C]/12 text-[#0A7B5C]'
+                          : 'bg-[#D97706]/12 text-[#B45309]'
+                      }`}
+                    >
+                      {legNonstop ? 'Nonstop' : `${it.stops}-stop`}
+                    </span>
+                  </div>
+
+                  <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs">
+                    <span className="font-mono font-bold text-[#141C24]">{it.origin}</span>
+                    {it.via.map((hub) => (
+                      <span key={hub} className="inline-flex items-center gap-1">
+                        <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
+                        <span className="rounded bg-[#D97706]/15 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#92400E]">
+                          {hub}
+                        </span>
+                      </span>
+                    ))}
+                    <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
+                    <span className="font-mono font-bold text-[#141C24]">{it.destination}</span>
+                    <span className="ml-1 font-mono text-[11px] text-[#64748B] tabular-nums">
+                      · ~{formatDuration(it.estTotalMinutes)} ({formatDistance(it.totalDistanceKm, distanceUnit)})
+                    </span>
+                    {it.partner.transferTime !== 'Instant' && (
+                      <span className="text-[10px] text-[#64748B]">· Transfer: {it.partner.transferTime}</span>
+                    )}
+                    {it.partner.exciseFee && (
+                      <span className="inline-flex items-center gap-0.5 text-[10px] font-medium text-[#9A3412]">
+                        <AlertCircle className="h-3 w-3" />
+                        US fee
+                      </span>
+                    )}
+                  </div>
+                </div>
+
+                <a
+                  href={it.bookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={(e) => e.stopPropagation()}
+                  className="inline-flex shrink-0 items-center justify-center gap-1 rounded-lg bg-[#006FCF] px-3 py-1.5 text-[11px] font-semibold text-white transition-colors hover:bg-[#0058A8]"
+                >
+                  Book {it.airline}
+                  <ExternalLink className="h-3 w-3" />
+                </a>
+              </div>
+            );
+          })}
+        </div>
+
+        {/* Footer note */}
+        <div className="mt-2.5 flex flex-wrap items-center justify-between gap-2 text-[11px] text-[#64748B]">
+          <span>
+            {isSingle
+              ? `All ${plan.segments.length} legs can be booked using one transfer partner (${plan.segments[0].itinerary.partner.program}).`
+              : `Requires separate Amex transfers & bookings across ${plan.airlinesUsed.length} partner programs.`}
+          </span>
+          <span className="text-[10px] text-[#94A3B8]">
+            Flight time excludes stays between legs
+          </span>
+        </div>
+      </div>
+    );
+  };
+
   return (
     <div className="mx-auto max-w-[1440px] px-4 py-5 sm:px-6 animate-fade-in">
       {/* Route Builder Header Card */}
@@ -280,14 +567,14 @@ export function DirectRouteView({
           <div>
             <h1 className="font-serif text-3xl text-[#141C24]">Direct Route Builder</h1>
             <p className="text-xs text-[#52606D]">
-              Enter a city (all airports) or specific IATA airport code to compare Amex transfer partner options — nonstop first, then single-airline layovers.
+              Enter a city or airport — or click <strong>+</strong> to chain multi-leg stops and see whether one airline covers the whole trip or if a multi-airline Hacker Fare is needed.
             </p>
           </div>
           <div className="flex flex-wrap items-center gap-1.5">
             <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-[#94A3B8]">
               Try:
             </span>
-            {EXAMPLE_PAIRS.map((ex) => (
+            {EXAMPLE_TRIPS.map((ex) => (
               <button
                 key={ex.label}
                 type="button"
@@ -303,11 +590,12 @@ export function DirectRouteView({
         <div className="flex flex-col gap-3 md:flex-row md:items-end">
           <div className="flex-1">
             <AirportPicker
-              label="From (Origin city or airport)"
+              label={isMultiLegMode ? 'Stop 1 · Origin' : 'From (Origin city or airport)'}
               value={origin}
               onChange={(loc) => {
                 onChangeOrigin(loc);
                 setSelectedItinId(null);
+                setSelectedPlanId(null);
               }}
               airports={airports}
               routeCounts={routeCounts}
@@ -318,25 +606,86 @@ export function DirectRouteView({
             type="button"
             onClick={handleSwap}
             className="flex h-[46px] w-[46px] shrink-0 items-center justify-center self-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#334155] transition-colors hover:border-[#006FCF] hover:text-[#006FCF] md:self-end cursor-pointer"
-            title="Swap origin and destination"
+            title={isMultiLegMode ? 'Reverse trip stop order' : 'Swap origin and destination'}
           >
             <ArrowLeftRight className="h-4 w-4" />
           </button>
 
-          <div className="flex-1">
-            <AirportPicker
-              label="To (Destination city or airport)"
-              value={destination}
-              onChange={(loc) => {
-                onChangeDestination(loc);
-                setSelectedItinId(null);
-              }}
-              airports={airports}
-              routeCounts={routeCounts}
-              allowClear
-            />
+          <div className="flex flex-1 items-end gap-2">
+            <div className="min-w-0 flex-1">
+              <AirportPicker
+                label={isMultiLegMode ? 'Stop 2 · Next destination' : 'To (Destination city or airport)'}
+                value={destination}
+                onChange={(loc) => {
+                  onChangeDestination(loc);
+                  setSelectedItinId(null);
+                  setSelectedPlanId(null);
+                }}
+                airports={airports}
+                routeCounts={routeCounts}
+                allowClear
+              />
+            </div>
+
+            <button
+              type="button"
+              onClick={handleAddStop}
+              disabled={extraStops.length >= MAX_EXTRA_STOPS}
+              className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#006FCF]/35 bg-[#006FCF]/8 text-[#0058A8] transition-colors hover:bg-[#006FCF] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+              title={
+                extraStops.length >= MAX_EXTRA_STOPS
+                  ? `Maximum of ${MAX_EXTRA_STOPS + 2} stops reached`
+                  : 'Add another leg / destination'
+              }
+              aria-label="Add another destination leg"
+            >
+              <Plus className="h-5 w-5" />
+            </button>
           </div>
         </div>
+
+        {/* Extra Multi-Leg Stops */}
+        {extraStops.length > 0 && (
+          <div className="mt-3 space-y-2.5 border-l-2 border-[#006FCF]/25 pl-4">
+            {extraStops.map((stop, idx) => (
+              <div key={`extra-stop-${idx}`} className="flex items-end gap-2">
+                <div className="min-w-0 flex-1 md:max-w-lg">
+                  <AirportPicker
+                    label={`Stop ${idx + 3} · Leg ${idx + 2} destination`}
+                    value={stop}
+                    onChange={(loc) => handleUpdateExtraStop(idx, loc)}
+                    airports={airports}
+                    routeCounts={routeCounts}
+                    allowClear
+                    placeholder="Add next city or airport…"
+                  />
+                </div>
+                <button
+                  type="button"
+                  onClick={() => handleRemoveExtraStop(idx)}
+                  className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#64748B] transition-colors hover:border-[#DC2626]/40 hover:bg-[#FEF2F2] hover:text-[#DC2626] cursor-pointer"
+                  title="Remove this stop"
+                  aria-label={`Remove stop ${idx + 3}`}
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
+            ))}
+            <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px] text-[#52606D]">
+              <span className="font-medium">
+                {allStopsRaw.length} stops · {allStopsRaw.length - 1} flight legs
+              </span>
+              <span className="inline-flex items-center gap-1 text-[#0A7B5C]">
+                <span className="h-2 w-2 rounded-full bg-[#0A7B5C]" />
+                Green = Single airline
+              </span>
+              <span className="inline-flex items-center gap-1 text-[#B45309]">
+                <span className="h-2 w-2 rounded-full bg-[#D97706]" />
+                Orange = Hacker fare (multiple airlines)
+              </span>
+            </div>
+          </div>
+        )}
 
         {/* Partner filter pills & 2-stop toggle */}
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#EDF0F3] pt-3">
@@ -398,13 +747,162 @@ export function DirectRouteView({
       </div>
 
       {/* Results Area */}
-      {!origin || !destination ? (
+      {!allStopsFilled ? (
         <div className="mt-6 rounded-2xl border border-dashed border-[#CBD5E1] bg-white/60 px-6 py-16 text-center">
           <Plane className="mx-auto h-10 w-10 text-[#94A3B8]" />
-          <h2 className="mt-3 font-serif text-2xl text-[#141C24]">Pick your origin and destination</h2>
+          <h2 className="mt-3 font-serif text-2xl text-[#141C24]">
+            {isMultiLegMode ? 'Finish selecting all trip stops' : 'Pick your origin and destination'}
+          </h2>
           <p className="mt-1 text-sm text-[#64748B]">
-            We’ll find every Amex transfer partner route between them — nonstops first, then single-airline layovers.
+            {isMultiLegMode
+              ? 'Fill in each stop (or remove empty ones) to compare single-airline vs. multi-airline Hacker Fare pathways.'
+              : 'We’ll find every Amex transfer partner route between them — nonstops first, then single-airline layovers.'}
           </p>
+        </div>
+      ) : isMultiLegMode ? (
+        <div className="mt-5 grid gap-5 lg:grid-cols-12">
+          {/* Left: Multi-Leg Pathways */}
+          <div className="space-y-5 lg:col-span-7">
+            {/* Summary chips */}
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#0A7B5C]/10 px-3 py-1.5 font-semibold text-[#0A7B5C] tabular-nums">
+                <span className="h-2 w-2 rounded-full bg-[#0A7B5C]" />
+                {multiLegResult.singleAirlinePlans.length} single-airline
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-[#D97706]/10 px-3 py-1.5 font-semibold text-[#B45309] tabular-nums">
+                <span className="h-2 w-2 rounded-full bg-[#D97706]" />
+                {multiLegResult.hackerFarePlans.length} hacker fare (multi-airline)
+              </span>
+            </div>
+
+            {multiLegResult.missingLegIndices.length > 0 ? (
+              <div className="rounded-2xl border border-[#DCE1E7] bg-white p-8 text-center">
+                <p className="text-base font-semibold text-[#141C24]">
+                  No complete pathway found for this multi-leg chain
+                </p>
+                <p className="mt-1 text-xs text-[#64748B]">
+                  No Amex partner route found for:{' '}
+                  <strong>
+                    {multiLegResult.missingLegIndices
+                      .map((idx) => `Leg ${idx + 1} (${allStopsRaw[idx]?.label} → ${allStopsRaw[idx + 1]?.label})`)
+                      .join(', ')}
+                  </strong>
+                  . Try clearing airline filters, toggling “Always include 2-stop routes”, or choosing a metro city code.
+                </p>
+              </div>
+            ) : (
+              <>
+                {/* Single-Airline Section (GREEN) */}
+                <section>
+                  <h2 className="mb-2.5 flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider text-[#0A7B5C]">
+                    <span className="h-2.5 w-2.5 rounded-full bg-[#0A7B5C]" />
+                    Single-Airline MR Pathways ({multiLegResult.singleAirlinePlans.length})
+                  </h2>
+                  {multiLegResult.singleAirlinePlans.length === 0 ? (
+                    <div className="rounded-xl border border-[#F2DEC2] bg-[#FFFBEB] px-4 py-3 text-xs text-[#92400E]">
+                      No single Amex transfer partner covers every leg of this trip. You’ll need to <strong>Hacker Fare</strong> it across multiple airlines below.
+                    </div>
+                  ) : (
+                    <div className="space-y-3">
+                      {multiLegResult.singleAirlinePlans.map(renderMultiLegPlanCard)}
+                    </div>
+                  )}
+                </section>
+
+                {/* Hacker Fare / Multi-Airline Section (ORANGE) */}
+                {multiLegResult.hackerFarePlans.length > 0 && (
+                  <section>
+                    <button
+                      type="button"
+                      onClick={() => setShowHackerFares((s) => !s)}
+                      className="mb-2.5 flex w-full items-center justify-between text-left cursor-pointer"
+                    >
+                      <h2 className="flex items-center gap-2 font-mono text-[11px] font-bold uppercase tracking-wider text-[#B45309]">
+                        <span className="h-2.5 w-2.5 rounded-full bg-[#D97706]" />
+                        Hacker Fare · Multi-Airline Options ({multiLegResult.hackerFarePlans.length})
+                      </h2>
+                      <span className="inline-flex items-center gap-1 text-xs font-medium text-[#52606D]">
+                        {showHackerFares ? 'Collapse' : 'Expand'}
+                        {showHackerFares ? (
+                          <ChevronUp className="h-3.5 w-3.5" />
+                        ) : (
+                          <ChevronDown className="h-3.5 w-3.5" />
+                        )}
+                      </span>
+                    </button>
+                    {showHackerFares && (
+                      <div className="space-y-3">
+                        {multiLegResult.hackerFarePlans.map(renderMultiLegPlanCard)}
+                      </div>
+                    )}
+                  </section>
+                )}
+              </>
+            )}
+          </div>
+
+          {/* Right: Sticky Multi-Leg Route Map Preview */}
+          <div className="lg:col-span-5">
+            <div className="sticky top-[84px] space-y-3">
+              <div className="h-[340px] lg:h-[400px]">
+                <DiscoverMap
+                  origins={[]}
+                  destinations={[]}
+                  selectedCode={null}
+                  hoveredCode={null}
+                  onSelect={() => {}}
+                  onHover={() => {}}
+                  airports={airports}
+                  distanceUnit={distanceUnit}
+                  showAllArcs={false}
+                  autoFitRoute
+                  multiLegPreview={highlightedPlan}
+                />
+              </div>
+
+              {highlightedPlan && (
+                <div
+                  className={`rounded-2xl border bg-white p-4 text-xs ${
+                    highlightedPlan.isSingleAirline
+                      ? 'border-[#0A7B5C]/30'
+                      : 'border-[#D97706]/35'
+                  }`}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#52606D]">
+                      {highlightedPlan.isSingleAirline
+                        ? 'Single-Airline Pathway'
+                        : 'Hacker Fare Pathway'}
+                    </span>
+                    <span
+                      className={`font-mono font-bold ${
+                        highlightedPlan.isSingleAirline ? 'text-[#0A7B5C]' : 'text-[#B45309]'
+                      }`}
+                    >
+                      {highlightedPlan.airlinesUsed.join(' + ')}
+                    </span>
+                  </div>
+                  <p className="mt-2 leading-relaxed text-[#52606D]">
+                    {highlightedPlan.isSingleAirline ? (
+                      <>
+                        Every leg is operated by{' '}
+                        <strong>{highlightedPlan.segments[0].itinerary.partner.airline}</strong> — only one Amex MR transfer partner is needed (
+                        {highlightedPlan.segments[0].itinerary.partner.ratioLabel}).
+                      </>
+                    ) : (
+                      <>
+                        This multi-leg trip combines{' '}
+                        <strong>{highlightedPlan.airlinesUsed.length} different airlines</strong>. You’ll transfer Amex MR points separately to each partner and book each leg independently on its blank booking page.
+                      </>
+                    )}
+                  </p>
+                  <p className="mt-2 text-[11px] text-[#64748B]">
+                    Dashed segments denote layovers within a single leg. Clicking <strong>Book</strong> opens that airline’s blank homepage so you can enter your exact dates, times, and class.
+                  </p>
+                </div>
+              )}
+            </div>
+          </div>
         </div>
       ) : (
         <div className="mt-5 grid gap-5 lg:grid-cols-12">

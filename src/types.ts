@@ -104,3 +104,23 @@ export interface LocationSelection {
   codes: string[];
   isCity: boolean;
 }
+
+export interface MultiLegSegment {
+  index: number;
+  fromSelection: LocationSelection;
+  toSelection: LocationSelection;
+  itinerary: ComputedItinerary;
+}
+
+export interface MultiLegPlan {
+  id: string;
+  segments: MultiLegSegment[];
+  isSingleAirline: boolean;
+  airlinesUsed: string[]; // unique airline IATA codes
+  totalStops: number; // total intermediate layovers inside legs
+  hasAnyLayover: boolean;
+  totalDistanceKm: number;
+  estFlightMinutes: number;
+  estTotalMinutes: number; // includes layovers inside legs (excludes stay between legs)
+  hasExciseFee: boolean;
+}
