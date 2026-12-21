@@ -26,7 +26,6 @@ export interface TransferPartner {
   currency: string;
   exciseFee: boolean; // US excise tax offset fee ($0.0006/pt, max $99)
   bookingUrl: string;
-  buildBookingUrl?: (origin: string, dest: string) => string;
   awardNote: string;
   color: string;
   hubs: string[];

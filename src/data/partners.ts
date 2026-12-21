@@ -14,9 +14,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'Independent',
     currency: 'Avios',
     exciseFee: false,
-    bookingUrl: 'https://www.aerlingus.com/aerclub/spending-avios/buy-reward-flight/',
-    buildBookingUrl: (origin, dest) =>
-      `https://www.aerlingus.com/html/flightsearchresult.html?fareType=RETURN&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(dest)}`,
+    bookingUrl: 'https://www.aerlingus.com/',
     awardNote: 'Uses Avios currency; freely transferable 1:1 with British Airways, Iberia, and Qatar Airways accounts.',
     color: '#006272',
     hubs: ['DUB', 'ORK', 'SNN', 'MAN'],
@@ -36,7 +34,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'SkyTeam',
     currency: 'Rewards Points',
     exciseFee: false,
-    bookingUrl: 'https://www.aeromexico.com/en-us/aeromexico-rewards',
+    bookingUrl: 'https://www.aeromexico.com/',
     awardNote: 'Highest numerical transfer ratio among Amex airline partners (1,000 MR → 1,600 Aeroméxico points).',
     color: '#0B2343',
     hubs: ['MEX', 'GDL', 'MTY', 'NLU'],
@@ -56,9 +54,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'Star Alliance',
     currency: 'Aeroplan Points',
     exciseFee: false,
-    bookingUrl: 'https://www.aircanada.com/en-ca/aeroplan/redeem-points',
-    buildBookingUrl: (origin, dest) =>
-      `https://www.aircanada.com/aeroplan/redeem/availability/outbound?org0=${encodeURIComponent(origin)}&dest0=${encodeURIComponent(dest)}&tripType=O&ADT=1&YTH=0&CHD=0&INF=0&INS=0`,
+    bookingUrl: 'https://www.aircanada.com/',
     awardNote: 'No carrier-imposed fuel surcharges on partner awards and broad Star Alliance reach across Canada, US, Europe & Asia.',
     color: '#D80621',
     hubs: ['YYZ', 'YUL', 'YVR', 'YYC', 'YOW'],
@@ -118,7 +114,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'Star Alliance',
     currency: 'ANA Miles',
     exciseFee: false,
-    bookingUrl: 'https://www.ana.co.jp/en/us/amc/',
+    bookingUrl: 'https://www.ana.co.jp/en/us/',
     awardNote: 'Transfers are not instant (allow 2–3 business days). Strong Tokyo Haneda (HND) & Narita (NRT) domestic and global network.',
     color: '#13448F',
     hubs: ['HND', 'NRT', 'ITM', 'KIX', 'CTS', 'FUK'],
@@ -158,7 +154,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'oneworld',
     currency: 'Avios',
     exciseFee: false,
-    bookingUrl: 'https://www.britishairways.com/en-us/executive-club/spending-avios',
+    bookingUrl: 'https://www.britishairways.com/',
     awardNote: 'Global hub at London Heathrow (LHR) & Gatwick (LGW). Avios pool freely 1:1 with Iberia, Aer Lingus & Qatar Airways.',
     color: '#075AAA',
     hubs: ['LHR', 'LGW', 'LCY', 'EDI', 'MAN'],
@@ -178,7 +174,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'oneworld',
     currency: 'Asia Miles',
     exciseFee: false,
-    bookingUrl: 'https://www.cathaypacific.com/cx/en_US.html',
+    bookingUrl: 'https://www.cathaypacific.com/',
     awardNote: 'Ratio moved to 5:4 (1,000 MR → 800 Asia Miles) effective March 1, 2026. Global hub at Hong Kong (HKG).',
     recentChange: 'Changed from 1:1 to 5:4 on Mar 1, 2026',
     color: '#006564',
@@ -199,9 +195,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'SkyTeam',
     currency: 'SkyMiles',
     exciseFee: true,
-    bookingUrl: 'https://www.delta.com/flight-search/book-a-flight',
-    buildBookingUrl: (origin, dest) =>
-      `https://www.delta.com/flight-search/search?action=findFlights&tripType=ONE_WAY&origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(dest)}&awardSearch=true`,
+    bookingUrl: 'https://www.delta.com/',
     awardNote: 'Largest route network in the Amex portfolio. US transfers incur a federal excise tax offset fee ($0.0006/pt, capped at $99).',
     color: '#C8102E',
     hubs: ['ATL', 'DTW', 'MSP', 'SLC', 'SEA', 'LAX', 'JFK', 'LGA', 'BOS'],
@@ -221,7 +215,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'Independent',
     currency: 'Skywards Miles',
     exciseFee: false,
-    bookingUrl: 'https://www.emirates.com/us/english/skywards/',
+    bookingUrl: 'https://www.emirates.com/',
     awardNote: 'Connects Americas, Europe, Africa, Asia & Oceania through Dubai (DXB) plus select fifth-freedom routes (e.g., JFK–MXP, EWR–ATH).',
     color: '#D71920',
     hubs: ['DXB'],
@@ -241,7 +235,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'oneworld',
     currency: 'Avios',
     exciseFee: false,
-    bookingUrl: 'https://www.iberia.com/us/iberia-plus/',
+    bookingUrl: 'https://www.iberia.com/',
     awardNote: 'Premier hub in Madrid (MAD) linking North America, Europe & Latin America. Avios pool 1:1 with BA, Aer Lingus & Qatar.',
     color: '#B5001A',
     hubs: ['MAD', 'BCN'],
@@ -262,8 +256,6 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     currency: 'TrueBlue Points',
     exciseFee: true,
     bookingUrl: 'https://www.jetblue.com/',
-    buildBookingUrl: (origin, dest) =>
-      `https://www.jetblue.com/booking/flights?from=${encodeURIComponent(origin)}&to=${encodeURIComponent(dest)}&isMultiCity=false&noOfRoute=1&adult=1&child=0&infant=0&sharedMarket=false&roundTripFaresFlag=false&usePoints=true`,
     awardNote: 'Strong US East Coast, Caribbean & transatlantic reach. US transfers incur federal excise tax offset fee ($0.0006/pt, max $99).',
     color: '#003876',
     hubs: ['JFK', 'BOS', 'FLL', 'MCO', 'SJU', 'LAX', 'EWR'],
@@ -283,7 +275,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'oneworld',
     currency: 'Qantas Points',
     exciseFee: false,
-    bookingUrl: 'https://www.qantas.com/us/en/frequent-flyer/classic-flight-rewards.html',
+    bookingUrl: 'https://www.qantas.com/',
     awardNote: 'Anchors Australia, New Zealand & Pacific islands via Sydney (SYD), Melbourne (MEL), Brisbane (BNE) & Perth (PER).',
     color: '#E40000',
     hubs: ['SYD', 'MEL', 'BNE', 'PER', 'ADL', 'DRW'],
@@ -303,7 +295,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'oneworld',
     currency: 'Avios',
     exciseFee: false,
-    bookingUrl: 'https://www.qatarairways.com/en/Privilege-Club.html',
+    bookingUrl: 'https://www.qatarairways.com/',
     awardNote: 'Vast global hub in Doha (DOH) connecting 150+ cities worldwide. Avios pool 1:1 with BA, Iberia & Aer Lingus.',
     color: '#5C0632',
     hubs: ['DOH'],
@@ -323,7 +315,7 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     alliance: 'Star Alliance',
     currency: 'KrisFlyer Miles',
     exciseFee: false,
-    bookingUrl: 'https://www.singaporeair.com/en_UK/us/ppsclub-krisflyer/',
+    bookingUrl: 'https://www.singaporeair.com/',
     awardNote: 'Premier hub in Singapore (SIN) covering Southeast Asia, Australia, Europe & nonstop ultra-long-haul US routes.',
     color: '#00266B',
     hubs: ['SIN'],
@@ -344,8 +336,6 @@ export const TRANSFER_PARTNERS: TransferPartner[] = [
     currency: 'Virgin Points',
     exciseFee: false,
     bookingUrl: 'https://www.virginatlantic.com/',
-    buildBookingUrl: (origin, dest) =>
-      `https://www.virginatlantic.com/flight-search/search?origin=${encodeURIComponent(origin)}&destination=${encodeURIComponent(dest)}&awardSearch=true`,
     awardNote: 'Focused transatlantic, Caribbean, India & South Africa network from London Heathrow (LHR) & Manchester (MAN).',
     color: '#A10035',
     hubs: ['LHR', 'MAN', 'BGI'],
@@ -371,11 +361,8 @@ export const REMOVED_PARTNERS_HISTORY = [
   },
 ];
 
-export function getAirlineBookingUrl(code: string, origin?: string, dest?: string): string {
+export function getAirlineBookingUrl(code: string): string {
   const partner = PARTNER_BY_CODE[code];
   if (!partner) return 'https://global.americanexpress.com/rewards/transfer';
-  if (origin && dest && partner.buildBookingUrl) {
-    return partner.buildBookingUrl(origin, dest);
-  }
   return partner.bookingUrl;
 }

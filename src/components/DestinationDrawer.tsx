@@ -246,7 +246,7 @@ export function DestinationDrawer({
           )}
 
           <p className="rounded-xl border border-[#E2E5EA] bg-white/70 p-3 text-[11px] leading-relaxed text-[#64748B]">
-            Transfer ratios reflect standard U.S. American Express Membership Rewards rates (verify your regional card portal before transferring). Estimated flight times are calculated from great-circle distance and include a typical 95-minute buffer per layover. Points Atlas never displays prices or processes bookings — clicking <strong>Book</strong> opens the airline’s official booking site so you can choose dates and check award availability.
+            Transfer ratios reflect standard U.S. American Express Membership Rewards rates (verify your regional card portal before transferring). Estimated flight times are calculated from great-circle distance and include a typical 95-minute buffer per layover. Points Atlas never displays prices or processes bookings — clicking <strong>Book</strong> opens the airline’s main booking page so you can enter your route, dates, cabin class, and award search option.
           </p>
         </div>
       </aside>

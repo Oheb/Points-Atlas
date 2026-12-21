@@ -108,7 +108,7 @@ function makeItinerary(
     estTotalMinutes,
     minFreqPerWeek,
     seasonNote,
-    bookingUrl: getAirlineBookingUrl(airline, origin, destination),
+    bookingUrl: getAirlineBookingUrl(airline),
     whatFliesWhereUrl: buildWhatFliesWhereRouteUrl(origin, destination),
   };
 }

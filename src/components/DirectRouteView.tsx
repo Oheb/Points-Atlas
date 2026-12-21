@@ -510,7 +510,7 @@ export function DirectRouteView({
                     {highlightedItin.partner.awardNote}
                   </p>
                   <p className="mt-2 text-[11px] text-[#64748B]">
-                    Click <strong>Book on {highlightedItin.partner.airline}</strong> to choose your travel dates and verify award availability directly on the airline site. No fares or points prices are shown here.
+                    Click <strong>Book on {highlightedItin.partner.airline}</strong> to open their blank booking page, then enter your route, travel dates, cabin class, and miles toggle directly on the airline site. No fares or points prices are shown here.
                   </p>
                 </div>
               )}
