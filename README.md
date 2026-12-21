@@ -2,15 +2,15 @@
 
 An interactive **American Express Membership Rewards** transfer partner route explorer built with live nonstop flight schedule data from [WhatFliesWhere](https://whatflieswhere.com) (as of December 20, 2026) and airport metadata from [OurAirports](https://ourairports.com/data/).
 
-> **Route discovery only.** Points Atlas never shows fares, award pricing, or checkout — clicking **Book** takes you straight to the airline's official booking page so you can choose your travel dates.
+> **Route discovery only.** Points Atlas never shows fares, award pricing, or checkout. Clicking **Book** opens that airline's **blank official booking homepage** (not a prefilled route link), so you will need to **manually enter your flight route** (origin and destination) along with your **travel dates, times, cabin class, passengers, and points/miles search option** directly on the airline's site.
 
 ## Features
 
 - **Discover** — Enter a home airport (`JFK`, `LAX`, `ORD`) or multi-airport city (`NYC`, `LON`, `PAR`, `TYO`) to explore every reachable destination worldwide:
-  - Interactive **D3-geo Natural Earth world map** with pan/zoom, great-circle arcs, hover tooltips, and estimated flight times.
+  - Interactive **D3-geo Natural Earth world map** with smooth cursor-anchored zoom (plus a **Cursor zoom / Center zoom** toggle), pan, great-circle arcs, hover tooltips, estimated flight times, and one-click **Unselect** (`Esc` or click empty ocean).
   - Synced **filterable list** grouped **nonstop first**, followed by **single-airline 1-stop** (and optional 2-stop) layovers.
   - Filters for **world region**, **country**, **transfer partner airline**, **stops**, search, and `mi`/`km` toggle.
-- **Direct Route** — Build any Origin → Destination path (city or individual airport) and compare Amex partner options — nonstop first, then single-airline layovers — with a sticky map preview and direct airline booking links.
+- **Direct Route** — Build any Origin → Destination path (city or individual airport) and compare Amex partner options — nonstop first, then single-airline layovers — with a sticky map preview and links to each airline's blank booking homepage.
 - **Amex Partners** — Complete reference table of all **16 U.S. Membership Rewards airline transfer partners** (17 operating airlines, including Air France & KLM under Flying Blue), transfer ratios, transfer times, Avios 1:1 pooling notes, U.S. excise tax offset fee callouts, and 2025–2026 partner updates (Cathay `5:4`, Etihad Guest & HawaiianMiles removals).
 
 ## Dataset
