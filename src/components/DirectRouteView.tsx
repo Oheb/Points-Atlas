@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeftRight,
   ArrowRight,
@@ -118,6 +118,9 @@ export function DirectRouteView({
   const [selectedPlanId, setSelectedPlanId] = useState<string | null>(null);
   const [dragIndex, setDragIndex] = useState<number | null>(null);
   const [dragOverIndex, setDragOverIndex] = useState<number | null>(null);
+  const [dragOffsetY, setDragOffsetY] = useState(0);
+  const stopRowRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const dragStartYRef = useRef(0);
 
   const isMultiLegMode = extraStops.length > 0;
   const allStopsRaw = useMemo(
@@ -273,19 +276,59 @@ export function DirectRouteView({
     setStopsSequence(next);
   };
 
-  const handleDropStop = (targetIdx: number) => {
-    if (dragIndex === null || dragIndex === targetIdx) {
-      setDragIndex(null);
-      setDragOverIndex(null);
-      return;
-    }
+  const handleDropStop = (sourceIdx: number, targetIdx: number) => {
+    if (sourceIdx === targetIdx) return;
     const next = [...allStopsRaw];
-    const [moved] = next.splice(dragIndex, 1);
+    const [moved] = next.splice(sourceIdx, 1);
     next.splice(targetIdx, 0, moved);
     setStopsSequence(next);
-    setDragIndex(null);
-    setDragOverIndex(null);
   };
+
+  // Universal pointer-based drag-and-drop (works on mouse, trackpad, touch, and webviews)
+  useEffect(() => {
+    if (dragIndex === null) return;
+
+    const findTargetIndex = (clientY: number): number => {
+      let bestIdx = dragIndex;
+      let bestDist = Infinity;
+      for (let i = 0; i < allStopsRaw.length; i++) {
+        const el = stopRowRefs.current[i];
+        if (!el) continue;
+        const rect = el.getBoundingClientRect();
+        const midY = rect.top + rect.height / 2;
+        const dist = Math.abs(clientY - midY);
+        if (dist < bestDist) {
+          bestDist = dist;
+          bestIdx = i;
+        }
+      }
+      return bestIdx;
+    };
+
+    const onPointerMove = (e: PointerEvent) => {
+      setDragOffsetY(e.clientY - dragStartYRef.current);
+      const targetIdx = findTargetIndex(e.clientY);
+      setDragOverIndex(targetIdx);
+    };
+
+    const onPointerUp = (e: PointerEvent) => {
+      const targetIdx = findTargetIndex(e.clientY);
+      handleDropStop(dragIndex, targetIdx);
+      setDragIndex(null);
+      setDragOverIndex(null);
+      setDragOffsetY(0);
+    };
+
+    window.addEventListener('pointermove', onPointerMove);
+    window.addEventListener('pointerup', onPointerUp);
+    window.addEventListener('pointercancel', onPointerUp);
+    return () => {
+      window.removeEventListener('pointermove', onPointerMove);
+      window.removeEventListener('pointerup', onPointerUp);
+      window.removeEventListener('pointercancel', onPointerUp);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [dragIndex, allStopsRaw]);
 
   const applyExample = (ex: (typeof EXAMPLE_TRIPS)[number]) => {
     const built = ex.stops
@@ -621,7 +664,7 @@ export function DirectRouteView({
         </div>
 
         {isMultiLegMode ? (
-          /* Drag-and-drop sortable stop stack for multi-leg pathways */
+          /* Pointer-event drag-and-drop sortable stop stack for multi-leg pathways */
           <div className="space-y-2">
             {allStopsRaw.map((stop, idx) => {
               const isFirst = idx === 0;
@@ -631,44 +674,40 @@ export function DirectRouteView({
               return (
                 <div
                   key={`stop-row-${idx}-${stop?.id ?? 'empty'}`}
-                  draggable
-                  onDragStart={(e) => {
-                    if ((e.target as HTMLElement).closest('input')) {
-                      e.preventDefault();
-                      return;
-                    }
-                    setDragIndex(idx);
-                    e.dataTransfer.effectAllowed = 'move';
-                    e.dataTransfer.setData('text/plain', String(idx));
+                  ref={(el) => {
+                    stopRowRefs.current[idx] = el;
                   }}
-                  onDragOver={(e) => {
-                    e.preventDefault();
-                    e.dataTransfer.dropEffect = 'move';
-                    if (dragOverIndex !== idx) setDragOverIndex(idx);
-                  }}
-                  onDragLeave={() => {
-                    if (dragOverIndex === idx) setDragOverIndex(null);
-                  }}
-                  onDrop={(e) => {
-                    e.preventDefault();
-                    handleDropStop(idx);
-                  }}
-                  onDragEnd={() => {
-                    setDragIndex(null);
-                    setDragOverIndex(null);
-                  }}
-                  className={`flex items-end gap-2 rounded-xl p-1.5 transition-all ${
+                  style={
                     isDragging
-                      ? 'opacity-45 ring-2 ring-[#006FCF]/30 bg-[#006FCF]/5'
+                      ? { transform: `translateY(${dragOffsetY}px)`, position: 'relative', zIndex: 30 }
+                      : undefined
+                  }
+                  className={`flex items-end gap-2 rounded-xl p-1.5 ${
+                    isDragging
+                      ? 'scale-[1.01] bg-white shadow-xl ring-2 ring-[#006FCF]/45'
                       : isDragOver
-                        ? 'ring-2 ring-[#006FCF] bg-[#006FCF]/6'
-                        : ''
+                        ? 'transition-all ring-2 ring-[#006FCF] bg-[#006FCF]/6'
+                        : 'transition-colors'
                   }`}
                 >
                   {/* Drag handle + numbered pin */}
-                  <div
-                    className="flex h-[46px] shrink-0 items-center gap-1.5 rounded-xl border border-[#E2E5EA] bg-[#FAF9F6] px-2 text-[#64748B] cursor-grab active:cursor-grabbing hover:border-[#9AA5B1] hover:text-[#141C24]"
+                  <button
+                    type="button"
+                    onPointerDown={(e) => {
+                      if (e.button !== 0 && e.pointerType === 'mouse') return;
+                      e.preventDefault();
+                      dragStartYRef.current = e.clientY;
+                      setDragOffsetY(0);
+                      setDragIndex(idx);
+                      setDragOverIndex(idx);
+                    }}
+                    className={`flex h-[46px] shrink-0 items-center gap-1.5 rounded-xl border px-2 touch-none select-none ${
+                      isDragging
+                        ? 'border-[#006FCF] bg-[#006FCF]/10 text-[#0058A8] cursor-grabbing'
+                        : 'border-[#E2E5EA] bg-[#FAF9F6] text-[#64748B] cursor-grab hover:border-[#9AA5B1] hover:text-[#141C24]'
+                    }`}
                     title="Drag to reorder stop"
+                    aria-label={`Drag to reorder stop ${idx + 1}`}
                   >
                     <GripVertical className="h-4 w-4" />
                     <span
@@ -678,7 +717,7 @@ export function DirectRouteView({
                     >
                       {idx + 1}
                     </span>
-                  </div>
+                  </button>
 
                   <div className="min-w-0 flex-1">
                     <AirportPicker
