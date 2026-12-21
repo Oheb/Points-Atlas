@@ -673,83 +673,88 @@ export function DiscoverMap({
         </div>
       )}
 
-      {/* Legend (bottom-left) */}
-      <div className="pointer-events-none absolute bottom-3 left-3 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-[#DCE1E7] bg-white/92 px-3 py-1.5 text-[11px] font-medium text-[#334155] backdrop-blur-sm shadow-sm">
-        <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#006FCF] ring-2 ring-[#006FCF]/20" />
-          Origin
-        </span>
-        <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#0A7B5C]" />
-          Nonstop
-        </span>
-        <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#D97706]" />
-          1-stop (same airline)
-        </span>
-        <span className="flex items-center gap-1.5">
-          <span className="h-2.5 w-2.5 rounded-full bg-[#64748B]" />
-          2-stop
-        </span>
-      </div>
-
-      {/* Zoom & Pointer-Lock Controls (bottom-right) */}
-      <div className="absolute bottom-3 right-3 flex items-center gap-1 rounded-xl border border-[#DCE1E7] bg-white/92 p-1 backdrop-blur-sm shadow-sm">
-        <button
-          type="button"
-          onClick={() => setCursorZoom((v) => !v)}
-          className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium transition-colors cursor-pointer ${
-            cursorZoom
-              ? 'bg-[#006FCF]/12 text-[#0058A8]'
-              : 'text-[#64748B] hover:bg-[#F0F2F5] hover:text-[#141C24]'
-          }`}
-          title={
-            cursorZoom
-              ? 'Cursor zoom ON: scroll zooms toward your mouse pointer. Click to zoom toward center.'
-              : 'Cursor zoom OFF: scroll zooms toward map center. Click to zoom toward your mouse pointer.'
-          }
-          aria-pressed={cursorZoom}
-        >
-          <Crosshair className="h-3.5 w-3.5" />
-          <span className="hidden sm:inline">{cursorZoom ? 'Cursor zoom' : 'Center zoom'}</span>
-        </button>
-
-        <span className="mx-0.5 h-4 w-px bg-[#E2E5EA]" />
-
-        <button
-          type="button"
-          onClick={() => zoomAtPoint(1.28, WIDTH / 2, HEIGHT / 2, true)}
-          className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
-          title="Zoom in"
-        >
-          <Plus className="h-3.5 w-3.5" />
-        </button>
-        {zoom > 1.01 && (
-          <span className="px-1 font-mono text-[10px] font-semibold text-[#52606D] tabular-nums">
-            {zoom.toFixed(1)}×
+      {/* Bottom Overlay Bar (prevents legend & zoom toolbar overlap at any width) */}
+      <div className="pointer-events-none absolute inset-x-3 bottom-3 flex flex-wrap items-end justify-between gap-2">
+        {/* Legend */}
+        <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-[#DCE1E7] bg-white/92 px-2.5 py-1.5 text-[11px] font-medium text-[#334155] backdrop-blur-sm shadow-sm">
+          <span className="flex items-center gap-1.5 whitespace-nowrap">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#006FCF] ring-2 ring-[#006FCF]/20" />
+            Origin
           </span>
-        )}
-        <button
-          type="button"
-          onClick={() => zoomAtPoint(1 / 1.28, WIDTH / 2, HEIGHT / 2, true)}
-          className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
-          title="Zoom out"
-        >
-          <Minus className="h-3.5 w-3.5" />
-        </button>
-        {zoom > 1.01 && (
+          <span className="flex items-center gap-1.5 whitespace-nowrap">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#0A7B5C]" />
+            Nonstop
+          </span>
+          <span className="flex items-center gap-1.5 whitespace-nowrap">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#D97706]" />
+            {autoFitRoute ? '1-stop' : '1-stop (same airline)'}
+          </span>
+          <span className="flex items-center gap-1.5 whitespace-nowrap">
+            <span className="h-2.5 w-2.5 rounded-full bg-[#64748B]" />
+            2-stop
+          </span>
+        </div>
+
+        {/* Zoom & Pointer-Lock Controls */}
+        <div className="pointer-events-auto ml-auto flex items-center gap-1 rounded-xl border border-[#DCE1E7] bg-white/92 p-1 backdrop-blur-sm shadow-sm">
           <button
             type="button"
-            onClick={() => {
-              triggerSmooth();
-              setView({ zoom: 1, pan: { x: 0, y: 0 } });
-            }}
-            className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
-            title="Reset view"
+            onClick={() => setCursorZoom((v) => !v)}
+            className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium transition-colors cursor-pointer ${
+              cursorZoom
+                ? 'bg-[#006FCF]/12 text-[#0058A8]'
+                : 'text-[#64748B] hover:bg-[#F0F2F5] hover:text-[#141C24]'
+            }`}
+            title={
+              cursorZoom
+                ? 'Cursor zoom ON: scroll zooms toward your mouse pointer. Click to zoom toward center.'
+                : 'Cursor zoom OFF: scroll zooms toward map center. Click to zoom toward your mouse pointer.'
+            }
+            aria-pressed={cursorZoom}
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <Crosshair className="h-3.5 w-3.5" />
+            {!autoFitRoute && (
+              <span className="hidden sm:inline">{cursorZoom ? 'Cursor zoom' : 'Center zoom'}</span>
+            )}
           </button>
-        )}
+
+          <span className="mx-0.5 h-4 w-px bg-[#E2E5EA]" />
+
+          <button
+            type="button"
+            onClick={() => zoomAtPoint(1.28, WIDTH / 2, HEIGHT / 2, true)}
+            className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
+            title="Zoom in"
+          >
+            <Plus className="h-3.5 w-3.5" />
+          </button>
+          {zoom > 1.01 && (
+            <span className="px-1 font-mono text-[10px] font-semibold text-[#52606D] tabular-nums">
+              {zoom.toFixed(1)}×
+            </span>
+          )}
+          <button
+            type="button"
+            onClick={() => zoomAtPoint(1 / 1.28, WIDTH / 2, HEIGHT / 2, true)}
+            className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
+            title="Zoom out"
+          >
+            <Minus className="h-3.5 w-3.5" />
+          </button>
+          {zoom > 1.01 && (
+            <button
+              type="button"
+              onClick={() => {
+                triggerSmooth();
+                setView({ zoom: 1, pan: { x: 0, y: 0 } });
+              }}
+              className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
+              title="Reset view"
+            >
+              <RotateCcw className="h-3.5 w-3.5" />
+            </button>
+          )}
+        </div>
       </div>
 
       {/* Floating Tooltip */}
