@@ -13,6 +13,7 @@ import {
   X,
   Shuffle,
   CheckCircle2,
+  GripVertical,
 } from 'lucide-react';
 import type { AirportMeta, ComputedItinerary, LocationSelection, MultiLegPlan } from '../types';
 import { TRANSFER_PARTNERS } from '../data/partners';
@@ -115,6 +116,8 @@ export function DirectRouteView({
   const [showHackerFares, setShowHackerFares] = useState(true);
   const [selectedItinId, setSelectedItinId] = useState<string | null>(null);
   const [selectedPlanId, setSelectedPlanId] = useState<string | null>(null);
+  const [dragIndex, setDragIndex] = useState<number | null>(null);
+  const [dragOverIndex, setDragOverIndex] = useState<number | null>(null);
 
   const isMultiLegMode = extraStops.length > 0;
   const allStopsRaw = useMemo(
@@ -222,13 +225,17 @@ export function DirectRouteView({
     ];
   }, [isMultiLegMode, highlightedItin, airports]);
 
+  const setStopsSequence = (next: (LocationSelection | null)[]) => {
+    onChangeOrigin(next[0] ?? null);
+    onChangeDestination(next[1] ?? null);
+    setExtraStops(next.slice(2));
+    setSelectedItinId(null);
+    setSelectedPlanId(null);
+  };
+
   const handleSwap = () => {
     if (isMultiLegMode) {
-      const reversed = [...allStopsRaw].reverse();
-      onChangeOrigin(reversed[0] ?? null);
-      onChangeDestination(reversed[1] ?? null);
-      setExtraStops(reversed.slice(2));
-      setSelectedPlanId(null);
+      setStopsSequence([...allStopsRaw].reverse());
       return;
     }
     const prevO = origin;
@@ -244,32 +251,40 @@ export function DirectRouteView({
     setSelectedPlanId(null);
   };
 
-  const handleRemoveDestination = () => {
-    if (extraStops.length > 0) {
-      const [promoted, ...rest] = extraStops;
-      onChangeDestination(promoted ?? null);
-      setExtraStops(rest);
+  const handleUpdateStopAt = (idx: number, loc: LocationSelection | null) => {
+    if (loc === null && isMultiLegMode) {
+      handleRemoveStopAt(idx);
+      return;
+    }
+    const next = [...allStopsRaw];
+    next[idx] = loc;
+    setStopsSequence(next);
+  };
+
+  const handleRemoveStopAt = (idx: number) => {
+    if (!isMultiLegMode) {
+      if (idx === 0) onChangeOrigin(null);
+      else onChangeDestination(null);
       setSelectedItinId(null);
       setSelectedPlanId(null);
       return;
     }
-    onChangeDestination(null);
-    setSelectedItinId(null);
-    setSelectedPlanId(null);
+    const next = allStopsRaw.filter((_, i) => i !== idx);
+    setStopsSequence(next);
   };
 
-  const handleUpdateExtraStop = (idx: number, loc: LocationSelection | null) => {
-    if (loc === null) {
-      handleRemoveExtraStop(idx);
+  const handleDropStop = (targetIdx: number) => {
+    if (dragIndex === null || dragIndex === targetIdx) {
+      setDragIndex(null);
+      setDragOverIndex(null);
       return;
     }
-    setExtraStops((prev) => prev.map((item, i) => (i === idx ? loc : item)));
-    setSelectedPlanId(null);
-  };
-
-  const handleRemoveExtraStop = (idx: number) => {
-    setExtraStops((prev) => prev.filter((_, i) => i !== idx));
-    setSelectedPlanId(null);
+    const next = [...allStopsRaw];
+    const [moved] = next.splice(dragIndex, 1);
+    next.splice(targetIdx, 0, moved);
+    setStopsSequence(next);
+    setDragIndex(null);
+    setDragOverIndex(null);
   };
 
   const applyExample = (ex: (typeof EXAMPLE_TRIPS)[number]) => {
@@ -605,101 +620,88 @@ export function DirectRouteView({
           </div>
         </div>
 
-        <div className="flex flex-col gap-3 md:flex-row md:items-end">
-          <div className="flex-1">
-            <AirportPicker
-              label={isMultiLegMode ? 'Stop 1 · Origin' : 'From (Origin city or airport)'}
-              value={origin}
-              onChange={(loc) => {
-                onChangeOrigin(loc);
-                setSelectedItinId(null);
-                setSelectedPlanId(null);
-              }}
-              airports={airports}
-              routeCounts={routeCounts}
-            />
-          </div>
-
-          <button
-            type="button"
-            onClick={handleSwap}
-            className="flex h-[46px] w-[46px] shrink-0 items-center justify-center self-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#334155] transition-colors hover:border-[#006FCF] hover:text-[#006FCF] md:self-end cursor-pointer"
-            title={isMultiLegMode ? 'Reverse trip stop order' : 'Swap origin and destination'}
-          >
-            <ArrowLeftRight className="h-4 w-4" />
-          </button>
-
-          <div className="flex flex-1 items-end gap-2">
-            <div className="min-w-0 flex-1">
-              <AirportPicker
-                label={isMultiLegMode ? 'Stop 2 · Next destination' : 'To (Destination city or airport)'}
-                value={destination}
-                onChange={(loc) => {
-                  if (loc === null && isMultiLegMode) {
-                    handleRemoveDestination();
-                    return;
-                  }
-                  onChangeDestination(loc);
-                  setSelectedItinId(null);
-                  setSelectedPlanId(null);
-                }}
-                airports={airports}
-                routeCounts={routeCounts}
-                allowClear
-              />
-            </div>
-
-            {isMultiLegMode ? (
-              <button
-                type="button"
-                onClick={handleRemoveDestination}
-                className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#64748B] transition-colors hover:border-[#DC2626]/40 hover:bg-[#FEF2F2] hover:text-[#DC2626] cursor-pointer"
-                title="Remove stop 2 (next stop moves up)"
-                aria-label="Remove stop 2"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            ) : (
-              <button
-                type="button"
-                onClick={handleAddStop}
-                className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#006FCF]/35 bg-[#006FCF]/8 text-[#0058A8] transition-colors hover:bg-[#006FCF] hover:text-white cursor-pointer"
-                title="Add another leg / destination"
-                aria-label="Add another destination leg"
-              >
-                <Plus className="h-5 w-5" />
-              </button>
-            )}
-          </div>
-        </div>
-
-        {/* Extra Multi-Leg Stops */}
-        {extraStops.length > 0 && (
-          <div className="mt-3 space-y-2.5 border-l-2 border-[#006FCF]/25 pl-4">
-            {extraStops.map((stop, idx) => {
-              const isLast = idx === extraStops.length - 1;
+        {isMultiLegMode ? (
+          /* Drag-and-drop sortable stop stack for multi-leg pathways */
+          <div className="space-y-2">
+            {allStopsRaw.map((stop, idx) => {
+              const isFirst = idx === 0;
+              const isLast = idx === allStopsRaw.length - 1;
+              const isDragging = dragIndex === idx;
+              const isDragOver = dragOverIndex === idx && dragIndex !== null && dragIndex !== idx;
               return (
-                <div key={`extra-stop-${idx}`} className="flex items-end gap-2">
-                  <div className="min-w-0 flex-1 md:max-w-lg">
+                <div
+                  key={`stop-row-${idx}-${stop?.id ?? 'empty'}`}
+                  draggable
+                  onDragStart={(e) => {
+                    if ((e.target as HTMLElement).closest('input')) {
+                      e.preventDefault();
+                      return;
+                    }
+                    setDragIndex(idx);
+                    e.dataTransfer.effectAllowed = 'move';
+                    e.dataTransfer.setData('text/plain', String(idx));
+                  }}
+                  onDragOver={(e) => {
+                    e.preventDefault();
+                    e.dataTransfer.dropEffect = 'move';
+                    if (dragOverIndex !== idx) setDragOverIndex(idx);
+                  }}
+                  onDragLeave={() => {
+                    if (dragOverIndex === idx) setDragOverIndex(null);
+                  }}
+                  onDrop={(e) => {
+                    e.preventDefault();
+                    handleDropStop(idx);
+                  }}
+                  onDragEnd={() => {
+                    setDragIndex(null);
+                    setDragOverIndex(null);
+                  }}
+                  className={`flex items-end gap-2 rounded-xl p-1.5 transition-all ${
+                    isDragging
+                      ? 'opacity-45 ring-2 ring-[#006FCF]/30 bg-[#006FCF]/5'
+                      : isDragOver
+                        ? 'ring-2 ring-[#006FCF] bg-[#006FCF]/6'
+                        : ''
+                  }`}
+                >
+                  {/* Drag handle + numbered pin */}
+                  <div
+                    className="flex h-[46px] shrink-0 items-center gap-1.5 rounded-xl border border-[#E2E5EA] bg-[#FAF9F6] px-2 text-[#64748B] cursor-grab active:cursor-grabbing hover:border-[#9AA5B1] hover:text-[#141C24]"
+                    title="Drag to reorder stop"
+                  >
+                    <GripVertical className="h-4 w-4" />
+                    <span
+                      className={`flex h-5 w-5 items-center justify-center rounded-full font-mono text-[10px] font-bold text-white ${
+                        isFirst ? 'bg-[#006FCF]' : 'bg-[#334155]'
+                      }`}
+                    >
+                      {idx + 1}
+                    </span>
+                  </div>
+
+                  <div className="min-w-0 flex-1">
                     <AirportPicker
-                      label={`Stop ${idx + 3} · Leg ${idx + 2} destination`}
+                      label={isFirst ? 'Stop 1 · Origin' : `Stop ${idx + 1} · Leg ${idx} destination`}
                       value={stop}
-                      onChange={(loc) => handleUpdateExtraStop(idx, loc)}
+                      onChange={(loc) => handleUpdateStopAt(idx, loc)}
                       airports={airports}
                       routeCounts={routeCounts}
                       allowClear
-                      placeholder="Add next city or airport…"
+                      placeholder={isFirst ? 'Choose starting city or airport…' : 'Add next city or airport…'}
                     />
                   </div>
+
                   <button
                     type="button"
-                    onClick={() => handleRemoveExtraStop(idx)}
+                    onClick={() => handleRemoveStopAt(idx)}
                     className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#64748B] transition-colors hover:border-[#DC2626]/40 hover:bg-[#FEF2F2] hover:text-[#DC2626] cursor-pointer"
-                    title={isLast ? 'Remove this stop' : `Remove stop ${idx + 3} (next stop moves up)`}
-                    aria-label={`Remove stop ${idx + 3}`}
+                    title={isLast ? 'Remove this stop' : `Remove stop ${idx + 1} (next stop moves up)`}
+                    aria-label={`Remove stop ${idx + 1}`}
                   >
                     <X className="h-4 w-4" />
                   </button>
+
                   {isLast && (
                     <button
                       type="button"
@@ -719,10 +721,12 @@ export function DirectRouteView({
                 </div>
               );
             })}
-            <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px] text-[#52606D]">
+
+            <div className="flex flex-wrap items-center gap-3 px-1.5 pt-1 text-[11px] text-[#52606D]">
               <span className="font-medium">
                 {allStopsRaw.length} stops · {allStopsRaw.length - 1} flight legs
               </span>
+              <span className="text-[#94A3B8]">Drag handles to reorder stops</span>
               <span className="inline-flex items-center gap-1 text-[#0A7B5C]">
                 <span className="h-2 w-2 rounded-full bg-[#0A7B5C]" />
                 Green = Single airline
@@ -731,6 +735,59 @@ export function DirectRouteView({
                 <span className="h-2 w-2 rounded-full bg-[#D97706]" />
                 Orange = Hacker fare (multiple airlines)
               </span>
+            </div>
+          </div>
+        ) : (
+          /* Clean 2-point single-leg picker */
+          <div className="flex flex-col gap-3 md:flex-row md:items-end">
+            <div className="flex-1">
+              <AirportPicker
+                label="From (Origin city or airport)"
+                value={origin}
+                onChange={(loc) => {
+                  onChangeOrigin(loc);
+                  setSelectedItinId(null);
+                  setSelectedPlanId(null);
+                }}
+                airports={airports}
+                routeCounts={routeCounts}
+              />
+            </div>
+
+            <button
+              type="button"
+              onClick={handleSwap}
+              className="flex h-[46px] w-[46px] shrink-0 items-center justify-center self-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#334155] transition-colors hover:border-[#006FCF] hover:text-[#006FCF] md:self-end cursor-pointer"
+              title="Swap origin and destination"
+            >
+              <ArrowLeftRight className="h-4 w-4" />
+            </button>
+
+            <div className="flex flex-1 items-end gap-2">
+              <div className="min-w-0 flex-1">
+                <AirportPicker
+                  label="To (Destination city or airport)"
+                  value={destination}
+                  onChange={(loc) => {
+                    onChangeDestination(loc);
+                    setSelectedItinId(null);
+                    setSelectedPlanId(null);
+                  }}
+                  airports={airports}
+                  routeCounts={routeCounts}
+                  allowClear
+                />
+              </div>
+
+              <button
+                type="button"
+                onClick={handleAddStop}
+                className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#006FCF]/35 bg-[#006FCF]/8 text-[#0058A8] transition-colors hover:bg-[#006FCF] hover:text-white cursor-pointer"
+                title="Add another leg / destination"
+                aria-label="Add another destination leg"
+              >
+                <Plus className="h-5 w-5" />
+              </button>
             </div>
           </div>
         )}
