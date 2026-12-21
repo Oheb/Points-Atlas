@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import {
   Clock,
   Filter,
@@ -182,6 +182,33 @@ export function DiscoverView({
     setSelectedCode(d.code);
     onSelectDestination(d);
   };
+
+  // Clear stale selection if origin changes or selected destination is filtered out
+  useEffect(() => {
+    setSelectedCode(null);
+  }, [origin?.id]);
+
+  useEffect(() => {
+    if (selectedCode && !filteredDestinations.some((d) => d.code === selectedCode)) {
+      setSelectedCode(null);
+    }
+  }, [filteredDestinations, selectedCode]);
+
+  // Allow pressing Escape to clear selected route on Discover
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && selectedCode) {
+        setSelectedCode(null);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [selectedCode]);
+
+  const selectedDest = useMemo(
+    () => (selectedCode ? filteredDestinations.find((d) => d.code === selectedCode) ?? null : null),
+    [filteredDestinations, selectedCode]
+  );
 
   const renderDestRow = (d: DestinationSummary) => {
     const isActive = hoveredCode === d.code || selectedCode === d.code;
@@ -469,6 +496,19 @@ export function DiscoverView({
               +{layoverDests.length} via single-airline layover
             </div>
           )}
+          {selectedDest && (
+            <button
+              type="button"
+              onClick={() => setSelectedCode(null)}
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#006FCF]/30 bg-[#006FCF]/8 px-3 py-1.5 text-xs font-semibold text-[#0058A8] transition-colors hover:bg-[#006FCF]/15 cursor-pointer"
+              title="Unselect destination (Esc)"
+            >
+              <span>
+                Selected: {selectedDest.code} ({selectedDest.airport.city})
+              </span>
+              <X className="h-3.5 w-3.5" />
+            </button>
+          )}
           {activeFilterCount > 0 && (
             <button
               type="button"
@@ -534,13 +574,14 @@ export function DiscoverView({
                   if (found) handleOpenDest(found);
                 }}
                 onHover={setHoveredCode}
+                onClearSelection={() => setSelectedCode(null)}
                 airports={airports}
                 distanceUnit={distanceUnit}
                 showAllArcs={showAllArcs}
               />
             </div>
             <p className="mt-2 text-[11px] text-[#64748B]">
-              Scroll to zoom, drag to pan. Hover any dot for estimated flight time &amp; transfer ratios, or click to view direct airline booking links.
+              Scroll to zoom toward your cursor (toggle bottom-right), double-click to zoom in, or drag to pan. Click a dot to inspect or click empty ocean / <strong>Unselect</strong> to clear.
             </p>
           </div>
         )}

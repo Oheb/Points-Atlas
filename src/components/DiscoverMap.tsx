@@ -1,9 +1,9 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { geoNaturalEarth1, geoPath, geoGraticule10 } from 'd3-geo';
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import worldAtlas from 'world-atlas/countries-110m.json';
-import { Plus, Minus, RotateCcw } from 'lucide-react';
+import { Plus, Minus, RotateCcw, Crosshair, X } from 'lucide-react';
 import type { AirportMeta, DestinationSummary } from '../types';
 import { PARTNER_BY_CODE } from '../data/partners';
 import { formatDistance, formatDuration } from '../utils/geo';
@@ -15,6 +15,7 @@ interface DiscoverMapProps {
   hoveredCode: string | null;
   onSelect: (code: string) => void;
   onHover: (code: string | null) => void;
+  onClearSelection?: () => void;
   airports: Record<string, AirportMeta>;
   distanceUnit: 'mi' | 'km';
   showAllArcs?: boolean;
@@ -22,6 +23,40 @@ interface DiscoverMapProps {
 
 const WIDTH = 960;
 const HEIGHT = 500;
+const MIN_ZOOM = 1;
+const MAX_ZOOM = 8;
+
+function clampPan(pan: { x: number; y: number }, zoom: number): { x: number; y: number } {
+  const maxPanX = (WIDTH * (zoom - 1)) / 2;
+  const maxPanY = (HEIGHT * (zoom - 1)) / 2;
+  return {
+    x: Math.max(-maxPanX, Math.min(maxPanX, pan.x)),
+    y: Math.max(-maxPanY, Math.min(maxPanY, pan.y)),
+  };
+}
+
+/**
+ * Converts a browser clientX/clientY coordinate into exact SVG viewBox coordinates
+ * accounting for `preserveAspectRatio="xMidYMid meet"` letterboxing.
+ */
+function clientToSvgPoint(svg: SVGSVGElement, clientX: number, clientY: number): { x: number; y: number } {
+  const rect = svg.getBoundingClientRect();
+  const scale = Math.min(rect.width / WIDTH, rect.height / HEIGHT);
+  const renderedW = WIDTH * scale;
+  const renderedH = HEIGHT * scale;
+  const offsetX = rect.left + (rect.width - renderedW) / 2;
+  const offsetY = rect.top + (rect.height - renderedH) / 2;
+  return {
+    x: (clientX - offsetX) / scale,
+    y: (clientY - offsetY) / scale,
+  };
+}
+
+function getSvgUnitsPerPixel(svg: SVGSVGElement): number {
+  const rect = svg.getBoundingClientRect();
+  const scale = Math.min(rect.width / WIDTH, rect.height / HEIGHT);
+  return scale > 0 ? 1 / scale : 1;
+}
 
 export function DiscoverMap({
   origins,
@@ -30,16 +65,96 @@ export function DiscoverMap({
   hoveredCode,
   onSelect,
   onHover,
+  onClearSelection,
   airports,
   distanceUnit,
   showAllArcs = true,
 }: DiscoverMapProps) {
   const svgRef = useRef<SVGSVGElement>(null);
-  const [zoom, setZoom] = useState(1);
-  const [pan, setPan] = useState({ x: 0, y: 0 });
+  const [view, setView] = useState<{ zoom: number; pan: { x: number; y: number } }>({
+    zoom: 1,
+    pan: { x: 0, y: 0 },
+  });
+  const [cursorZoom, setCursorZoom] = useState(true);
+  const [smoothTransition, setSmoothTransition] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
-  const dragStartRef = useRef<{ x: number; y: number; panX: number; panY: number } | null>(null);
+  const dragStartRef = useRef<{
+    clientX: number;
+    clientY: number;
+    panX: number;
+    panY: number;
+    moved: boolean;
+  } | null>(null);
   const [tooltipPos, setTooltipPos] = useState<{ x: number; y: number } | null>(null);
+  const transitionTimerRef = useRef<number | null>(null);
+
+  const { zoom, pan } = view;
+
+  const triggerSmooth = useCallback(() => {
+    setSmoothTransition(true);
+    if (transitionTimerRef.current) window.clearTimeout(transitionTimerRef.current);
+    transitionTimerRef.current = window.setTimeout(() => setSmoothTransition(false), 180);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (transitionTimerRef.current) window.clearTimeout(transitionTimerRef.current);
+    };
+  }, []);
+
+  const zoomAtPoint = useCallback(
+    (factor: number, focalX: number, focalY: number, animate = false) => {
+      if (animate) triggerSmooth();
+      else setSmoothTransition(false);
+
+      setView((prev) => {
+        const nextZoom = Math.max(MIN_ZOOM, Math.min(MAX_ZOOM, prev.zoom * factor));
+        if (Math.abs(nextZoom - prev.zoom) < 1e-4) return prev;
+        if (nextZoom <= 1.001) {
+          return { zoom: 1, pan: { x: 0, y: 0 } };
+        }
+        const ratio = nextZoom / prev.zoom;
+        const nextPan = {
+          x: focalX - WIDTH / 2 - (focalX - WIDTH / 2 - prev.pan.x) * ratio,
+          y: focalY - HEIGHT / 2 - (focalY - HEIGHT / 2 - prev.pan.y) * ratio,
+        };
+        return { zoom: nextZoom, pan: clampPan(nextPan, nextZoom) };
+      });
+    },
+    [triggerSmooth]
+  );
+
+  // Native non-passive wheel listener for smooth exponential trackpad & mouse-wheel zoom
+  useEffect(() => {
+    const svg = svgRef.current;
+    if (!svg) return;
+
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault();
+
+      // Normalize delta across mouse wheel / trackpad / line / page modes
+      let dy = e.deltaY;
+      if (e.deltaMode === 1) dy *= 16;
+      else if (e.deltaMode === 2) dy *= 400;
+
+      // Clamp extreme spikes from fast scroll wheels so zooming feels controlled and silky
+      const clampedDy = Math.max(-100, Math.min(100, dy));
+      if (Math.abs(clampedDy) < 0.01) return;
+
+      // Trackpad pinch (ctrlKey) gets slightly finer feel than normal scroll
+      const sensitivity = e.ctrlKey ? 0.0045 : 0.0022;
+      const factor = Math.exp(-clampedDy * sensitivity);
+
+      const focal = cursorZoom
+        ? clientToSvgPoint(svg, e.clientX, e.clientY)
+        : { x: WIDTH / 2, y: HEIGHT / 2 };
+
+      zoomAtPoint(factor, focal.x, focal.y, false);
+    };
+
+    svg.addEventListener('wheel', onWheel, { passive: false });
+    return () => svg.removeEventListener('wheel', onWheel);
+  }, [cursorZoom, zoomAtPoint]);
 
   const landFeatures = useMemo(() => {
     const topo = worldAtlas as unknown as Topology<{ countries: GeometryCollection }>;
@@ -152,41 +267,64 @@ export function DiscoverMap({
       .filter((x): x is { ap: AirportMeta; x: number; y: number } => Boolean(x));
   }, [activeDest, airports, projection]);
 
-  const handleWheel = (e: React.WheelEvent) => {
-    e.preventDefault();
-    const factor = e.deltaY < 0 ? 1.18 : 1 / 1.18;
-    setZoom((z) => Math.max(1, Math.min(7, z * factor)));
-  };
-
-  useEffect(() => {
-    if (zoom === 1) setPan({ x: 0, y: 0 });
-  }, [zoom]);
-
   const handleMouseDown = (e: React.MouseEvent<SVGSVGElement>) => {
     if (e.button !== 0) return;
+    setSmoothTransition(false);
     setIsDragging(true);
-    dragStartRef.current = { x: e.clientX, y: e.clientY, panX: pan.x, panY: pan.y };
+    dragStartRef.current = {
+      clientX: e.clientX,
+      clientY: e.clientY,
+      panX: pan.x,
+      panY: pan.y,
+      moved: false,
+    };
   };
 
   const handleMouseMove = (e: React.MouseEvent<SVGSVGElement>) => {
-    const rect = svgRef.current?.getBoundingClientRect();
-    if (rect) {
+    const svg = svgRef.current;
+    if (svg) {
+      const rect = svg.getBoundingClientRect();
       setTooltipPos({ x: e.clientX - rect.left, y: e.clientY - rect.top });
     }
-    if (!isDragging || !dragStartRef.current) return;
-    const dx = e.clientX - dragStartRef.current.x;
-    const dy = e.clientY - dragStartRef.current.y;
-    const maxPanX = (WIDTH * (zoom - 1)) / 2;
-    const maxPanY = (HEIGHT * (zoom - 1)) / 2;
-    setPan({
-      x: Math.max(-maxPanX, Math.min(maxPanX, dragStartRef.current.panX + dx)),
-      y: Math.max(-maxPanY, Math.min(maxPanY, dragStartRef.current.panY + dy)),
-    });
+    if (!isDragging || !dragStartRef.current || !svg) return;
+    const rawDx = e.clientX - dragStartRef.current.clientX;
+    const rawDy = e.clientY - dragStartRef.current.clientY;
+    if (Math.hypot(rawDx, rawDy) > 4) {
+      dragStartRef.current.moved = true;
+    }
+    if (zoom <= 1) return;
+    const unitsPerPx = getSvgUnitsPerPixel(svg);
+    setView((prev) => ({
+      zoom: prev.zoom,
+      pan: clampPan(
+        {
+          x: dragStartRef.current!.panX + rawDx * unitsPerPx,
+          y: dragStartRef.current!.panY + rawDy * unitsPerPx,
+        },
+        prev.zoom
+      ),
+    }));
   };
 
   const handleMouseUp = () => {
     setIsDragging(false);
+  };
+
+  const handleCanvasClick = () => {
+    const wasDrag = dragStartRef.current?.moved ?? false;
     dragStartRef.current = null;
+    if (!wasDrag && selectedCode && onClearSelection) {
+      onClearSelection();
+    }
+  };
+
+  const handleDoubleClick = (e: React.MouseEvent<SVGSVGElement>) => {
+    const svg = svgRef.current;
+    if (!svg) return;
+    const focal = cursorZoom
+      ? clientToSvgPoint(svg, e.clientX, e.clientY)
+      : { x: WIDTH / 2, y: HEIGHT / 2 };
+    zoomAtPoint(1.5, focal.x, focal.y, true);
   };
 
   const dotRadius = (stops: number, active: boolean) => {
@@ -195,18 +333,25 @@ export function DiscoverMap({
     return base * scale;
   };
 
+  const selectedDestObj = useMemo(
+    () => (selectedCode ? destinations.find((d) => d.code === selectedCode) ?? null : null),
+    [selectedCode, destinations]
+  );
+
   return (
     <div className="relative overflow-hidden rounded-2xl border border-[#DCE1E7] bg-[#E8EFF5] shadow-sm select-none">
       <svg
         ref={svgRef}
         viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
         className={`block h-full w-full ${isDragging ? 'cursor-grabbing' : zoom > 1 ? 'cursor-grab' : 'cursor-default'}`}
-        onWheel={handleWheel}
         onMouseDown={handleMouseDown}
         onMouseMove={handleMouseMove}
         onMouseUp={handleMouseUp}
+        onClick={handleCanvasClick}
+        onDoubleClick={handleDoubleClick}
         onMouseLeave={() => {
           handleMouseUp();
+          dragStartRef.current = null;
           onHover(null);
         }}
       >
@@ -219,7 +364,10 @@ export function DiscoverMap({
 
         <rect width={WIDTH} height={HEIGHT} fill="url(#oceanGlow)" />
 
-        <g transform={`translate(${WIDTH / 2 + pan.x}, ${HEIGHT / 2 + pan.y}) scale(${zoom}) translate(${-WIDTH / 2}, ${-HEIGHT / 2})`}>
+        <g
+          transform={`translate(${WIDTH / 2 + pan.x}, ${HEIGHT / 2 + pan.y}) scale(${zoom}) translate(${-WIDTH / 2}, ${-HEIGHT / 2})`}
+          style={smoothTransition ? { transition: 'transform 160ms cubic-bezier(0.22, 1, 0.36, 1)' } : undefined}
+        >
           {/* Graticule */}
           <path d={graticulePath} fill="none" stroke="#C6D4E1" strokeWidth={0.4 / zoom} strokeOpacity={0.65} />
 
@@ -285,6 +433,11 @@ export function DiscoverMap({
                   onMouseLeave={() => onHover(null)}
                   onClick={(e) => {
                     e.stopPropagation();
+                    if (dragStartRef.current?.moved) {
+                      dragStartRef.current = null;
+                      return;
+                    }
+                    dragStartRef.current = null;
                     onSelect(d.code);
                   }}
                 >
@@ -394,6 +547,27 @@ export function DiscoverMap({
         </g>
       </svg>
 
+      {/* Selected Destination Clear Chip (top-left) */}
+      {selectedDestObj && onClearSelection && (
+        <div className="absolute left-3 top-3 z-10 flex items-center gap-2 rounded-xl border border-[#006FCF]/25 bg-white/95 py-1.5 pl-3 pr-1.5 text-xs font-medium text-[#141C24] shadow-sm backdrop-blur-sm">
+          <span className="h-2 w-2 rounded-full bg-[#006FCF]" />
+          <span className="font-mono text-[11px] font-bold text-[#0058A8]">{selectedDestObj.code}</span>
+          <span className="max-w-[140px] truncate">{selectedDestObj.airport.city}</span>
+          <button
+            type="button"
+            onClick={(e) => {
+              e.stopPropagation();
+              onClearSelection();
+            }}
+            className="inline-flex items-center gap-0.5 rounded-lg bg-[#F0F2F5] px-2 py-0.5 text-[11px] font-semibold text-[#334155] transition-colors hover:bg-[#E2E5EA] hover:text-[#141C24] cursor-pointer"
+            title="Unselect destination (Esc)"
+          >
+            <X className="h-3 w-3" />
+            Unselect
+          </button>
+        </div>
+      )}
+
       {/* Legend (bottom-left) */}
       <div className="pointer-events-none absolute bottom-3 left-3 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-xl border border-[#DCE1E7] bg-white/92 px-3 py-1.5 text-[11px] font-medium text-[#334155] backdrop-blur-sm shadow-sm">
         <span className="flex items-center gap-1.5">
@@ -414,30 +588,56 @@ export function DiscoverMap({
         </span>
       </div>
 
-      {/* Zoom Controls (bottom-right) */}
+      {/* Zoom & Pointer-Lock Controls (bottom-right) */}
       <div className="absolute bottom-3 right-3 flex items-center gap-1 rounded-xl border border-[#DCE1E7] bg-white/92 p-1 backdrop-blur-sm shadow-sm">
         <button
           type="button"
-          onClick={() => setZoom((z) => Math.min(7, z * 1.4))}
+          onClick={() => setCursorZoom((v) => !v)}
+          className={`inline-flex items-center gap-1 rounded-lg px-2 py-1 text-[11px] font-medium transition-colors cursor-pointer ${
+            cursorZoom
+              ? 'bg-[#006FCF]/12 text-[#0058A8]'
+              : 'text-[#64748B] hover:bg-[#F0F2F5] hover:text-[#141C24]'
+          }`}
+          title={
+            cursorZoom
+              ? 'Cursor zoom ON: scroll zooms toward your mouse pointer. Click to zoom toward center.'
+              : 'Cursor zoom OFF: scroll zooms toward map center. Click to zoom toward your mouse pointer.'
+          }
+          aria-pressed={cursorZoom}
+        >
+          <Crosshair className="h-3.5 w-3.5" />
+          <span className="hidden sm:inline">{cursorZoom ? 'Cursor zoom' : 'Center zoom'}</span>
+        </button>
+
+        <span className="mx-0.5 h-4 w-px bg-[#E2E5EA]" />
+
+        <button
+          type="button"
+          onClick={() => zoomAtPoint(1.28, WIDTH / 2, HEIGHT / 2, true)}
           className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
           title="Zoom in"
         >
           <Plus className="h-3.5 w-3.5" />
         </button>
+        {zoom > 1.01 && (
+          <span className="px-1 font-mono text-[10px] font-semibold text-[#52606D] tabular-nums">
+            {zoom.toFixed(1)}×
+          </span>
+        )}
         <button
           type="button"
-          onClick={() => setZoom((z) => Math.max(1, z / 1.4))}
+          onClick={() => zoomAtPoint(1 / 1.28, WIDTH / 2, HEIGHT / 2, true)}
           className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
           title="Zoom out"
         >
           <Minus className="h-3.5 w-3.5" />
         </button>
-        {zoom > 1 && (
+        {zoom > 1.01 && (
           <button
             type="button"
             onClick={() => {
-              setZoom(1);
-              setPan({ x: 0, y: 0 });
+              triggerSmooth();
+              setView({ zoom: 1, pan: { x: 0, y: 0 } });
             }}
             className="rounded-lg p-1.5 text-[#334155] hover:bg-[#F0F2F5] cursor-pointer"
             title="Reset view"
