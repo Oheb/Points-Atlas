@@ -1,0 +1,63 @@
+From Newark (EWR): Toronto (YYZ) 39 a week; Montreal (YUL) 21 a week; Halifax (YHZ) 7 a week; Vancouver (YVR) 7 a week; Calgary (YYC) 7 a week.
+From Orlando (MCO): Toronto (YYZ) 30 a week; Montreal (YUL) 21 a week; Québec City (YQB) 3 a week, until Mar 30, 2027; Halifax (YHZ) 2 a week, until Apr 2, 2027; Ottawa (YOW) 1 a week.
+From Fort Lauderdale (FLL): Montreal (YUL) 33 a week; Toronto (YYZ) 28 a week; Ottawa (YOW) 5 a week, until Mar 30, 2027; Québec City (YQB) 2 a week, until Mar 30, 2027.
+From Chicago (ORD): Toronto (YYZ) 31 a week; Montreal (YUL) 20 a week; Vancouver (YVR) 7 a week; Toronto (YTZ) resumes Jan 9, 2027.
+From San Francisco (SFO): Vancouver (YVR) 28 a week; Toronto (YYZ) 21 a week; Edmonton (YEG) 7 a week, from May 17, 2027; Montreal (YUL) 7 a week.
+From Austin (AUS): Toronto (YYZ) 6 a week; Montreal (YUL) 3 a week, from May 2, 2027; Vancouver (YVR) 1 a week, from May 1, 2027.
+From Boston (BOS): Montreal (YUL) 27 a week; Toronto (YYZ) 26 a week; Halifax (YHZ) 7 a week.
+From Washington (DCA): Toronto (YYZ) 26 a week; Montreal (YUL) 18 a week; Ottawa (YOW) 7 a week, resumes Jan 12, 2027.
+From Denver (DEN): Vancouver (YVR) 14 a week; Toronto (YYZ) 10 a week; Montreal (YUL) 7 a week.
+From Washington (IAD): Toronto (YYZ) 12 a week; Montreal (YUL) 7 a week; Toronto (YTZ) resumes Jan 9, 2027.
+From Houston (IAH): Toronto (YYZ) 13 a week; Montreal (YUL) 7 a week; Vancouver (YVR) 7 a week.
+From Las Vegas (LAS): Vancouver (YVR) 13 a week; Toronto (YYZ) 12 a week; Montreal (YUL) 7 a week.
+From Los Angeles (LAX): Toronto (YYZ) 35 a week; Vancouver (YVR) 27 a week; Montreal (YUL) 11 a week.
+From New York (LGA): Toronto (YYZ) 52 a week; Montreal (YUL) 40 a week; Toronto (YTZ) 35 a week.
+From Miami (MIA): Toronto (YYZ) 24 a week; Montreal (YUL) 14 a week; Vancouver (YVR) 4 a week.
+From Phoenix (PHX): Vancouver (YVR) 6 a week; Toronto (YYZ) 6 a week; Montreal (YUL) 4 a week.
+From San Diego (SAN): Vancouver (YVR) 7 a week, from Jan 1, 2027; Toronto (YYZ) 7 a week; Montreal (YUL) 5 a week, from May 2, 2027.
+From Tampa (TPA): Toronto (YYZ) 14 a week; Montreal (YUL) 7 a week; Halifax (YHZ) 1 a week, until Mar 29, 2027.
+From Atlanta (ATL): Toronto (YYZ) 12 a week; Montreal (YUL) 6 a week.
+From Nashville (BNA): Toronto (YYZ) 7 a week; Montreal (YUL) 5 a week.
+From Cleveland (CLE): Montreal (YUL) 10 a week, from May 3, 2027; Toronto (YYZ) 4 a week.
+From Columbus (CMH): Montreal (YUL) 7 a week, from May 1, 2027; Toronto (YYZ) 5 a week.
+From Cincinnati (CVG): Toronto (YYZ) 11 a week; Montreal (YUL) 7 a week, from May 1, 2027.
+From Dallas (DFW): Toronto (YYZ) 12 a week; Montreal (YUL) 7 a week.
+From West Palm Beach (DJT): Toronto (YYZ) 10 a week; Montreal (YUL) 3 a week, until Apr 3, 2027.
+From Detroit (DTW): Toronto (YYZ) 7 a week; Montreal (YUL) from May 1, 2027.
+From Honolulu (HNL): Vancouver (YVR) 14 a week; Toronto (YYZ) 2 a week, until Apr 5, 2027.
+From Philadelphia (PHL): Toronto (YYZ) 10 a week; Montreal (YUL) 5 a week.
+From Pittsburgh (PIT): Toronto (YYZ) 8 a week; Montreal (YUL) 7 a week, from May 1, 2027.
+From Palm Springs (PSP): Vancouver (YVR) 7 a week; Toronto (YYZ) 4 a week, until Apr 30, 2027.
+From Raleigh (RDU): Toronto (YYZ) 13 a week; Montreal (YUL) 7 a week.
+From Fort Myers (RSW): Toronto (YYZ) 18 a week; Montreal (YUL) 2 a week, until Apr 26, 2027.
+From Seattle (SEA): Vancouver (YVR) 21 a week; Toronto (YYZ) 5 a week.
+From St. Louis (STL): Montreal (YUL) 7 a week, from May 1, 2027; Toronto (YYZ) 7 a week.
+From Anchorage (ANC): Vancouver (YVR) 7 a week, from May 7, 2027.
+From Charlotte (CLT): Toronto (YYZ) 14 a week.
+From Indianapolis (IND): Toronto (YYZ) 14 a week, from May 1, 2027.
+From Jacksonville (JAX): Toronto (YYZ) 9 a week, from May 2, 2027.
+From Kona (KOA): Vancouver (YVR) 3 a week, until Apr 30, 2027.
+From Minneapolis (MSP): Toronto (YYZ) 8 a week.
+From New Orleans (MSY): Toronto (YYZ) 3 a week.
+From Maui (OGG): Vancouver (YVR) 6 a week, until Apr 30, 2027.
+From Portland (PDX): Vancouver (YVR) 21 a week.
+From San Antonio (SAT): Toronto (YYZ) 4 a week, from May 3, 2027.
+From Louisville (SDF): Toronto (YYZ) 2 a week, from Apr 28, 2027.
+From Sacramento (SMF): Vancouver (YVR) 7 a week.
+From Santa Ana (SNA): Vancouver (YVR) 7 a week.
+From Sarasota (SRQ): Toronto (YYZ) 4 a week.
+From Cancún (CUN): Toronto (YYZ) 28 a week; Montreal (YUL) 19 a week; Vancouver (YVR) 10 a week; Ottawa (YOW) 6 a week; Calgary (YYC) 5 a week, until Apr 30, 2027; Edmonton (YEG) 4 a week, until Apr 5, 2027; Winnipeg (YWG) 4 a week, until Apr 21, 2027; Halifax (YHZ) 2 a week; Québec City (YQB) 2 a week.
+From Puerto Vallarta (PVR): Vancouver (YVR) 7 a week; Toronto (YYZ) 7 a week, until Apr 30, 2027; Montreal (YUL) 3 a week, until Apr 28, 2027; Calgary (YYC) 2 a week.
+From Mexico City (MEX): Toronto (YYZ) 13 a week; Vancouver (YVR) 7 a week; Montreal (YUL) 6 a week.
+From Monterrey (MTY): Toronto (YYZ) 4 a week; Montreal (YUL) 3 a week, from May 2, 2027; Vancouver (YVR) 3 a week.
+From Cabo (SJD): Toronto (YYZ) 7 a week, until Apr 30, 2027; Vancouver (YVR) 5 a week; Montreal (YUL) 1 a week, until Apr 9, 2027.
+From Cozumel (CZM): Toronto (YYZ) 2 a week, until Jan 20, 2027, then again from Feb 10, 2027; Montreal (YUL) 1 a week, until Mar 29, 2027.
+From Huatulco (HUX): Toronto (YYZ) 2 a week, from Jan 2, 2027; Vancouver (YVR) 1 a week.
+From Puerto Escondido (PXM): Toronto (YYZ) 2 a week, until Apr 30, 2027; Vancouver (YVR) 1 a week, until Apr 3, 2027.
+From Tulum (TQO): Montreal (YUL) 3 a week, until Jan 9, 2027; Toronto (YYZ) 3 a week, until Jan 10, 2027.
+From Ixtapa (ZIH): Montreal (YUL) 1 a week, until Apr 30, 2027; Vancouver (YVR) 1 a week, until Apr 29, 2027.
+From Guadalajara (GDL): Toronto (YYZ) 4 a week.
+From Merida (MID): Toronto (YYZ) 2 a week, until Apr 12, 2027.
+From Mazatlán (MZT): Vancouver (YVR) 2 a week, until Apr 2, 2027.
+From Edmonton (YEG): Vancouver (YVR) 70 a week; Toronto (YYZ) 40 a week; Calgary (YYC) 21 a week; Montreal (YUL) 20 a week; San Francisco (SFO) 7 a week, from May 1, 2027; Yellowknife (YZF) 7 a week; Cancún (CUN) 4 a week, until Apr 22, 2027.
+From Winnipeg (YWG): Toronto (YYZ) 35 a week; Vancouver (YVR) 29 a week; Montreal (YUL) 14 a week; Ottawa (YOW) 7 a week; Calgary (YYC) 7 a week; Cancún (CUN) 4 a week, until Apr 21, 2027; Montego Bay (MBJ) 1 a week, until Jan 10, 2027, then again from Mar 7, 2027; Punta Cana (PUJ) 1 a week, until Apr 1, 2027.

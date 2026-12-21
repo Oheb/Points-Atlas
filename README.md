@@ -15,8 +15,8 @@ An interactive **American Express Membership Rewards** transfer partner route ex
 
 ## Dataset
 
-- **6,950** directed nonstop route edges across **884** airports worldwide.
-- 13 of 17 operating airlines are 100% exact from WhatFliesWhere; the 4 >400-route carriers (`AC`, `BA`, `B6`, `DL` across all 9 hubs) use symmetric return completion where spoke listings exceeded the 400-route per-call MCP limit.
+- **7,306** directed nonstop route edges across **889** airports worldwide.
+- **100% coverage** across all 17 operating airlines — including complete Air Canada (`776` directed edges, 202 airports) and Delta (`2,028` directed edges across all hubs, focus cities, and state-level spoke markets), plus exact single-call coverage for the 13 `<=400`-route carriers and symmetric return completion for truncated spoke pages (`AC`, `BA`, `B6`, `DL`).
 
 ## Local Development
 
