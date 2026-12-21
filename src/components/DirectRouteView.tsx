@@ -244,7 +244,25 @@ export function DirectRouteView({
     setSelectedPlanId(null);
   };
 
+  const handleRemoveDestination = () => {
+    if (extraStops.length > 0) {
+      const [promoted, ...rest] = extraStops;
+      onChangeDestination(promoted ?? null);
+      setExtraStops(rest);
+      setSelectedItinId(null);
+      setSelectedPlanId(null);
+      return;
+    }
+    onChangeDestination(null);
+    setSelectedItinId(null);
+    setSelectedPlanId(null);
+  };
+
   const handleUpdateExtraStop = (idx: number, loc: LocationSelection | null) => {
+    if (loc === null) {
+      handleRemoveExtraStop(idx);
+      return;
+    }
     setExtraStops((prev) => prev.map((item, i) => (i === idx ? loc : item)));
     setSelectedPlanId(null);
   };
@@ -617,6 +635,10 @@ export function DirectRouteView({
                 label={isMultiLegMode ? 'Stop 2 · Next destination' : 'To (Destination city or airport)'}
                 value={destination}
                 onChange={(loc) => {
+                  if (loc === null && isMultiLegMode) {
+                    handleRemoveDestination();
+                    return;
+                  }
                   onChangeDestination(loc);
                   setSelectedItinId(null);
                   setSelectedPlanId(null);
@@ -627,50 +649,76 @@ export function DirectRouteView({
               />
             </div>
 
-            <button
-              type="button"
-              onClick={handleAddStop}
-              disabled={extraStops.length >= MAX_EXTRA_STOPS}
-              className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#006FCF]/35 bg-[#006FCF]/8 text-[#0058A8] transition-colors hover:bg-[#006FCF] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
-              title={
-                extraStops.length >= MAX_EXTRA_STOPS
-                  ? `Maximum of ${MAX_EXTRA_STOPS + 2} stops reached`
-                  : 'Add another leg / destination'
-              }
-              aria-label="Add another destination leg"
-            >
-              <Plus className="h-5 w-5" />
-            </button>
+            {isMultiLegMode ? (
+              <button
+                type="button"
+                onClick={handleRemoveDestination}
+                className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#64748B] transition-colors hover:border-[#DC2626]/40 hover:bg-[#FEF2F2] hover:text-[#DC2626] cursor-pointer"
+                title="Remove stop 2 (next stop moves up)"
+                aria-label="Remove stop 2"
+              >
+                <X className="h-4 w-4" />
+              </button>
+            ) : (
+              <button
+                type="button"
+                onClick={handleAddStop}
+                className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#006FCF]/35 bg-[#006FCF]/8 text-[#0058A8] transition-colors hover:bg-[#006FCF] hover:text-white cursor-pointer"
+                title="Add another leg / destination"
+                aria-label="Add another destination leg"
+              >
+                <Plus className="h-5 w-5" />
+              </button>
+            )}
           </div>
         </div>
 
         {/* Extra Multi-Leg Stops */}
         {extraStops.length > 0 && (
           <div className="mt-3 space-y-2.5 border-l-2 border-[#006FCF]/25 pl-4">
-            {extraStops.map((stop, idx) => (
-              <div key={`extra-stop-${idx}`} className="flex items-end gap-2">
-                <div className="min-w-0 flex-1 md:max-w-lg">
-                  <AirportPicker
-                    label={`Stop ${idx + 3} · Leg ${idx + 2} destination`}
-                    value={stop}
-                    onChange={(loc) => handleUpdateExtraStop(idx, loc)}
-                    airports={airports}
-                    routeCounts={routeCounts}
-                    allowClear
-                    placeholder="Add next city or airport…"
-                  />
+            {extraStops.map((stop, idx) => {
+              const isLast = idx === extraStops.length - 1;
+              return (
+                <div key={`extra-stop-${idx}`} className="flex items-end gap-2">
+                  <div className="min-w-0 flex-1 md:max-w-lg">
+                    <AirportPicker
+                      label={`Stop ${idx + 3} · Leg ${idx + 2} destination`}
+                      value={stop}
+                      onChange={(loc) => handleUpdateExtraStop(idx, loc)}
+                      airports={airports}
+                      routeCounts={routeCounts}
+                      allowClear
+                      placeholder="Add next city or airport…"
+                    />
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => handleRemoveExtraStop(idx)}
+                    className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#64748B] transition-colors hover:border-[#DC2626]/40 hover:bg-[#FEF2F2] hover:text-[#DC2626] cursor-pointer"
+                    title={isLast ? 'Remove this stop' : `Remove stop ${idx + 3} (next stop moves up)`}
+                    aria-label={`Remove stop ${idx + 3}`}
+                  >
+                    <X className="h-4 w-4" />
+                  </button>
+                  {isLast && (
+                    <button
+                      type="button"
+                      onClick={handleAddStop}
+                      disabled={extraStops.length >= MAX_EXTRA_STOPS}
+                      className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#006FCF]/35 bg-[#006FCF]/8 text-[#0058A8] transition-colors hover:bg-[#006FCF] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 cursor-pointer"
+                      title={
+                        extraStops.length >= MAX_EXTRA_STOPS
+                          ? `Maximum of ${MAX_EXTRA_STOPS + 2} stops reached`
+                          : 'Add another leg / destination'
+                      }
+                      aria-label="Add another destination leg"
+                    >
+                      <Plus className="h-5 w-5" />
+                    </button>
+                  )}
                 </div>
-                <button
-                  type="button"
-                  onClick={() => handleRemoveExtraStop(idx)}
-                  className="flex h-[46px] w-[46px] shrink-0 items-center justify-center rounded-xl border border-[#D7DCE2] bg-[#FAF9F6] text-[#64748B] transition-colors hover:border-[#DC2626]/40 hover:bg-[#FEF2F2] hover:text-[#DC2626] cursor-pointer"
-                  title="Remove this stop"
-                  aria-label={`Remove stop ${idx + 3}`}
-                >
-                  <X className="h-4 w-4" />
-                </button>
-              </div>
-            ))}
+              );
+            })}
             <div className="flex flex-wrap items-center gap-3 pt-1 text-[11px] text-[#52606D]">
               <span className="font-medium">
                 {allStopsRaw.length} stops · {allStopsRaw.length - 1} flight legs
