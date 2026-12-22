@@ -290,12 +290,19 @@ def main():
                 add_edge(e)
 
     # Bidirectional completion ONLY for the 4 truncated >400-route mega-carriers
-    # so spoke->hub returns work accurately even if the spoke wasn't in the top-400 cut
+    # so spoke->hub returns work accurately even if the spoke wasn't in the top-400 cut.
+    # Skip routes confirmed to be currently published one-way only on WhatFliesWhere.
     partial_airlines = {"DL", "AC", "BA", "B6"}
+    confirmed_one_way = {
+        ("B6", "ILM", "BOS"),
+        ("B6", "SEA", "BOS"),
+    }
     snapshot = list(edge_map.values())
     inferred_count = 0
     for e in snapshot:
         if e["airline"] not in partial_airlines:
+            continue
+        if (e["airline"], e["from"], e["to"]) in confirmed_one_way:
             continue
         rev_key = (e["airline"], e["to"], e["from"])
         if rev_key not in edge_map:
