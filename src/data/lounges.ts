@@ -325,6 +325,21 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-atl"
+    },
+    {
+      "id": "atl-the-club-atl-concourse-f-international-terminal",
+      "name": "The Club ATL",
+      "iata": "ATL",
+      "city": "Atlanta",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse F (International Terminal)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "AUA": [
@@ -394,6 +409,25 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airside": false,
       "notes": "Priority Pass Select enrollment required (traditional lounges only)",
       "url": "https://airportloungelist.com/lounges/premium-vip-lounge-bcn"
+    }
+  ],
+  "BDL": [
+    {
+      "id": "bdl-escape-lounge-main-terminal-near-gate-1",
+      "name": "Escape Lounge",
+      "iata": "BDL",
+      "city": "Hartford",
+      "country": "United States",
+      "type": "escape",
+      "terminal": "Main Terminal (near Gate 1)",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
     }
   ],
   "BHD": [
@@ -680,21 +714,6 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-bos"
-    },
-    {
-      "id": "bos-chase-sapphire-lounge-by-the-club-terminal-b",
-      "name": "Chase Sapphire Lounge by The Club",
-      "iata": "BOS",
-      "city": "Boston",
-      "country": "United States",
-      "type": "priority-pass",
-      "terminal": "Terminal B",
-      "eligibleCards": [
-        "platinum",
-        "centurion"
-      ],
-      "notes": "1 complimentary visit per calendar year via Priority Pass Select (then $75/visit)",
-      "url": "https://airportloungelist.com/lounges/chase-sapphire-lounge-by-the-club-bos"
     }
   ],
   "BRC": [
@@ -729,6 +748,40 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       ],
       "notes": "Complimentary entry with U.S. Platinum & Centurion (no Delta Reserve or Gold)",
       "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-non-schengen-bud-terminal-2b-non-schengen-mezzanine-level"
+    }
+  ],
+  "BUF": [
+    {
+      "id": "buf-the-club-buf-main-terminal-between-gates-6-and-7",
+      "name": "The Club BUF",
+      "iata": "BUF",
+      "city": "Buffalo",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Main Terminal (between Gates 6 and 7)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
+  "BWI": [
+    {
+      "id": "bwi-the-club-bwi-concourse-d-near-gate-d10",
+      "name": "The Club BWI",
+      "iata": "BWI",
+      "city": "Baltimore",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse D (near Gate D10)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "CAI": [
@@ -862,6 +915,40 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/saphire-lounge-plaza-premium-lounge-cgk"
     }
   ],
+  "CHS": [
+    {
+      "id": "chs-the-club-chs-main-concourse",
+      "name": "The Club CHS",
+      "iata": "CHS",
+      "city": "Charleston",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Main Concourse",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
+  "CLE": [
+    {
+      "id": "cle-the-club-cle-concourse-b",
+      "name": "The Club CLE",
+      "iata": "CLE",
+      "city": "Cleveland",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse B",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
   "CLT": [
     {
       "id": "clt-the-centurion-lounge-main-terminal-concourse-d-e",
@@ -896,6 +983,21 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-sky-club-clt"
+    },
+    {
+      "id": "clt-the-club-clt-concourse-a-near-gates-a21-a22",
+      "name": "The Club CLT",
+      "iata": "CLT",
+      "city": "Charlotte",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse A (near Gates A21-A22)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "CMH": [
@@ -1130,9 +1232,41 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-cvg"
+    },
+    {
+      "id": "cvg-the-club-cvg-concourse-a-near-gates-a8-a10",
+      "name": "The Club CVG",
+      "iata": "CVG",
+      "city": "Cincinnati / Covington",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse A (near Gates A8-A10)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "DCA": [
+    {
+      "id": "dca-the-centurion-lounge-terminal-2-before-b-gates",
+      "name": "The Centurion Lounge",
+      "iata": "DCA",
+      "city": "Washington",
+      "country": "United States",
+      "type": "centurion",
+      "terminal": "Terminal 2 (before B Gates)",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "3-hr arrival window (5-hr layover) · Guests $50 adult / $30 child (free at $75k spend for Platinum)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+    },
     {
       "id": "dca-delta-sky-club-terminal-b-gates-10-22",
       "name": "Delta Sky Club",
@@ -1473,6 +1607,21 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-dtw"
+    },
+    {
+      "id": "dtw-lufthansa-business-lounge-warren-c-evans-terminal-near-gate-d8",
+      "name": "Lufthansa Business Lounge",
+      "iata": "DTW",
+      "city": "Detroit",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Warren C. Evans Terminal (near Gate D8)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "DXB": [
@@ -1892,6 +2041,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-gig-terminal-2"
     }
   ],
+  "GRR": [
+    {
+      "id": "grr-the-club-grr-main-terminal-opposite-gate-a6",
+      "name": "The Club GRR",
+      "iata": "GRR",
+      "city": "Grand Rapids",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Main Terminal (opposite Gate A6)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
   "GRU": [
     {
       "id": "gru-plaza-premium-lounge-domestic-departures-terminal-2-terminal-2-airside-domes",
@@ -2304,6 +2470,36 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-hnl"
+    },
+    {
+      "id": "hnl-premier-club-terminal-1-near-gate-a18",
+      "name": "Premier Club",
+      "iata": "HNL",
+      "city": "Honolulu, Oahu",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 1 (near Gate A18)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    },
+    {
+      "id": "hnl-i-a-s-s-hawaii-lounge-terminal-2-garden-court-near-gates-14-23",
+      "name": "I.A.S.S. Hawaii Lounge",
+      "iata": "HNL",
+      "city": "Honolulu, Oahu",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 2 (Garden Court, near Gates 14-23)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "HTI": [
@@ -2546,6 +2742,21 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-jax"
+    },
+    {
+      "id": "jax-the-club-jax-concourse-a",
+      "name": "The Club JAX",
+      "iata": "JAX",
+      "city": "Jacksonville",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse A",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "JFK": [
@@ -2584,6 +2795,21 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-jfk"
     },
     {
+      "id": "jfk-air-france-lounge-terminal-1",
+      "name": "Air France Lounge",
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (limited hours for PP guests)",
+      "airside": true
+    },
+    {
       "id": "jfk-korean-air-kal-business-class-lounge-terminal-1",
       "name": "Korean Air KAL Business Class Lounge",
       "iata": "JFK",
@@ -2599,8 +2825,68 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/korean-air-kal-business-class-lounge-jfk"
     },
     {
-      "id": "jfk-primeclass-lounge-terminal-4",
+      "id": "jfk-lufthansa-business-lounge-terminal-1",
+      "name": "Lufthansa Business Lounge",
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (capacity/hours may vary)",
+      "airside": true
+    },
+    {
+      "id": "jfk-primeclass-lounge-terminal-1",
       "name": "Primeclass Lounge",
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "url": "https://airportloungelist.com/lounges/primeclass-lounge-jfk"
+    },
+    {
+      "id": "jfk-turkish-airlines-lounge-terminal-1",
+      "name": "Turkish Airlines Lounge",
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    },
+    {
+      "id": "jfk-vip-one-lounge-terminal-1",
+      "name": "VIP ONE Lounge",
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    },
+    {
+      "id": "jfk-air-india-lounge-terminal-4",
+      "name": "Air India Lounge",
       "iata": "JFK",
       "city": "New York",
       "country": "United States",
@@ -2611,7 +2897,22 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
         "centurion"
       ],
       "notes": "Priority Pass Select enrollment required (traditional lounges only)",
-      "url": "https://airportloungelist.com/lounges/primeclass-lounge-jfk"
+      "airside": true
+    },
+    {
+      "id": "jfk-virgin-atlantic-clubhouse-terminal-4",
+      "name": "Virgin Atlantic Clubhouse",
+      "iata": "JFK",
+      "city": "New York",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 4",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (restricted afternoon/peak hours)",
+      "airside": true
     }
   ],
   "JHB": [
@@ -2768,19 +3069,34 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/amex-sidecar-by-centurion-lounge-las-terminal-1"
     },
     {
-      "id": "las-chase-sapphire-lounge-by-the-club-terminal-1",
-      "name": "Chase Sapphire Lounge by The Club",
+      "id": "las-the-club-las-terminal-1-terminal-1-concourse-d-near-gate-d33",
+      "name": "The Club LAS (Terminal 1)",
       "iata": "LAS",
       "city": "Las Vegas",
       "country": "United States",
       "type": "priority-pass",
-      "terminal": "Terminal 1",
+      "terminal": "Terminal 1, Concourse D (near Gate D33)",
       "eligibleCards": [
         "platinum",
         "centurion"
       ],
-      "notes": "1 complimentary visit per calendar year via Priority Pass Select (then $75/visit)",
-      "url": "https://airportloungelist.com/lounges/chase-sapphire-lounge-by-the-club-las-terminal-1"
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    },
+    {
+      "id": "las-the-club-las-terminal-3-terminal-3-concourse-e-opposite-gate-e2",
+      "name": "The Club LAS (Terminal 3)",
+      "iata": "LAS",
+      "city": "Las Vegas",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 3, Concourse E (opposite Gate E2)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "LAX": [
@@ -3378,6 +3694,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       ],
       "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card",
       "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)"
+    },
+    {
+      "id": "mci-delta-sky-club-main-terminal-b-gates",
+      "name": "Delta Sky Club",
+      "iata": "MCI",
+      "city": "Kansas City",
+      "country": "United States",
+      "type": "delta-sky-club",
+      "terminal": "Main Terminal, B Gates",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
+      "airside": true,
+      "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)"
     }
   ],
   "MCO": [
@@ -3442,6 +3775,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       ],
       "notes": "Priority Pass Select enrollment required (traditional lounges only)",
       "url": "https://airportloungelist.com/lounges/the-club-mco-terminal-b-mco-terminal-b"
+    }
+  ],
+  "MDW": [
+    {
+      "id": "mdw-the-club-mdw-concourse-b-central-market",
+      "name": "The Club MDW",
+      "iata": "MDW",
+      "city": "Chicago",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse B (Central Market)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "MDZ": [
@@ -3622,19 +3972,34 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/delta-sky-club-mia-concourse-h"
     },
     {
-      "id": "mia-corona-beach-house-concourse-d-e-north-terminal",
-      "name": "Corona Beach House",
+      "id": "mia-turkish-airlines-lounge-north-concourse-d-e-near-gate-d13-e2",
+      "name": "Turkish Airlines Lounge (North)",
       "iata": "MIA",
       "city": "Miami",
       "country": "United States",
       "type": "priority-pass",
-      "terminal": "Concourse D/E (North Terminal)",
+      "terminal": "Concourse D/E (near Gate D13/E2)",
       "eligibleCards": [
         "platinum",
         "centurion"
       ],
       "notes": "Priority Pass Select enrollment required (traditional lounges only)",
-      "url": "https://airportloungelist.com/lounges/corona-beach-house-mia-concourse-d-e-north-terminal"
+      "airside": true
+    },
+    {
+      "id": "mia-turkish-airlines-lounge-south-concourse-h-j",
+      "name": "Turkish Airlines Lounge (South)",
+      "iata": "MIA",
+      "city": "Miami",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse H/J",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     },
     {
       "id": "mia-avianca-vip-lounge-international-terminal",
@@ -3668,6 +4033,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
     }
   ],
   "MSP": [
+    {
+      "id": "msp-escape-lounge-terminal-1-concourse-e-mezzanine",
+      "name": "Escape Lounge",
+      "iata": "MSP",
+      "city": "Minneapolis",
+      "country": "United States",
+      "type": "escape",
+      "terminal": "Terminal 1, Concourse E (Mezzanine)",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+    },
     {
       "id": "msp-delta-sky-club-terminal-1-concourse-g",
       "name": "Delta Sky Club",
@@ -3703,6 +4085,40 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-msy"
+    },
+    {
+      "id": "msy-the-club-msy-concourse-a",
+      "name": "The Club MSY",
+      "iata": "MSY",
+      "city": "New Orleans",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Concourse A",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
+  "MTY": [
+    {
+      "id": "mty-the-centurion-lounge-terminal-b",
+      "name": "The Centurion Lounge",
+      "iata": "MTY",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "type": "centurion",
+      "terminal": "Terminal B",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "3-hr arrival window (5-hr layover) · Guests $50 adult / $30 child (free at $75k spend for Platinum)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
     }
   ],
   "NBO": [
@@ -3842,6 +4258,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
   ],
   "ONT": [
     {
+      "id": "ont-escape-lounge-terminal-2-near-gate-209",
+      "name": "Escape Lounge",
+      "iata": "ONT",
+      "city": "Ontario",
+      "country": "United States",
+      "type": "escape",
+      "terminal": "Terminal 2 (near Gate 209)",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+    },
+    {
       "id": "ont-aspire-lounge-terminal-2-terminal-2",
       "name": "Aspire Lounge (Terminal 2)",
       "iata": "ONT",
@@ -3919,6 +4352,36 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       ],
       "notes": "Priority Pass Select enrollment required (traditional lounges only)",
       "url": "https://airportloungelist.com/lounges/wingtips-lounge-chicago-ord-terminal-5"
+    },
+    {
+      "id": "ord-air-france-lounge-terminal-5-near-gate-m17",
+      "name": "Air France Lounge",
+      "iata": "ORD",
+      "city": "Chicago",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 5 (near Gate M17)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    },
+    {
+      "id": "ord-lot-business-lounge-terminal-5-near-gate-m18",
+      "name": "LOT Business Lounge",
+      "iata": "ORD",
+      "city": "Chicago",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 5 (near Gate M18)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
     }
   ],
   "OUD": [
@@ -4024,21 +4487,6 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-phl"
-    },
-    {
-      "id": "phl-chase-sapphire-lounge-by-the-club-terminal-d-e-connector",
-      "name": "Chase Sapphire Lounge by The Club",
-      "iata": "PHL",
-      "city": "Philadelphia",
-      "country": "United States",
-      "type": "priority-pass",
-      "terminal": "Terminal D/E Connector",
-      "eligibleCards": [
-        "platinum",
-        "centurion"
-      ],
-      "notes": "1 complimentary visit per calendar year via Priority Pass Select (then $75/visit)",
-      "url": "https://airportloungelist.com/lounges/chase-sapphire-lounge-by-the-club-phl-terminal-d-e-connector"
     }
   ],
   "PHX": [
@@ -4077,6 +4525,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/escape-lounge-phx-terminal-3"
     },
     {
+      "id": "phx-escape-lounge-terminal-4-terminal-4",
+      "name": "Escape Lounge (Terminal 4)",
+      "iata": "PHX",
+      "city": "Phoenix",
+      "country": "United States",
+      "type": "escape",
+      "terminal": "Terminal 4",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+    },
+    {
       "id": "phx-delta-sky-club-terminal-3-south-concourse",
       "name": "Delta Sky Club",
       "iata": "PHX",
@@ -4092,21 +4557,42 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)",
       "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
       "url": "https://airportloungelist.com/lounges/delta-air-lines-delta-sky-club-phx"
-    },
+    }
+  ],
+  "PIT": [
     {
-      "id": "phx-chase-sapphire-lounge-by-the-club-terminal-4-south-1-concourse",
-      "name": "Chase Sapphire Lounge by The Club",
-      "iata": "PHX",
-      "city": "Phoenix",
+      "id": "pit-the-club-pit-concourse-c",
+      "name": "The Club PIT",
+      "iata": "PIT",
+      "city": "Pittsburgh",
       "country": "United States",
       "type": "priority-pass",
-      "terminal": "Terminal 4, South 1 Concourse",
+      "terminal": "Concourse C",
       "eligibleCards": [
         "platinum",
         "centurion"
       ],
-      "notes": "1 complimentary visit per calendar year via Priority Pass Select (then $75/visit)",
-      "url": "https://airportloungelist.com/lounges/chase-sapphire-lounge-by-the-club-phx-terminal-4-south-1-concourse"
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
+  "PVD": [
+    {
+      "id": "pvd-escape-lounge-main-terminal",
+      "name": "Escape Lounge",
+      "iata": "PVD",
+      "city": "Providence/Warwick",
+      "country": "United States",
+      "type": "escape",
+      "terminal": "Main Terminal",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
     }
   ],
   "PVG": [
@@ -4212,21 +4698,6 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       ],
       "notes": "Participating Aspire Lounge via Amex GLC / Priority Pass Select (verify at check-in)",
       "url": "https://airportloungelist.com/lounges/aspire-lounge-san-2"
-    },
-    {
-      "id": "san-chase-sapphire-lounge-by-the-club-2",
-      "name": "Chase Sapphire Lounge by The Club",
-      "iata": "SAN",
-      "city": "San Diego",
-      "country": "United States",
-      "type": "priority-pass",
-      "terminal": "2",
-      "eligibleCards": [
-        "platinum",
-        "centurion"
-      ],
-      "notes": "1 complimentary visit per calendar year via Priority Pass Select (then $75/visit)",
-      "url": "https://airportloungelist.com/lounges/chase-sapphire-lounge-by-the-club-san-2"
     }
   ],
   "SCL": [
@@ -4564,6 +5035,38 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/sats-premier-lounge-sin"
     }
   ],
+  "SJC": [
+    {
+      "id": "sjc-the-club-sjc-gate-a15-terminal-a-near-gate-a15",
+      "name": "The Club SJC (Gate A15)",
+      "iata": "SJC",
+      "city": "San Jose",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal A (near Gate A15)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    },
+    {
+      "id": "sjc-the-club-sjc-gate-a8-terminal-a-near-gate-a8",
+      "name": "The Club SJC (Gate A8)",
+      "iata": "SJC",
+      "city": "San Jose",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal A (near Gate A8)",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
   "SJU": [
     {
       "id": "sju-escape-lounge-concourse-b",
@@ -4718,6 +5221,23 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)"
     }
   ],
+  "STL": [
+    {
+      "id": "stl-wingtips-lounge-terminal-2-concourse-e",
+      "name": "Wingtips Lounge",
+      "iata": "STL",
+      "city": "St Louis",
+      "country": "United States",
+      "type": "priority-pass",
+      "terminal": "Terminal 2, Concourse E",
+      "eligibleCards": [
+        "platinum",
+        "centurion"
+      ],
+      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
+      "airside": true
+    }
+  ],
   "SYD": [
     {
       "id": "syd-the-centurion-lounge-terminal-1-international",
@@ -4770,6 +5290,25 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "airside": true
     }
   ],
+  "SYR": [
+    {
+      "id": "syr-escape-lounges-terminal-a",
+      "name": "Escape Lounges",
+      "iata": "SYR",
+      "city": "Syracuse",
+      "country": "United States",
+      "type": "escape",
+      "terminal": "Terminal A",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "Complimentary entry (Escape Lounges – The Centurion Studio Partner)",
+      "airside": true,
+      "airlineRule": "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+    }
+  ],
   "TIA": [
     {
       "id": "tia-scanderbeg-vip-lounge-main-terminal",
@@ -4819,6 +5358,25 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       ],
       "notes": "Participating Aspire Lounge via Amex GLC / Priority Pass Select (verify at check-in)",
       "url": "https://airportloungelist.com/lounges/aspire-lounge-tng-main-terminal"
+    }
+  ],
+  "TPA": [
+    {
+      "id": "tpa-delta-sky-club-airside-e-near-gate-e68",
+      "name": "Delta Sky Club",
+      "iata": "TPA",
+      "city": "Tampa",
+      "country": "United States",
+      "type": "delta-sky-club",
+      "terminal": "Airside E (near Gate E68)",
+      "eligibleCards": [
+        "platinum",
+        "centurion",
+        "delta-reserve"
+      ],
+      "notes": "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)",
+      "airside": true,
+      "airlineRule": "Same-day Delta-marketed/operated flight required (no Basic Economy)"
     }
   ],
   "TUL": [
@@ -5160,5 +5718,5 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
   ]
 };
 
-export const TOTAL_LOUNGES = 308;
-export const TOTAL_LOUNGE_AIRPORTS = 139;
+export const TOTAL_LOUNGES = 342;
+export const TOTAL_LOUNGE_AIRPORTS = 153;

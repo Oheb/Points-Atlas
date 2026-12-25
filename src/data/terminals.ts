@@ -317,6 +317,94 @@ export const AIRLINE_TERMINALS: Record<string, Record<string, string[]>> = {
     B6: ['Concourse C'],
     AC: ['Concourse B'],
   },
+  BUF: {
+    DL: ['Main Terminal'],
+    B6: ['Main Terminal'],
+  },
+  SYR: {
+    DL: ['Terminal A'],
+    B6: ['Terminal B'],
+  },
+  BDL: {
+    DL: ['Main Terminal'],
+    B6: ['Main Terminal'],
+    EI: ['Main Terminal'],
+  },
+  BWI: {
+    DL: ['Concourse D'],
+    B6: ['Concourse D'],
+    BA: ['Concourse E'],
+  },
+  CHS: {
+    DL: ['Main Concourse'],
+    B6: ['Main Concourse'],
+  },
+  CLE: {
+    DL: ['Concourse B'],
+    B6: ['Concourse A'],
+    AC: ['Concourse A'],
+  },
+  CLT: {
+    DL: ['Concourse A'],
+    B6: ['Concourse A'],
+    AC: ['Concourse A'],
+  },
+  CVG: {
+    DL: ['Concourse B'],
+    B6: ['Concourse A'],
+    AC: ['Concourse A'],
+    BA: ['Concourse A'],
+  },
+  GRR: {
+    DL: ['Main Terminal'],
+  },
+  JAX: {
+    DL: ['Concourse A'],
+    B6: ['Concourse A'],
+  },
+  MCI: {
+    DL: ['Main Terminal'],
+    B6: ['Main Terminal'],
+    AC: ['Main Terminal'],
+  },
+  MDW: {
+    DL: ['Concourse A'],
+  },
+  MSY: {
+    DL: ['Concourse C'],
+    B6: ['Concourse A'],
+    AC: ['Concourse C'],
+    BA: ['Concourse C'],
+  },
+  PIT: {
+    DL: ['Concourse D'],
+    B6: ['Concourse C'],
+    AC: ['Concourse A'],
+    BA: ['Concourse C'],
+  },
+  PVD: {
+    DL: ['Main Terminal'],
+    B6: ['Main Terminal'],
+  },
+  SJC: {
+    DL: ['Terminal A'],
+    B6: ['Terminal A'],
+  },
+  SMF: {
+    DL: ['Terminal A'],
+    B6: ['Terminal A'],
+    AC: ['Terminal A'],
+  },
+  STL: {
+    DL: ['Terminal 1'],
+  },
+  TPA: {
+    DL: ['Airside E'],
+    B6: ['Airside C'],
+    AC: ['Airside E'],
+    BA: ['Airside F'],
+    VS: ['Airside F'],
+  },
 
   // === Canada & Latin America ===
   YYZ: {
@@ -690,4 +778,18 @@ export const AIRSIDE_CONNECTED_AIRPORTS: Record<string, string[][]> = {
   IAH: [['a', 'b', 'c', 'd', 'e']],
   ZRH: [['a', 'b', 'd', 'e', 'airside center', 'dock e']],
   BKK: [['a', 'b', 'c', 'd', 'e', 'f', 'g', 'main']],
+  BUF: [['main']],
+  PVD: [['main']],
+  BDL: [['main']],
+  GRR: [['main']],
+  CHS: [['main', 'a', 'b']],
+  MSY: [['a', 'b', 'c']],
+  CLT: [['a', 'b', 'c', 'd', 'e']],
+  CVG: [['a', 'b']],
+  PIT: [['a', 'b', 'c', 'd']],
+  SYR: [['a', 'b']],
+  MCI: [['main', 'a', 'b']],
+  CLE: [['a', 'b', 'c']],
+  JAX: [['a', 'c']],
+  MDW: [['a', 'b', 'c']],
 };

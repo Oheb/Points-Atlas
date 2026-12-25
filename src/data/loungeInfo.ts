@@ -236,13 +236,13 @@ export const LOUNGE_TYPE_INFO: Record<LoungeType, LoungeTypeMeta> = {
     eligibleCards: ['platinum', 'centurion'],
     arrivalWindow: 'Typically 2–3 hrs before departure (varies by partner lounge)',
     guestPolicy: 'U.S. Platinum Select: up to 2 complimentary guests at most traditional lounges; additional guests billed by Priority Pass.',
-    visitLimit: 'Unlimited at standard lounges · Chase Sapphire Lounges allow 1 complimentary visit/calendar year (then $75/visit)',
+    visitLimit: 'Unlimited at standard lounges (Chase Sapphire Lounges left Priority Pass Aug 15, 2026)',
     enrollmentOrBooking: 'ENROLLMENT REQUIRED: Log in to AmericanExpress.com → Benefits → Enroll in Priority Pass Select. Download the Priority Pass app to display your Digital Membership Card. Note: pre-booking is NOT free via Amex Select.',
     entryTip: 'Enter using your Priority Pass Select digital QR code (or physical PP card) and same-day boarding pass — do not rely on presenting your Amex card alone. Traditional lounges only; restaurants & spas are excluded.',
     benefits: [
-      'Broadest worldwide network (The Club, Primeclass, Marhaba, Plaza & partner lounges)',
-      'Includes 1 complimentary annual visit to Chase Sapphire Lounges by The Club (BOS, JFK, LGA, LAS, PHL, PHX, SAN, etc.)',
-      'Snacks, drinks, Wi-Fi, seating & flight monitors at most airports',
+      'Broadest worldwide network (The Club, Primeclass, Marhaba, Wingtips & partner lounges)',
+      'Fast Wi-Fi, snacks, drinks, seating & flight monitors at most airports',
+      'EXCLUDES Chase Sapphire Lounges (removed from Priority Pass effective Aug 15, 2026)',
       'EXCLUDES restaurants, cafes, bars & non-lounge spa/gaming credits for U.S. Amex cards',
     ],
     eligibilitySummary:

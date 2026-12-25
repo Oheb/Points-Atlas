@@ -72,6 +72,7 @@ EXCLUDE_NAME_PATTERNS = [
     r"\bshower\b",
     r"\bgolf\b",
     r"\bsimulator\b",
+    r"\bcorona beach house\b",
 ]
 EXCLUDE_NAME_RE = re.compile("|".join(EXCLUDE_NAME_PATTERNS), re.IGNORECASE)
 
@@ -101,6 +102,7 @@ EXCLUDE_AIRLINE_FALSE_POSITIVES = [
     re.compile(r"\bslow lounge\b|\bprivium\b|\bdesjardins\b|\bnational bank\b|\bhsbc premier\b|\bmastercard black\b|\bsalon beyond banamex\b|\buso lounge\b|\bfederal air\b", re.IGNORECASE),
     re.compile(r"\bvip centre\b|\bpremium traveller arrivals\b", re.IGNORECASE),
     re.compile(r"\b(osl lounge|american express pop up lounge)\b", re.IGNORECASE),
+    re.compile(r"\bchase sapphire lounge\b", re.IGNORECASE),  # Removed from Priority Pass Aug 15, 2026
     re.compile(r"\bhistorical listing\b", re.IGNORECASE),
 ]
 
@@ -131,6 +133,9 @@ TERMINAL_OVERRIDES = {
     ("LGA", "delta-sky-club"): "Terminal C",
     ("EWR", "delta-sky-club"): "Terminal A (near Gate A8)",
     ("FLL", "delta-sky-club"): "Terminal 2 (between Gates D2-D3)",
+}
+LOUNGE_TERMINAL_NAME_OVERRIDES = {
+    ("JFK", "primeclass lounge"): "Terminal 1",
 }
 
 
@@ -247,6 +252,8 @@ def build_entry(raw, source_tag, airport_meta_map):
     # Apply verified 2026 terminal overrides for stale upstream records
     if (iata, ltype) in TERMINAL_OVERRIDES:
         terminal = TERMINAL_OVERRIDES[(iata, ltype)]
+    if (iata, name.lower()) in LOUNGE_TERMINAL_NAME_OVERRIDES:
+        terminal = LOUNGE_TERMINAL_NAME_OVERRIDES[(iata, name.lower())]
 
     # Use our airports.ts metadata when available for consistent city/country
     meta = airport_meta_map.get(iata, {})
@@ -346,6 +353,7 @@ def dedup_key(e):
     n = norm_str(e["name"])
     n = re.sub(r"^the\s+", "", n)
     n = re.sub(r"\bescape lounge the centurion studio partner\b", "escape lounge", n)
+    n = re.sub(r"\bwingtips lounge chicago\b", "wingtips lounge", n)
     n = re.sub(r"\bdelta air lines\s*", "", n)
     n = re.sub(r"\bamex\s+", "", n)
     tk = terminal_key(e["terminal"])
@@ -421,6 +429,58 @@ def main():
             e = build_entry(item_copy, "auto", airport_meta)
             if e:
                 records.append(e)
+
+    # 5. Verified 2026 supplement (fills Escape, The Club, DCA/MTY Centurion, MCI/TPA Sky Club, & hub PP gaps)
+    supp = load_json("verified_supplement.json") or {}
+    for item in supp.get("lounges", []):
+        orig_iata = (item.get("iata") or "").upper().strip()
+        iata = IATA_ALIAS.get(orig_iata, orig_iata)
+        ltype = item["type"]
+        meta = airport_meta.get(iata, {})
+        city = meta.get("city") or item.get("city") or iata
+        country = meta.get("country") or item.get("country") or ""
+        name = clean_name(item["name"])
+        terminal = norm_terminal(item.get("terminal"))
+        is_us = country in US_COUNTRY_SET or orig_iata in ("SJU", "PBI")
+        airline_rule = None
+        if ltype == "centurion":
+            eligible = ["platinum", "centurion", "delta-reserve"]
+            airline_rule = "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+            default_note = "3-hr arrival window (5-hr layover) · Guests $50 adult / $30 child (free at $75k spend for Platinum)"
+        elif ltype == "escape":
+            eligible = ["platinum", "centurion", "delta-reserve"] if is_us else ["platinum", "centurion"]
+            if is_us:
+                airline_rule = "Delta Reserve requires same-day Delta flight booked on eligible U.S. Amex card"
+            default_note = "Complimentary entry (Escape Lounges – The Centurion Studio Partner)"
+        elif ltype == "delta-sky-club":
+            eligible = ["platinum", "centurion", "delta-reserve"]
+            airline_rule = "Same-day Delta-marketed/operated flight required (no Basic Economy)"
+            default_note = "U.S. Platinum: 10 visits/yr · Delta Reserve: 15 visits/yr (unlimited at $75k spend)"
+        elif ltype == "plaza-premium":
+            eligible = ["platinum", "centurion"]
+            default_note = "Complimentary entry with U.S. Platinum & Centurion (no Delta Reserve or Gold)"
+        elif ltype == "aspire":
+            eligible = ["platinum", "centurion"]
+            default_note = "Participating Aspire Lounge via Amex GLC / Priority Pass Select (verify at check-in)"
+        else:
+            eligible = ["platinum", "centurion"]
+            default_note = "Priority Pass Select enrollment required (traditional lounges only)"
+        entry = {
+            "id": make_slug(iata, name, terminal),
+            "name": name,
+            "iata": iata,
+            "city": city,
+            "country": country,
+            "type": ltype,
+            "terminal": terminal,
+            "eligibleCards": eligible,
+            "notes": item.get("notes") or default_note,
+        }
+        if isinstance(item.get("airside"), bool):
+            entry["airside"] = item["airside"]
+        if airline_rule:
+            entry["airlineRule"] = airline_rule
+        records.append(entry)
 
     # Deduplicate (also collapse same-airport centurion/escape where one entry lacked terminal)
     merged = {}

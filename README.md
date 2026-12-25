@@ -20,7 +20,7 @@ An interactive **American Express Membership Rewards** transfer partner route ex
 ## Dataset
 
 - **7,308** directed nonstop route edges across **889** airports worldwide.
-- **308** unique U.S.-eligible **Amex Global Lounge Collection** lounges across **139** airports (`28` Centurion, `20` Escape, `47` Delta Sky Club, `46` Plaza Premium, `47` Aspire, and `120` sampled/hub traditional Priority Pass Select lounges).
+- **342** unique U.S.-eligible **Amex Global Lounge Collection** lounges across **153** airports (`30` Centurion, `26` Escape, `49` Delta Sky Club, `46` Plaza Premium, `47` Aspire, and `144` traditional Priority Pass Select lounges including complete U.S. **The Club** coverage, **BUF**, **SYR**, **BDL**, **MSP**, **ONT**, **DCA**, **MCI**, **TPA**, and verified hub partners). Chase Sapphire Lounges are excluded following their August 15, 2026 exit from Priority Pass.
 - **100% coverage** across all 17 operating airlines — including complete Air Canada (`776` directed edges, 202 airports) and Delta (`2,028` directed edges across all hubs, focus cities, and state-level spoke markets), plus exact single-call coverage for the 13 `<=400`-route carriers and symmetric return completion for truncated spoke pages (`AC`, `BA`, `B6`, `DL`).
 
 ## Local Development

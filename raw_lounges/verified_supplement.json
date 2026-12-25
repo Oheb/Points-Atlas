@@ -1,0 +1,366 @@
+{
+  "description": "Verified 2026 U.S. Amex Global Lounge Collection supplement filling gaps from AirportLoungeList MCP per-page (50) and rate (30/hr) caps. Excludes Chase Sapphire Lounges (removed from Priority Pass Aug 15, 2026).",
+  "lounges": [
+    {
+      "iata": "DCA",
+      "name": "The Centurion Lounge",
+      "type": "centurion",
+      "terminal": "Terminal 2 (before B Gates)",
+      "airside": true
+    },
+    {
+      "iata": "MTY",
+      "name": "The Centurion Lounge",
+      "type": "centurion",
+      "terminal": "Terminal B",
+      "city": "Monterrey",
+      "country": "Mexico",
+      "airside": true
+    },
+    {
+      "iata": "SYR",
+      "name": "Escape Lounges",
+      "type": "escape",
+      "terminal": "Terminal A",
+      "city": "Syracuse",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "BDL",
+      "name": "Escape Lounge",
+      "type": "escape",
+      "terminal": "Main Terminal (near Gate 1)",
+      "city": "Hartford",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "MSP",
+      "name": "Escape Lounge",
+      "type": "escape",
+      "terminal": "Terminal 1, Concourse E (Mezzanine)",
+      "city": "Minneapolis",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "ONT",
+      "name": "Escape Lounge",
+      "type": "escape",
+      "terminal": "Terminal 2 (near Gate 209)",
+      "city": "Ontario",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "PHX",
+      "name": "Escape Lounge (Terminal 4)",
+      "type": "escape",
+      "terminal": "Terminal 4",
+      "city": "Phoenix",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "PVD",
+      "name": "Escape Lounge",
+      "type": "escape",
+      "terminal": "Main Terminal",
+      "city": "Providence",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "MCI",
+      "name": "Delta Sky Club",
+      "type": "delta-sky-club",
+      "terminal": "Main Terminal, B Gates",
+      "city": "Kansas City",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "TPA",
+      "name": "Delta Sky Club",
+      "type": "delta-sky-club",
+      "terminal": "Airside E (near Gate E68)",
+      "city": "Tampa",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "BUF",
+      "name": "The Club BUF",
+      "type": "priority-pass",
+      "terminal": "Main Terminal (between Gates 6 and 7)",
+      "city": "Buffalo",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "BWI",
+      "name": "The Club BWI",
+      "type": "priority-pass",
+      "terminal": "Concourse D (near Gate D10)",
+      "city": "Baltimore",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "CHS",
+      "name": "The Club CHS",
+      "type": "priority-pass",
+      "terminal": "Main Concourse",
+      "city": "Charleston",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "CLE",
+      "name": "The Club CLE",
+      "type": "priority-pass",
+      "terminal": "Concourse B",
+      "city": "Cleveland",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "CLT",
+      "name": "The Club CLT",
+      "type": "priority-pass",
+      "terminal": "Concourse A (near Gates A21-A22)",
+      "city": "Charlotte",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "CVG",
+      "name": "The Club CVG",
+      "type": "priority-pass",
+      "terminal": "Concourse A (near Gates A8-A10)",
+      "city": "Cincinnati",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "GRR",
+      "name": "The Club GRR",
+      "type": "priority-pass",
+      "terminal": "Main Terminal (opposite Gate A6)",
+      "city": "Grand Rapids",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "JAX",
+      "name": "The Club JAX",
+      "type": "priority-pass",
+      "terminal": "Concourse A",
+      "city": "Jacksonville",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "LAS",
+      "name": "The Club LAS (Terminal 1)",
+      "type": "priority-pass",
+      "terminal": "Terminal 1, Concourse D (near Gate D33)",
+      "city": "Las Vegas",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "LAS",
+      "name": "The Club LAS (Terminal 3)",
+      "type": "priority-pass",
+      "terminal": "Terminal 3, Concourse E (opposite Gate E2)",
+      "city": "Las Vegas",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "MDW",
+      "name": "The Club MDW",
+      "type": "priority-pass",
+      "terminal": "Concourse B (Central Market)",
+      "city": "Chicago",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "MSY",
+      "name": "The Club MSY",
+      "type": "priority-pass",
+      "terminal": "Concourse A",
+      "city": "New Orleans",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "PIT",
+      "name": "The Club PIT",
+      "type": "priority-pass",
+      "terminal": "Concourse C",
+      "city": "Pittsburgh",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "SJC",
+      "name": "The Club SJC (Gate A8)",
+      "type": "priority-pass",
+      "terminal": "Terminal A (near Gate A8)",
+      "city": "San Jose",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "SJC",
+      "name": "The Club SJC (Gate A15)",
+      "type": "priority-pass",
+      "terminal": "Terminal A (near Gate A15)",
+      "city": "San Jose",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "ATL",
+      "name": "The Club ATL",
+      "type": "priority-pass",
+      "terminal": "Concourse F (International Terminal)",
+      "city": "Atlanta",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "JFK",
+      "name": "Air France Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "city": "New York",
+      "country": "United States",
+      "airside": true,
+      "notes": "Priority Pass Select enrollment required (limited hours for PP guests)"
+    },
+    {
+      "iata": "JFK",
+      "name": "Lufthansa Business Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "city": "New York",
+      "country": "United States",
+      "airside": true,
+      "notes": "Priority Pass Select enrollment required (capacity/hours may vary)"
+    },
+    {
+      "iata": "JFK",
+      "name": "Turkish Airlines Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "city": "New York",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "JFK",
+      "name": "VIP ONE Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 1",
+      "city": "New York",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "JFK",
+      "name": "Air India Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 4",
+      "city": "New York",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "JFK",
+      "name": "Virgin Atlantic Clubhouse",
+      "type": "priority-pass",
+      "terminal": "Terminal 4",
+      "city": "New York",
+      "country": "United States",
+      "airside": true,
+      "notes": "Priority Pass Select enrollment required (restricted afternoon/peak hours)"
+    },
+    {
+      "iata": "ORD",
+      "name": "Air France Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 5 (near Gate M17)",
+      "city": "Chicago",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "ORD",
+      "name": "LOT Business Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 5 (near Gate M18)",
+      "city": "Chicago",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "MIA",
+      "name": "Turkish Airlines Lounge (North)",
+      "type": "priority-pass",
+      "terminal": "Concourse D/E (near Gate D13/E2)",
+      "city": "Miami",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "MIA",
+      "name": "Turkish Airlines Lounge (South)",
+      "type": "priority-pass",
+      "terminal": "Concourse H/J",
+      "city": "Miami",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "HNL",
+      "name": "Premier Club",
+      "type": "priority-pass",
+      "terminal": "Terminal 1 (near Gate A18)",
+      "city": "Honolulu",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "HNL",
+      "name": "I.A.S.S. Hawaii Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 2 (Garden Court, near Gates 14-23)",
+      "city": "Honolulu",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "STL",
+      "name": "Wingtips Lounge",
+      "type": "priority-pass",
+      "terminal": "Terminal 2, Concourse E",
+      "city": "St. Louis",
+      "country": "United States",
+      "airside": true
+    },
+    {
+      "iata": "DTW",
+      "name": "Lufthansa Business Lounge",
+      "type": "priority-pass",
+      "terminal": "Warren C. Evans Terminal (near Gate D8)",
+      "city": "Detroit",
+      "country": "United States",
+      "airside": true
+    }
+  ]
+}
