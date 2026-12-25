@@ -1,0 +1,25 @@
+{
+  "brand": { "slug": "escape-lounges", "name": "Escape Lounge" },
+  "lounge_count": 20,
+  "airports": [
+    { "iata": "BNE", "city": "Brisbane", "country": "Australia", "lounges": [{ "name": "Escape Lounge", "terminal": "International Terminal" }] },
+    { "iata": "CNS", "city": "Cairns", "country": "Australia", "lounges": [{ "name": "Escape Lounge", "terminal": "International Terminal" }] },
+    { "iata": "SJU", "city": "San Juan", "country": "Puerto Rico", "lounges": [{ "name": "Escape Lounge", "terminal": "Concourse B" }] },
+    { "iata": "EMA", "city": "Leicestershire", "country": "United Kingdom", "lounges": [{ "name": "Escape Lounge", "terminal": "Main Terminal" }] },
+    { "iata": "EDI", "city": "Edinburgh", "country": "United Kingdom", "lounges": [{ "name": "Escape Lounge", "terminal": "Main Terminal" }] },
+    { "iata": "MAN", "city": "Manchester", "country": "United Kingdom", "lounges": [{ "name": "Escape Lounge", "terminal": "Terminals 1, 2 & 3" }] },
+    { "iata": "CVG", "city": "Cincinnati", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Concourse B" }] },
+    { "iata": "FLL", "city": "Fort Lauderdale", "country": "United States", "lounges": [{ "name": "Escape Lounge - The Centurion Studio Partner", "terminal": "Terminal 3" }] },
+    { "iata": "GSP", "city": "Greenville", "country": "United States", "lounges": [{ "name": "Escape Lounges", "terminal": "Main Terminal" }] },
+    { "iata": "CMH", "city": "Columbus", "country": "United States", "lounges": [{ "name": "Escape Lounge - The Centurion Studio Partner", "terminal": "Concourse B" }] },
+    { "iata": "MCI", "city": "Kansas City", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Concourse A" }] },
+    { "iata": "XNA", "city": "Bentonville", "country": "United States", "lounges": [{ "name": "Escape Lounges", "terminal": "Main Terminal" }] },
+    { "iata": "OAK", "city": "Oakland", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Terminal 1" }] },
+    { "iata": "PBI", "city": "West Palm Beach", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Main Terminal" }] },
+    { "iata": "PHX", "city": "Phoenix", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Terminal 3" }] },
+    { "iata": "PDX", "city": "Portland", "country": "United States", "lounges": [{ "name": "Escape Lounge PDX", "terminal": "Main Terminal" }] },
+    { "iata": "RNO", "city": "Reno", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Main Terminal" }] },
+    { "iata": "SMF", "city": "Sacramento", "country": "United States", "lounges": [{ "name": "Escape Lounges (Terminal A)", "terminal": "Terminal A" }, { "name": "Escape Lounges (Terminal B)", "terminal": "Terminal B" }] },
+    { "iata": "TUL", "city": "Tulsa", "country": "United States", "lounges": [{ "name": "Escape Lounge", "terminal": "Concourse B" }] }
+  ]
+}

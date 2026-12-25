@@ -10,9 +10,21 @@ import {
   X,
   ArrowRight,
   Plane,
+  Armchair,
+  CreditCard,
+  Info,
 } from 'lucide-react';
-import type { AirportMeta, DestinationSummary, LocationSelection, WorldRegion } from '../types';
+import type {
+  AirportMeta,
+  AmexCardId,
+  DestinationSummary,
+  LocationSelection,
+  LoungeType,
+  WorldRegion,
+} from '../types';
 import { PARTNER_BY_CODE, TRANSFER_PARTNERS } from '../data/partners';
+import { AMEX_US_CARDS, LOUNGE_TYPE_INFO, LOUNGE_TYPE_ORDER } from '../data/loungeInfo';
+import { filterLounges, getLoungesAtAirport, getLoungeTypesAtAirport } from '../utils/lounges';
 import { formatDistance, formatDuration } from '../utils/geo';
 import { AirportPicker } from './AirportPicker';
 import { DiscoverMap } from './DiscoverMap';
@@ -32,6 +44,10 @@ interface DiscoverViewProps {
   distanceUnit: 'mi' | 'km';
   onToggleDistanceUnit: () => void;
   onSelectDestination: (dest: DestinationSummary) => void;
+  amexCardFilter: AmexCardId | 'all';
+  onChangeAmexCardFilter: (card: AmexCardId | 'all') => void;
+  loungeTypeFilter: LoungeType[];
+  onChangeLoungeTypeFilter: (types: LoungeType[]) => void;
 }
 
 const REGIONS: WorldRegion[] = [
@@ -74,6 +90,10 @@ export function DiscoverView({
   distanceUnit,
   onToggleDistanceUnit,
   onSelectDestination,
+  amexCardFilter,
+  onChangeAmexCardFilter,
+  loungeTypeFilter,
+  onChangeLoungeTypeFilter,
 }: DiscoverViewProps) {
   const [regionFilter, setRegionFilter] = useState<string>('All');
   const [countryFilter, setCountryFilter] = useState<string>('All');
@@ -82,6 +102,7 @@ export function DiscoverView({
   const [sortMode, setSortMode] = useState<SortMode>('stops_time');
   const [mobilePane, setMobilePane] = useState<'both' | 'map' | 'list'>('both');
   const [showFilters, setShowFilters] = useState(false);
+  const [onlyWithLounges, setOnlyWithLounges] = useState(false);
   const [hoveredCode, setHoveredCode] = useState<string | null>(null);
   const [selectedCode, setSelectedCode] = useState<string | null>(null);
   const [showAllArcs, setShowAllArcs] = useState(true);
@@ -103,11 +124,17 @@ export function DiscoverView({
 
   const filteredDestinations = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
+    const requireLoungeMatch =
+      loungeTypeFilter.length > 0 || (onlyWithLounges && amexCardFilter !== 'gold');
     const list = destinations.filter((d) => {
       if (regionFilter !== 'All' && d.airport.region !== regionFilter) return false;
       if (countryFilter !== 'All' && d.airport.country !== countryFilter) return false;
       if (stopsMode === 'nonstop' && d.bestStops !== 0) return false;
       if (stopsMode === 'layover' && d.bestStops === 0) return false;
+      if (requireLoungeMatch) {
+        const matchedLounges = filterLounges(getLoungesAtAirport(d.code), amexCardFilter, loungeTypeFilter);
+        if (matchedLounges.length === 0) return false;
+      }
       if (q) {
         const hay = `${d.code} ${d.airport.city} ${d.airport.name} ${d.airport.country} ${d.airport.region} ${d.airlines.join(' ')}`.toLowerCase();
         if (!hay.includes(q)) return false;
@@ -128,7 +155,7 @@ export function DiscoverView({
       return a.airport.city.localeCompare(b.airport.city);
     });
     return list;
-  }, [destinations, regionFilter, countryFilter, stopsMode, searchQuery, sortMode]);
+  }, [destinations, regionFilter, countryFilter, stopsMode, searchQuery, sortMode, amexCardFilter, loungeTypeFilter, onlyWithLounges]);
 
   const nonstopDests = useMemo(
     () => filteredDestinations.filter((d) => d.bestStops === 0),
@@ -152,10 +179,21 @@ export function DiscoverView({
     }
   };
 
+  const toggleLoungeType = (t: LoungeType) => {
+    if (loungeTypeFilter.includes(t)) {
+      onChangeLoungeTypeFilter(loungeTypeFilter.filter((x) => x !== t));
+    } else {
+      onChangeLoungeTypeFilter([...loungeTypeFilter, t]);
+    }
+  };
+
   const activeFilterCount =
     (regionFilter !== 'All' ? 1 : 0) +
     (countryFilter !== 'All' ? 1 : 0) +
     (stopsMode !== 'all' ? 1 : 0) +
+    (amexCardFilter !== 'all' ? 1 : 0) +
+    (onlyWithLounges ? 1 : 0) +
+    loungeTypeFilter.length +
     selectedAirlineFilter.length;
 
   const clearAllFilters = () => {
@@ -163,6 +201,9 @@ export function DiscoverView({
     setCountryFilter('All');
     setStopsMode('all');
     setSearchQuery('');
+    setOnlyWithLounges(false);
+    onChangeAmexCardFilter('all');
+    onChangeLoungeTypeFilter([]);
     onChangeAirlineFilter([]);
   };
 
@@ -213,6 +254,14 @@ export function DiscoverView({
   const renderDestRow = (d: DestinationSummary) => {
     const isActive = hoveredCode === d.code || selectedCode === d.code;
     const isNonstop = d.bestStops === 0;
+    const matchingLounges =
+      amexCardFilter === 'gold'
+        ? []
+        : filterLounges(getLoungesAtAirport(d.code), amexCardFilter, loungeTypeFilter);
+    const loungeTypes =
+      amexCardFilter === 'gold'
+        ? []
+        : getLoungeTypesAtAirport(d.code, amexCardFilter, loungeTypeFilter);
     return (
       <button
         key={d.code}
@@ -272,6 +321,30 @@ export function DiscoverView({
               )}
             </span>
           </div>
+
+          {matchingLounges.length > 0 && (
+            <div className="mt-1 flex flex-wrap items-center gap-1">
+              <Armchair className="h-3 w-3 text-[#006FCF]" />
+              <span className="font-mono text-[10px] font-semibold text-[#334155]">
+                {matchingLounges.length} lounge{matchingLounges.length > 1 ? 's' : ''}
+              </span>
+              {loungeTypes.slice(0, 3).map((t) => {
+                const meta = LOUNGE_TYPE_INFO[t];
+                return (
+                  <span
+                    key={t}
+                    className="rounded px-1 py-0 text-[9px] font-semibold text-white"
+                    style={{ backgroundColor: meta.color }}
+                  >
+                    {meta.shortName}
+                  </span>
+                );
+              })}
+              {loungeTypes.length > 3 && (
+                <span className="text-[9px] text-[#64748B]">+{loungeTypes.length - 3}</span>
+              )}
+            </div>
+          )}
         </div>
 
         <div className="shrink-0 text-right">
@@ -356,7 +429,7 @@ export function DiscoverView({
               }`}
             >
               <SlidersHorizontal className="h-3.5 w-3.5" />
-              Filters
+              Filters &amp; Lounges
               {activeFilterCount > 0 && (
                 <span className="rounded-full bg-[#006FCF] px-1.5 py-0.5 font-mono text-[10px] text-white tabular-nums">
                   {activeFilterCount}
@@ -429,50 +502,186 @@ export function DiscoverView({
           </div>
         </div>
 
-        {/* Collapsible Airline Chip Matrix */}
+        {/* Collapsible Airline & U.S. Amex Lounge Filter Matrix */}
         {showFilters && (
-          <div className="mt-3 border-t border-[#EDF0F3] pt-3 animate-fade-in">
-            <div className="mb-2 flex items-center justify-between">
-              <span className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52606D]">
-                <Filter className="h-3 w-3" />
-                Filter by Amex transfer partner airline
-              </span>
-              {selectedAirlineFilter.length > 0 && (
+          <div className="mt-3 space-y-3 border-t border-[#EDF0F3] pt-3 animate-fade-in">
+            {/* U.S. Amex Card Selector */}
+            <div>
+              <div className="mb-2 flex flex-wrap items-center justify-between gap-2">
+                <span className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52606D]">
+                  <CreditCard className="h-3 w-3 text-[#006FCF]" />
+                  U.S. American Express Card (Lounge Eligibility)
+                </span>
+                <label className="inline-flex cursor-pointer items-center gap-1.5 text-[11px] font-medium text-[#52606D]">
+                  <input
+                    type="checkbox"
+                    checked={onlyWithLounges}
+                    disabled={amexCardFilter === 'gold'}
+                    onChange={(e) => setOnlyWithLounges(e.target.checked)}
+                    className="accent-[#006FCF]"
+                  />
+                  Only airports with eligible lounges
+                </label>
+              </div>
+              <div className="flex flex-wrap gap-1.5">
                 <button
                   type="button"
-                  onClick={() => onChangeAirlineFilter([])}
-                  className="text-xs font-medium text-[#006FCF] hover:underline cursor-pointer"
+                  onClick={() => onChangeAmexCardFilter('all')}
+                  className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-all cursor-pointer ${
+                    amexCardFilter === 'all'
+                      ? 'border-transparent bg-[#141C24] text-white'
+                      : 'border-[#E2E5EA] bg-white text-[#334155] hover:border-[#9AA5B1]'
+                  }`}
                 >
-                  Clear airlines
+                  All U.S. Cards
                 </button>
+                {AMEX_US_CARDS.map((card) => {
+                  const active = amexCardFilter === card.id;
+                  return (
+                    <button
+                      key={card.id}
+                      type="button"
+                      onClick={() => onChangeAmexCardFilter(card.id)}
+                      title={card.keyNote}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-all cursor-pointer ${
+                        active
+                          ? 'border-transparent text-white shadow-xs'
+                          : 'border-[#E2E5EA] bg-white text-[#334155] hover:border-[#9AA5B1]'
+                      }`}
+                      style={active ? { backgroundColor: card.accent } : undefined}
+                    >
+                      <span className={`font-mono text-[9px] font-bold ${active ? 'opacity-85' : 'text-[#64748B]'}`}>
+                        {card.badge}
+                      </span>
+                      <span>{card.shortName}</span>
+                      {card.id === 'centurion' && (
+                        <span className={`text-[9px] ${active ? 'opacity-80' : 'text-[#94A3B8]'}`}>
+                          (Login req.)
+                        </span>
+                      )}
+                      {card.id === 'gold' && (
+                        <span className={`text-[9px] ${active ? 'opacity-85' : 'text-[#B45309]'}`}>
+                          (No lounges)
+                        </span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+              {amexCardFilter === 'gold' && (
+                <div className="mt-2 flex items-start gap-2 rounded-xl border border-[#FDE68A] bg-[#FFFBEB] px-3 py-2 text-[11px] text-[#92400E]">
+                  <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#B45309]" />
+                  <span>
+                    The <strong>U.S. American Express® Gold Card</strong> does not include complimentary Global Lounge Collection, Centurion, Delta Sky Club, Escape, Plaza Premium, or Priority Pass access (U.S. cardholders only).
+                  </span>
+                </div>
+              )}
+              {amexCardFilter === 'delta-reserve' && (
+                <div className="mt-2 flex items-start gap-2 rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-3 py-2 text-[11px] text-[#334155]">
+                  <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#006FCF]" />
+                  <span>
+                    <strong>U.S. Delta SkyMiles® Reserve:</strong> 15 Sky Club visits/yr, plus Centurion &amp; Escape Lounges <em>only</em> when flying same-day Delta-marketed/operated flights booked on an eligible U.S. Amex card. No Priority Pass or Plaza Premium.
+                  </span>
+                </div>
               )}
             </div>
-            <div className="flex flex-wrap gap-1.5">
-              {TRANSFER_PARTNERS.map((p) => {
-                const active = selectedAirlineFilter.includes(p.code);
-                return (
+
+            {/* Lounge Type Filter Chips */}
+            <div>
+              <div className="mb-2 flex items-center justify-between">
+                <span className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52606D]">
+                  <Armchair className="h-3 w-3 text-[#006FCF]" />
+                  Filter by Amex Global Lounge Type
+                </span>
+                {loungeTypeFilter.length > 0 && (
                   <button
-                    key={p.code}
                     type="button"
-                    onClick={() => toggleAirline(p.code)}
-                    className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-all cursor-pointer ${
-                      active
-                        ? 'border-transparent text-white shadow-xs'
-                        : 'border-[#E2E5EA] bg-white text-[#334155] hover:border-[#9AA5B1]'
-                    }`}
-                    style={active ? { backgroundColor: p.color } : undefined}
+                    onClick={() => onChangeLoungeTypeFilter([])}
+                    className="text-xs font-medium text-[#006FCF] hover:underline cursor-pointer"
                   >
-                    <span
-                      className="h-2 w-2 rounded-full"
-                      style={{ backgroundColor: active ? '#FFFFFF' : p.color }}
-                    />
-                    <span>{p.airline}</span>
-                    <span className={`font-mono text-[10px] ${active ? 'opacity-85' : 'text-[#64748B]'}`}>
-                      {p.ratioLabel}
-                    </span>
+                    Clear lounge types
                   </button>
-                );
-              })}
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {LOUNGE_TYPE_ORDER.map((t) => {
+                  const meta = LOUNGE_TYPE_INFO[t];
+                  const active = loungeTypeFilter.includes(t);
+                  const disabledByCard =
+                    amexCardFilter === 'gold' ||
+                    (amexCardFilter === 'delta-reserve' && !meta.eligibleCards.includes('delta-reserve'));
+                  return (
+                    <button
+                      key={t}
+                      type="button"
+                      disabled={disabledByCard}
+                      onClick={() => toggleLoungeType(t)}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-all ${
+                        disabledByCard
+                          ? 'cursor-not-allowed border-[#E2E5EA] bg-[#F8FAFC] text-[#94A3B8] line-through'
+                          : active
+                            ? 'cursor-pointer border-transparent text-white shadow-xs'
+                            : 'cursor-pointer border-[#E2E5EA] bg-white text-[#334155] hover:border-[#9AA5B1]'
+                      }`}
+                      style={active && !disabledByCard ? { backgroundColor: meta.color } : undefined}
+                    >
+                      <span
+                        className="h-2 w-2 rounded-full"
+                        style={{
+                          backgroundColor: disabledByCard ? '#CBD5E1' : active ? '#FFFFFF' : meta.color,
+                        }}
+                      />
+                      <span>{meta.shortName}</span>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Airline Chip Matrix */}
+            <div className="border-t border-[#EDF0F3] pt-3">
+              <div className="mb-2 flex items-center justify-between">
+                <span className="flex items-center gap-1.5 font-mono text-[10px] font-semibold uppercase tracking-wider text-[#52606D]">
+                  <Filter className="h-3 w-3" />
+                  Filter by Amex transfer partner airline
+                </span>
+                {selectedAirlineFilter.length > 0 && (
+                  <button
+                    type="button"
+                    onClick={() => onChangeAirlineFilter([])}
+                    className="text-xs font-medium text-[#006FCF] hover:underline cursor-pointer"
+                  >
+                    Clear airlines
+                  </button>
+                )}
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {TRANSFER_PARTNERS.map((p) => {
+                  const active = selectedAirlineFilter.includes(p.code);
+                  return (
+                    <button
+                      key={p.code}
+                      type="button"
+                      onClick={() => toggleAirline(p.code)}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-[11px] font-medium transition-all cursor-pointer ${
+                        active
+                          ? 'border-transparent text-white shadow-xs'
+                          : 'border-[#E2E5EA] bg-white text-[#334155] hover:border-[#9AA5B1]'
+                      }`}
+                      style={active ? { backgroundColor: p.color } : undefined}
+                    >
+                      <span
+                        className="h-2 w-2 rounded-full"
+                        style={{ backgroundColor: active ? '#FFFFFF' : p.color }}
+                      />
+                      <span>{p.airline}</span>
+                      <span className={`font-mono text-[10px] ${active ? 'opacity-85' : 'text-[#64748B]'}`}>
+                        {p.ratioLabel}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
             </div>
           </div>
         )}
@@ -578,6 +787,8 @@ export function DiscoverView({
                 airports={airports}
                 distanceUnit={distanceUnit}
                 showAllArcs={showAllArcs}
+                amexCardFilter={amexCardFilter}
+                loungeTypeFilter={loungeTypeFilter}
               />
             </div>
             <p className="mt-2 text-[11px] text-[#64748B]">

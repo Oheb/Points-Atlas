@@ -124,3 +124,28 @@ export interface MultiLegPlan {
   estTotalMinutes: number; // includes layovers inside legs (excludes stay between legs)
   hasExciseFee: boolean;
 }
+
+export type LoungeType =
+  | 'centurion'
+  | 'escape'
+  | 'delta-sky-club'
+  | 'plaza-premium'
+  | 'aspire'
+  | 'priority-pass';
+
+export type AmexCardId = 'platinum' | 'delta-reserve' | 'centurion' | 'gold';
+
+export interface AirportLounge {
+  id: string;
+  name: string;
+  iata: string;
+  city: string;
+  country: string;
+  type: LoungeType;
+  terminal: string;
+  airside?: boolean;
+  airlineRule?: string;
+  eligibleCards: AmexCardId[]; // U.S.-issued cards only
+  notes?: string;
+  url?: string;
+}

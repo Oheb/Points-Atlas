@@ -7,7 +7,7 @@ import { DestinationDrawer } from './components/DestinationDrawer';
 import { AIRPORTS } from './data/airports';
 import { ROUTES } from './data/routes';
 import { buildRouteGraph, discoverDestinations } from './utils/router';
-import type { DestinationSummary, LocationSelection } from './types';
+import type { AmexCardId, DestinationSummary, LocationSelection, LoungeType } from './types';
 
 function makeInitialOrigin(): LocationSelection | null {
   const nycCodes = ['JFK', 'LGA', 'EWR'].filter((c) => AIRPORTS[c]);
@@ -48,6 +48,8 @@ export default function App() {
   });
 
   const [selectedAirlineFilter, setSelectedAirlineFilter] = useState<string[]>([]);
+  const [amexCardFilter, setAmexCardFilter] = useState<AmexCardId | 'all'>('all');
+  const [loungeTypeFilter, setLoungeTypeFilter] = useState<LoungeType[]>([]);
   const [includeOneStop, setIncludeOneStop] = useState(true);
   const [includeTwoStop, setIncludeTwoStop] = useState(false);
   const [distanceUnit, setDistanceUnit] = useState<'mi' | 'km'>('mi');
@@ -136,6 +138,10 @@ export default function App() {
             distanceUnit={distanceUnit}
             onToggleDistanceUnit={() => setDistanceUnit((u) => (u === 'mi' ? 'km' : 'mi'))}
             onSelectDestination={setDrawerDest}
+            amexCardFilter={amexCardFilter}
+            onChangeAmexCardFilter={setAmexCardFilter}
+            loungeTypeFilter={loungeTypeFilter}
+            onChangeLoungeTypeFilter={setLoungeTypeFilter}
           />
         )}
 
@@ -186,6 +192,7 @@ export default function App() {
         airports={AIRPORTS}
         distanceUnit={distanceUnit}
         onOpenDirectBuilder={handleOpenDirectBuilder}
+        amexCardFilter={amexCardFilter}
       />
     </div>
   );

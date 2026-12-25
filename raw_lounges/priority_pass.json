@@ -1,0 +1,1491 @@
+{
+  "network": {
+    "slug": "priority-pass",
+    "name": "Priority Pass",
+    "description": "The world's largest independent airport lounge access program with over 1300 lounges globally."
+  },
+  "airport": null,
+  "lounge_count": 1195,
+  "page": 1,
+  "per_page": 50,
+  "lounges": [
+    {
+      "slug": "pearl-lounge-kbl",
+      "name": "Pearl Lounge",
+      "airport": {
+        "iata": "KBL",
+        "name": "Kabul International Airport",
+        "city": "Kabul",
+        "country": "Afghanistan"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/ct8kgbYidic/maxres2.jpg",
+      "latitude": 34.564934199999996,
+      "longitude": 69.2126775,
+      "url": "https://airportloungelist.com/lounges/pearl-lounge-kbl"
+    },
+    {
+      "slug": "scanderbeg-vip-lounge-tia-main-terminal",
+      "name": "Scanderbeg VIP Lounge",
+      "airport": {
+        "iata": "TIA",
+        "name": "Tirana International Airport Nene Tereza",
+        "city": "Tirana",
+        "country": "Albania"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Conference Rooms",
+        "Flight Monitors",
+        "Wi-Fi",
+        "Premium Food",
+        "Telephones",
+        "Newspapers & Magazines",
+        "Printers & Copiers",
+        "Beer & Wine",
+        "Spirits & Liquor",
+        "TVs",
+        "Snacks",
+        "Internet Terminals",
+        "Smoking Area"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 41.4193388,
+      "longitude": 19.7137856,
+      "url": "https://airportloungelist.com/lounges/scanderbeg-vip-lounge-tia-main-terminal"
+    },
+    {
+      "slug": "airport-authority-lounge-alg",
+      "name": "Airport Authority Lounge",
+      "airport": {
+        "iata": "ALG",
+        "name": "Houari Boumediene Airport",
+        "city": "Algiers",
+        "country": "Algeria"
+      },
+      "terminal": "Terminal 1/2",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/KTnxNrLPEo0/maxres2.jpg",
+      "latitude": 36.6989422,
+      "longitude": 3.2016909,
+      "url": "https://airportloungelist.com/lounges/airport-authority-lounge-alg"
+    },
+    {
+      "slug": "salon-premiere-classe-alg",
+      "name": "Salon Premiere Classe",
+      "airport": {
+        "iata": "ALG",
+        "name": "Houari Boumediene Airport",
+        "city": "Algiers",
+        "country": "Algeria"
+      },
+      "terminal": "Terminal 1/2",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/5yrWygEp780/maxres2.jpg",
+      "latitude": 36.6989422,
+      "longitude": 3.2016909,
+      "url": "https://airportloungelist.com/lounges/salon-premiere-classe-alg"
+    },
+    {
+      "slug": "executive-lounge-anu",
+      "name": "Executive Lounge",
+      "airport": {
+        "iata": "ANU",
+        "name": "V. C. Bird International Airport",
+        "city": "Antigua",
+        "country": "Antigua and Barbuda"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/eXKovAKHQ6w/maxres2.jpg",
+      "latitude": 17.1419162,
+      "longitude": -61.790647199999995,
+      "url": "https://airportloungelist.com/lounges/executive-lounge-anu"
+    },
+    {
+      "slug": "aerolineas-argentinas-salon-condor-eze",
+      "name": "Aerolineas Argentinas Salon Condor",
+      "airport": {
+        "iata": "EZE",
+        "name": "Ministro Pistarini International Airport",
+        "city": "Buenos Aires",
+        "country": "Argentina"
+      },
+      "terminal": "Terminal C",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "Children's Area",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/S-h07VLcquA/maxres2.jpg",
+      "latitude": -34.815896599999995,
+      "longitude": -58.541210199999995,
+      "url": "https://airportloungelist.com/lounges/aerolineas-argentinas-salon-condor-eze"
+    },
+    {
+      "slug": "aeropuertos-vip-club-arrivals-lounge-eze",
+      "name": "Aeropuertos VIP Club Arrivals Lounge",
+      "airport": {
+        "iata": "EZE",
+        "name": "Ministro Pistarini International Airport",
+        "city": "Buenos Aires",
+        "country": "Argentina"
+      },
+      "terminal": "Terminal A",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -34.815933799999996,
+      "longitude": -58.541996600000004,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-arrivals-lounge-eze"
+    },
+    {
+      "slug": "ezeiza-lounge-eze-terminal-a",
+      "name": "Ezeiza Lounge",
+      "airport": {
+        "iata": "EZE",
+        "name": "Ministro Pistarini International Airport",
+        "city": "Buenos Aires",
+        "country": "Argentina"
+      },
+      "terminal": "Terminal A",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "DragonPass",
+        "Amex Platinum (via lounge network)"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/MLZBh8ooJHY/maxres2.jpg",
+      "latitude": -34.815933799999996,
+      "longitude": -58.541996600000004,
+      "url": "https://airportloungelist.com/lounges/ezeiza-lounge-eze-terminal-a"
+    },
+    {
+      "slug": "star-alliance-lounge-eze",
+      "name": "Star Alliance Lounge",
+      "airport": {
+        "iata": "EZE",
+        "name": "Ministro Pistarini International Airport",
+        "city": "Buenos Aires",
+        "country": "Argentina"
+      },
+      "terminal": "Terminal B",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Star Alliance Gold",
+        "Star Alliance Business/First Class"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/p5UegQ6Pbmc/maxres2.jpg",
+      "latitude": -34.814613,
+      "longitude": -58.539807499999995,
+      "url": "https://airportloungelist.com/lounges/star-alliance-lounge-eze"
+    },
+    {
+      "slug": "aeropuertos-vip-club-main-terminal-crd",
+      "name": "Aeropuertos VIP Club",
+      "airport": {
+        "iata": "CRD",
+        "name": "General Enrique Mosconi International Airport",
+        "city": "Comodoro Rivadavia",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/S3uQ5qv5dqY/maxres2.jpg",
+      "latitude": -45.7895701,
+      "longitude": -67.4671765,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-main-terminal-crd"
+    },
+    {
+      "slug": "cordoba-by-amae-lounge-cor",
+      "name": "Cordoba by AMAE Lounge",
+      "airport": {
+        "iata": "COR",
+        "name": "Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport",
+        "city": "Cordoba",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Private Rooms",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/V_n_jLYEKM0/maxres2.jpg",
+      "latitude": -31.3152372,
+      "longitude": -64.21350199999999,
+      "url": "https://airportloungelist.com/lounges/cordoba-by-amae-lounge-cor"
+    },
+    {
+      "slug": "w-lounge-el-calafate-fte-main-terminal",
+      "name": "W Lounge El Calafate",
+      "airport": {
+        "iata": "FTE",
+        "name": "Comandante Armando Tola International Airport",
+        "city": "El Calafate",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Beer & Wine",
+        "Wi-Fi",
+        "Spirits & Liquor",
+        "Snacks",
+        "Flight Monitors",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -50.2839038,
+      "longitude": -72.0537408,
+      "url": "https://airportloungelist.com/lounges/w-lounge-el-calafate-fte-main-terminal"
+    },
+    {
+      "slug": "iguazu-by-amae-lounge-igr-main-terminal",
+      "name": "Iguazu by AMAE Lounge",
+      "airport": {
+        "iata": "IGR",
+        "name": "Cataratas del Iguazú International Airport",
+        "city": "Iguazu",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Non-Smoking",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Telephones",
+        "Flight Monitors",
+        "Internet Terminals"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -25.731866,
+      "longitude": -54.475937699999996,
+      "url": "https://airportloungelist.com/lounges/iguazu-by-amae-lounge-igr-main-terminal"
+    },
+    {
+      "slug": "jujuy-by-amae-lounge-juj-main-terminal",
+      "name": "Jujuy by AMAE Lounge",
+      "airport": {
+        "iata": "JUJ",
+        "name": "Gobernador Horacio Guzmán International Airport",
+        "city": "Jujuy",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Non-Smoking",
+        "TVs",
+        "Flight Monitors"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -24.3857407,
+      "longitude": -65.094081,
+      "url": "https://airportloungelist.com/lounges/jujuy-by-amae-lounge-juj-main-terminal"
+    },
+    {
+      "slug": "mendoza-by-amae-lounge-mdz-domestic-terminal",
+      "name": "Mendoza by AMAE Lounge",
+      "airport": {
+        "iata": "MDZ",
+        "name": "Governor Francisco Gabrielli International Airport",
+        "city": "Mendoza",
+        "country": "Argentina"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Telephones",
+        "Newspapers & Magazines",
+        "Beer & Wine",
+        "Private Rooms",
+        "Spirits & Liquor",
+        "TVs",
+        "Snacks",
+        "Showers",
+        "Internet Terminals"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -32.8277363,
+      "longitude": -68.79843799999999,
+      "url": "https://airportloungelist.com/lounges/mendoza-by-amae-lounge-mdz-domestic-terminal"
+    },
+    {
+      "slug": "salta-by-amae-lounge-sla-main-terminal",
+      "name": "Salta by AMAE Lounge",
+      "airport": {
+        "iata": "SLA",
+        "name": "Martín Miguel de Güemes International Airport",
+        "city": "Salta",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "Beer & Wine",
+        "Spirits & Liquor",
+        "TVs",
+        "Snacks"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -24.8441679,
+      "longitude": -65.4789921,
+      "url": "https://airportloungelist.com/lounges/salta-by-amae-lounge-sla-main-terminal"
+    },
+    {
+      "slug": "aeropuertos-vip-club-lounge-closed-for-renovation-brc",
+      "name": "Aeropuertos VIP Club Lounge (Closed For Renovation)",
+      "airport": {
+        "iata": "BRC",
+        "name": "San Carlos de Bariloche Airport",
+        "city": "San Carlos de Bariloche",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Private Rooms",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -41.1462298,
+      "longitude": -71.1613528,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-lounge-closed-for-renovation-brc"
+    },
+    {
+      "slug": "aeropuertos-vip-club-lounge-luq",
+      "name": "Aeropuertos VIP Club Lounge",
+      "airport": {
+        "iata": "LUQ",
+        "name": "Brigadier Mayor César Raúl Ojeda Airport",
+        "city": "San Luis",
+        "country": "Argentina"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Private Rooms",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -33.2752145,
+      "longitude": -66.35077129999999,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-lounge-luq"
+    },
+    {
+      "slug": "w-lounge-trelew-rel-main-terminal",
+      "name": "W Lounge Trelew",
+      "airport": {
+        "iata": "REL",
+        "name": "Almirante Marco Andrés Zar Airport",
+        "city": "Trelew",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Telephones",
+        "Newspapers & Magazines",
+        "Flight Monitors",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -43.2094338,
+      "longitude": -65.2838171,
+      "url": "https://airportloungelist.com/lounges/w-lounge-trelew-rel-main-terminal"
+    },
+    {
+      "slug": "w-lounge-ushuaia-ush-main-terminal",
+      "name": "W Lounge Ushuaia",
+      "airport": {
+        "iata": "USH",
+        "name": "Ushuaia - Malvinas Argentinas International Airport",
+        "city": "Ushuaia",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Beer & Wine",
+        "Wi-Fi",
+        "Snacks",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -54.8396251,
+      "longitude": -68.3122477,
+      "url": "https://airportloungelist.com/lounges/w-lounge-ushuaia-ush-main-terminal"
+    },
+    {
+      "slug": "converse-bank-business-lounge-evn",
+      "name": "Converse Bank Business Lounge",
+      "airport": {
+        "iata": "EVN",
+        "name": "Zvartnots Yerevan International Airport",
+        "city": "Yerevan",
+        "country": "Armenia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Smoking Area",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Priority Pass",
+        "DragonPass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/9o3UsM38ej0/maxres2.jpg",
+      "latitude": 40.1519629,
+      "longitude": 44.399279,
+      "url": "https://airportloungelist.com/lounges/converse-bank-business-lounge-evn"
+    },
+    {
+      "slug": "international-vip-lounge-gate-2-aua",
+      "name": "International VIP Lounge (Gate 2)",
+      "airport": {
+        "iata": "AUA",
+        "name": "Queen Beatrix International Airport",
+        "city": "Aruba",
+        "country": "Aruba"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": 12.503846099999999,
+      "longitude": -70.0099378,
+      "url": "https://airportloungelist.com/lounges/international-vip-lounge-gate-2-aua"
+    },
+    {
+      "slug": "international-vip-lounge-gate-8-aua",
+      "name": "International VIP Lounge (Gate 8)",
+      "airport": {
+        "iata": "AUA",
+        "name": "Queen Beatrix International Airport",
+        "city": "Aruba",
+        "country": "Aruba"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Children's Area",
+        "Conference Rooms",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/9o3UsM38ej0/maxres2.jpg",
+      "latitude": 12.503846099999999,
+      "longitude": -70.0099378,
+      "url": "https://airportloungelist.com/lounges/international-vip-lounge-gate-8-aua"
+    },
+    {
+      "slug": "plaza-premium-lounge-adl",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "ADL",
+        "name": "Adelaide International Airport",
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Printers & Copiers"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/mVTgJdvy1kQ/maxres2.jpg",
+      "latitude": -34.938567299999995,
+      "longitude": 138.53815179999998,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-adl"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-adl-domestic-terminal",
+      "name": "Plaza Premium Lounge (Domestic)",
+      "airport": {
+        "iata": "ADL",
+        "name": "Adelaide International Airport",
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "American Express Platinum",
+        "Priority Pass",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -34.938567299999995,
+      "longitude": 138.53815179999998,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-adl-domestic-terminal"
+    },
+    {
+      "slug": "the-rex-lounge-adl",
+      "name": "The Rex Lounge",
+      "airport": {
+        "iata": "ADL",
+        "name": "Adelaide International Airport",
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club",
+        "Rex Flyer Status"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/GMavvJFnc9o/maxres2.jpg",
+      "latitude": -34.937111699999996,
+      "longitude": 138.5403936,
+      "url": "https://airportloungelist.com/lounges/the-rex-lounge-adl"
+    },
+    {
+      "slug": "corretto-cafe-bar-bne",
+      "name": "Corretto Cafe & Bar",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/-JMFlIhy1IQ/maxres2.jpg",
+      "latitude": -27.4037704,
+      "longitude": 153.1099472,
+      "url": "https://airportloungelist.com/lounges/corretto-cafe-bar-bne"
+    },
+    {
+      "slug": "escape-lounge-bne-international-terminal",
+      "name": "Escape Lounge",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -27.404136599999998,
+      "longitude": 153.1098859,
+      "url": "https://airportloungelist.com/lounges/escape-lounge-bne-international-terminal"
+    },
+    {
+      "slug": "graze-grill-bar-bne",
+      "name": "Graze Grill & Bar",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/ElLFiCNAHpU/maxres2.jpg",
+      "latitude": -27.383101699999997,
+      "longitude": 153.12202689999998,
+      "url": "https://airportloungelist.com/lounges/graze-grill-bar-bne"
+    },
+    {
+      "slug": "merlo-caffe-bne",
+      "name": "Merlo Caffe",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/_oHf5SH58gE/maxres2.jpg",
+      "latitude": -27.3838506,
+      "longitude": 153.1205802,
+      "url": "https://airportloungelist.com/lounges/merlo-caffe-bne"
+    },
+    {
+      "slug": "escape-lounge-cns-international-terminal",
+      "name": "Escape Lounge",
+      "airport": {
+        "iata": "CNS",
+        "name": "Cairns Airport",
+        "city": "Cairns",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -16.873085,
+      "longitude": 145.75552439999998,
+      "url": "https://airportloungelist.com/lounges/escape-lounge-cns-international-terminal"
+    },
+    {
+      "slug": "reef-lounge-cns",
+      "name": "Reef Lounge",
+      "airport": {
+        "iata": "CNS",
+        "name": "Cairns Airport",
+        "city": "Cairns",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Smoking Area",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/xpDz2mlOSQg/maxres2.jpg",
+      "latitude": -16.8727178,
+      "longitude": 145.75593369999999,
+      "url": "https://airportloungelist.com/lounges/reef-lounge-cns"
+    },
+    {
+      "slug": "capital-brewing-co-taphouse-cbr",
+      "name": "Capital Brewing Co Taphouse",
+      "airport": {
+        "iata": "CBR",
+        "name": "Canberra International Airport",
+        "city": "Canberra",
+        "country": "Australia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/0TdWE4VrQtE/maxres2.jpg",
+      "latitude": -35.3075232,
+      "longitude": 149.1907716,
+      "url": "https://airportloungelist.com/lounges/capital-brewing-co-taphouse-cbr"
+    },
+    {
+      "slug": "city-hill-coffee-cbr",
+      "name": "City Hill Coffee",
+      "airport": {
+        "iata": "CBR",
+        "name": "Canberra International Airport",
+        "city": "Canberra",
+        "country": "Australia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/bYimdgaA-1Q/maxres2.jpg",
+      "latitude": -35.3072066,
+      "longitude": 149.1906067,
+      "url": "https://airportloungelist.com/lounges/city-hill-coffee-cbr"
+    },
+    {
+      "slug": "the-rex-lounge-cbr",
+      "name": "The Rex Lounge",
+      "airport": {
+        "iata": "CBR",
+        "name": "Canberra International Airport",
+        "city": "Canberra",
+        "country": "Australia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club",
+        "Rex Flyer Status"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Dln3G6wur70/maxres2.jpg",
+      "latitude": -35.306837699999996,
+      "longitude": 149.1901705,
+      "url": "https://airportloungelist.com/lounges/the-rex-lounge-cbr"
+    },
+    {
+      "slug": "vip-lounge-hti",
+      "name": "VIP Lounge",
+      "airport": {
+        "iata": "HTI",
+        "name": "Great Barrier Reef Airport",
+        "city": "Hamilton Island",
+        "country": "Australia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/ECNKrrrexxk/maxres2.jpg",
+      "latitude": -20.3516823,
+      "longitude": 148.9487532,
+      "url": "https://airportloungelist.com/lounges/vip-lounge-hti"
+    },
+    {
+      "slug": "saffire-freycinet-airport-lounge-hba",
+      "name": "Saffire Freycinet Airport Lounge",
+      "airport": {
+        "iata": "HBA",
+        "name": "Hobart Airport",
+        "city": "Hobart",
+        "country": "Australia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/5fQq86-TFwI/maxres2.jpg",
+      "latitude": -42.836451,
+      "longitude": 147.50657,
+      "url": "https://airportloungelist.com/lounges/saffire-freycinet-airport-lounge-hba"
+    },
+    {
+      "slug": "bar-pulpo-by-movida-mel",
+      "name": "Bar Pulpo by Movida",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/3tafccINRuM/maxres2.jpg",
+      "latitude": -37.668458099999995,
+      "longitude": 144.84636519999998,
+      "url": "https://airportloungelist.com/lounges/bar-pulpo-by-movida-mel"
+    },
+    {
+      "slug": "cafe-sol-mel",
+      "name": "Cafe Sol",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/XMadgyRrYaM/maxres2.jpg",
+      "latitude": -37.6689108,
+      "longitude": 144.8475666,
+      "url": "https://airportloungelist.com/lounges/cafe-sol-mel"
+    },
+    {
+      "slug": "quikshots-mel",
+      "name": "Quikshots",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 4",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/fNO5oBqcgoU/maxres2.jpg",
+      "latitude": -37.6721761,
+      "longitude": 144.8482832,
+      "url": "https://airportloungelist.com/lounges/quikshots-mel"
+    },
+    {
+      "slug": "the-house-by-aspire-airport-lounges-mel",
+      "name": "The House by Aspire Airport Lounges",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/mvmF2AhXGEA/maxres2.jpg",
+      "latitude": -37.6683801,
+      "longitude": 144.8463611,
+      "url": "https://airportloungelist.com/lounges/the-house-by-aspire-airport-lounges-mel"
+    },
+    {
+      "slug": "the-rex-lounge-mel",
+      "name": "The Rex Lounge",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 4",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Beer & Wine",
+        "Newspapers & Magazines",
+        "TVs",
+        "Conference Rooms",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club",
+        "Rex Flyer Status"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/1kOH26zq3CQ/maxres2.jpg",
+      "latitude": -37.6734012,
+      "longitude": 144.8484547,
+      "url": "https://airportloungelist.com/lounges/the-rex-lounge-mel"
+    },
+    {
+      "slug": "urban-provodore-mel",
+      "name": "Urban Provodore",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/fNO5oBqcgoU/maxres2.jpg",
+      "latitude": -37.668227099999996,
+      "longitude": 144.8462174,
+      "url": "https://airportloungelist.com/lounges/urban-provodore-mel"
+    },
+    {
+      "slug": "international-aspire-lounge-per-t1-international",
+      "name": "International Aspire Lounge",
+      "airport": {
+        "iata": "PER",
+        "name": "Perth Airport",
+        "city": "Perth",
+        "country": "Australia"
+      },
+      "terminal": "T1 International",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "Paid"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/4tF9E073Z84/maxres2.jpg",
+      "latitude": -31.9405848,
+      "longitude": 115.9742656,
+      "url": "https://airportloungelist.com/lounges/international-aspire-lounge-per-t1-international"
+    },
+    {
+      "slug": "bar-roma-syd",
+      "name": "Bar Roma",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 3 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Flight Monitors",
+        "Smoking Area",
+        "Beer & Wine"
+      ],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/V1R4ifJARHM/maxres2.jpg",
+      "latitude": -33.9393482,
+      "longitude": 151.1651971,
+      "url": "https://airportloungelist.com/lounges/bar-roma-syd"
+    },
+    {
+      "slug": "bistro-2020-bar-syd",
+      "name": "Bistro 2020 & Bar",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/4kxVvWSU_2E/maxres2.jpg",
+      "latitude": -33.934362199999995,
+      "longitude": 151.1787976,
+      "url": "https://airportloungelist.com/lounges/bistro-2020-bar-syd"
+    },
+    {
+      "slug": "mach2-syd",
+      "name": "Mach2",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/cOU6N5WwWd8/maxres2.jpg",
+      "latitude": -33.937697799999995,
+      "longitude": 151.1659374,
+      "url": "https://airportloungelist.com/lounges/mach2-syd"
+    },
+    {
+      "slug": "peroni-bar-syd",
+      "name": "Peroni Bar",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/BUjHcLsi-Tg/maxres2.jpg",
+      "latitude": -33.9346848,
+      "longitude": 151.1662404,
+      "url": "https://airportloungelist.com/lounges/peroni-bar-syd"
+    },
+    {
+      "slug": "the-house-by-aspire-airport-lounges-syd",
+      "name": "The House by Aspire Airport Lounges",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Conference Rooms",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/V1R4ifJARHM/maxres2.jpg",
+      "latitude": -33.938259099999996,
+      "longitude": 151.1656988,
+      "url": "https://airportloungelist.com/lounges/the-house-by-aspire-airport-lounges-syd"
+    },
+    {
+      "slug": "the-rex-lounge-syd",
+      "name": "The Rex Lounge",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Conference Rooms",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club",
+        "Rex Flyer Status"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Dln3G6wur70/maxres2.jpg",
+      "latitude": -33.9340173,
+      "longitude": 151.1782314,
+      "url": "https://airportloungelist.com/lounges/the-rex-lounge-syd"
+    }
+  ]
+}

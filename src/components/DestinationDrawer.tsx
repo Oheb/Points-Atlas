@@ -1,5 +1,7 @@
-import { X, ExternalLink, Clock, ArrowRight, AlertCircle, Calendar, Sparkles } from 'lucide-react';
-import type { AirportMeta, ComputedItinerary, DestinationSummary } from '../types';
+import { X, ExternalLink, Clock, ArrowRight, AlertCircle, Calendar, Sparkles, Armchair, Info } from 'lucide-react';
+import type { AirportMeta, AmexCardId, ComputedItinerary, DestinationSummary } from '../types';
+import { AMEX_CARD_BY_ID, LOUNGE_TYPE_INFO } from '../data/loungeInfo';
+import { filterLounges, getLoungesAtAirport, groupLoungesByType } from '../utils/lounges';
 import { formatDistance, formatDuration } from '../utils/geo';
 
 interface DestinationDrawerProps {
@@ -8,6 +10,7 @@ interface DestinationDrawerProps {
   airports: Record<string, AirportMeta>;
   distanceUnit: 'mi' | 'km';
   onOpenDirectBuilder: (originCode: string, destCode: string) => void;
+  amexCardFilter?: AmexCardId | 'all';
 }
 
 function ItineraryCard({
@@ -133,12 +136,17 @@ export function DestinationDrawer({
   airports,
   distanceUnit,
   onOpenDirectBuilder,
+  amexCardFilter = 'all',
 }: DestinationDrawerProps) {
   if (!destination) return null;
 
   const nonstops = destination.itineraries.filter((i) => i.stops === 0);
   const oneStops = destination.itineraries.filter((i) => i.stops === 1);
   const twoStops = destination.itineraries.filter((i) => i.stops === 2);
+
+  const allLounges = getLoungesAtAirport(destination.code);
+  const eligibleLounges = filterLounges(allLounges, amexCardFilter, []);
+  const groupedLounges = groupLoungesByType(allLounges);
 
   return (
     <div className="fixed inset-0 z-50 flex justify-end bg-[#141C24]/30 backdrop-blur-[2px]" onClick={onClose}>
@@ -244,6 +252,126 @@ export function DestinationDrawer({
               </div>
             </section>
           )}
+
+          {/* Amex Global Lounge Collection Section */}
+          <section className="border-t border-[#E2E5EA] pt-4">
+            <div className="mb-2.5 flex items-center justify-between gap-2">
+              <h3 className="flex items-center gap-2 font-mono text-[10px] font-bold uppercase tracking-wider text-[#0058A8]">
+                <Armchair className="h-3.5 w-3.5" />
+                Amex Global Lounge Collection · U.S. Cards ({allLounges.length})
+              </h3>
+              {amexCardFilter !== 'all' && (
+                <span className="rounded-full bg-[#F0F2F5] px-2 py-0.5 text-[10px] font-semibold text-[#334155]">
+                  Filter: {AMEX_CARD_BY_ID[amexCardFilter].shortName}
+                </span>
+              )}
+            </div>
+
+            {amexCardFilter === 'gold' && (
+              <div className="mb-2.5 flex items-start gap-2 rounded-xl border border-[#FDE68A] bg-[#FFFBEB] p-3 text-[11px] text-[#92400E]">
+                <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#B45309]" />
+                <span>
+                  The <strong>U.S. American Express® Gold Card</strong> does not include complimentary access to any airport lounges listed below.
+                </span>
+              </div>
+            )}
+
+            {allLounges.length === 0 ? (
+              <div className="rounded-xl border border-[#E2E5EA] bg-white px-3.5 py-3 text-xs text-[#64748B]">
+                No U.S. Amex Global Lounge Collection lounges in our compiled directory for {destination.code}. Check the official Amex Lounge Finder before travel for smaller regional Priority Pass partner lounges.
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {amexCardFilter !== 'all' && amexCardFilter !== 'gold' && eligibleLounges.length === 0 && (
+                  <div className="rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] px-3 py-2 text-[11px] text-[#475569]">
+                    None of the {allLounges.length} lounges at {destination.code} are eligible with{' '}
+                    <strong>{AMEX_CARD_BY_ID[amexCardFilter].shortName}</strong>. Showing other U.S. GLC options below for comparison.
+                  </div>
+                )}
+
+                {groupedLounges.map(({ type, items }) => {
+                  const meta = LOUNGE_TYPE_INFO[type];
+                  return (
+                    <div key={type} className="space-y-1.5">
+                      <div className="flex items-center gap-1.5 text-[11px] font-semibold text-[#141C24]">
+                        <span
+                          className="h-2 w-2 rounded-full"
+                          style={{ backgroundColor: meta.color }}
+                        />
+                        <span>{meta.name}</span>
+                        <span className="font-mono text-[10px] text-[#64748B]">({items.length})</span>
+                      </div>
+
+                      {items.map((lg) => {
+                        const cardMatches =
+                          amexCardFilter === 'all' ||
+                          (amexCardFilter !== 'gold' && lg.eligibleCards.includes(amexCardFilter));
+                        return (
+                          <div
+                            key={lg.id}
+                            className={`rounded-xl border bg-white p-3 text-xs transition-opacity ${
+                              cardMatches ? 'border-[#E2E5EA]' : 'border-[#EDF0F3] opacity-55'
+                            }`}
+                          >
+                            <div className="flex items-start justify-between gap-2">
+                              <div className="min-w-0">
+                                <div className="font-semibold text-[#141C24]">{lg.name}</div>
+                                <div className="mt-0.5 text-[11px] text-[#52606D]">
+                                  {lg.terminal}
+                                  {lg.airside !== undefined && (
+                                    <span className="ml-1.5 rounded bg-[#F0F2F5] px-1.5 py-0.5 font-mono text-[9px] font-semibold text-[#475569]">
+                                      {lg.airside ? 'Airside' : 'Landside'}
+                                    </span>
+                                  )}
+                                </div>
+                              </div>
+                              {lg.url && (
+                                <a
+                                  href={lg.url}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className="shrink-0 text-[10px] font-semibold text-[#006FCF] hover:underline"
+                                >
+                                  Details ↗
+                                </a>
+                              )}
+                            </div>
+
+                            {lg.airlineRule && (
+                              <div className="mt-1.5 text-[10px] font-medium text-[#991B1B]">
+                                Rule: {lg.airlineRule}
+                              </div>
+                            )}
+                            {lg.notes && (
+                              <div className="mt-1 text-[10px] leading-relaxed text-[#64748B]">
+                                {lg.notes}
+                              </div>
+                            )}
+
+                            <div className="mt-2 flex flex-wrap items-center gap-1">
+                              {lg.eligibleCards.map((cid) => (
+                                <span
+                                  key={cid}
+                                  className="rounded px-1.5 py-0.5 font-mono text-[9px] font-bold text-white"
+                                  style={{ backgroundColor: AMEX_CARD_BY_ID[cid].accent }}
+                                  title={AMEX_CARD_BY_ID[cid].name}
+                                >
+                                  {AMEX_CARD_BY_ID[cid].shortName}
+                                </span>
+                              ))}
+                              <span className="rounded border border-dashed border-[#CBD5E1] px-1.5 py-0.5 font-mono text-[9px] text-[#94A3B8]">
+                                No Gold
+                              </span>
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </section>
 
           <p className="rounded-xl border border-[#E2E5EA] bg-white/70 p-3 text-[11px] leading-relaxed text-[#64748B]">
             Transfer ratios reflect standard U.S. American Express Membership Rewards rates (verify your regional card portal before transferring). Estimated flight times are calculated from great-circle distance and include a typical 95-minute buffer per layover. Points Atlas never displays prices or processes bookings — clicking <strong>Book</strong> opens the airline’s main booking page so you can enter your route, dates, cabin class, and award search option.

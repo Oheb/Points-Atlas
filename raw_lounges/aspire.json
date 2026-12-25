@@ -1,0 +1,1378 @@
+{
+  "network": {
+    "slug": "aspire",
+    "name": "Aspire Lounges",
+    "description": "Independent lounge brand operating across airports in Europe and North America."
+  },
+  "airport": null,
+  "lounge_count": 47,
+  "page": 1,
+  "per_page": 50,
+  "lounges": [
+    {
+      "slug": "aspire-airport-lounge-bne",
+      "name": "Aspire Airport Lounge",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/XLLGjhQvKts/maxres2.jpg",
+      "latitude": -27.401587799999998,
+      "longitude": 153.1116596,
+      "url": "https://airportloungelist.com/lounges/aspire-airport-lounge-bne"
+    },
+    {
+      "slug": "the-house-by-aspire-airport-lounges-mel",
+      "name": "The House by Aspire Airport Lounges",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/mvmF2AhXGEA/maxres2.jpg",
+      "latitude": -37.6683801,
+      "longitude": 144.8463611,
+      "url": "https://airportloungelist.com/lounges/the-house-by-aspire-airport-lounges-mel"
+    },
+    {
+      "slug": "international-aspire-lounge-per-t1-international",
+      "name": "International Aspire Lounge",
+      "airport": {
+        "iata": "PER",
+        "name": "Perth Airport",
+        "city": "Perth",
+        "country": "Australia"
+      },
+      "terminal": "T1 International",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "Paid"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/4tF9E073Z84/maxres2.jpg",
+      "latitude": -31.9405848,
+      "longitude": 115.9742656,
+      "url": "https://airportloungelist.com/lounges/international-aspire-lounge-per-t1-international"
+    },
+    {
+      "slug": "the-house-by-aspire-airport-lounges-syd",
+      "name": "The House by Aspire Airport Lounges",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Conference Rooms",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/V1R4ifJARHM/maxres2.jpg",
+      "latitude": -33.938259099999996,
+      "longitude": 151.1656988,
+      "url": "https://airportloungelist.com/lounges/the-house-by-aspire-airport-lounges-syd"
+    },
+    {
+      "slug": "aspire-westjet-garden-lounge-yyc-concourse-e",
+      "name": "Aspire WestJet Garden Lounge",
+      "airport": {
+        "iata": "YYC",
+        "name": "Calgary International Airport",
+        "city": "Calgary",
+        "country": "Canada"
+      },
+      "terminal": "Concourse E",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "WestJet Business Class",
+        "Priority Pass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 51.1303822,
+      "longitude": -114.0104108,
+      "url": "https://airportloungelist.com/lounges/aspire-westjet-garden-lounge-yyc-concourse-e"
+    },
+    {
+      "slug": "aspire-salon-lounge-yow-main-terminal",
+      "name": "Aspire Salon Lounge",
+      "airport": {
+        "iata": "YOW",
+        "name": "Ottawa Macdonald-Cartier International Airport",
+        "city": "Ottawa",
+        "country": "Canada"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Conference Rooms",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Premium Food",
+        "TVs",
+        "Printers & Copiers",
+        "Snacks"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 45.3215405,
+      "longitude": -75.6666438,
+      "url": "https://airportloungelist.com/lounges/aspire-salon-lounge-yow-main-terminal"
+    },
+    {
+      "slug": "aspire-executive-lounge-cph-terminal-2",
+      "name": "Aspire Executive Lounge",
+      "airport": {
+        "iata": "CPH",
+        "name": "Copenhagen Airport",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 55.6289278,
+      "longitude": 12.644684699999999,
+      "url": "https://airportloungelist.com/lounges/aspire-executive-lounge-cph-terminal-2"
+    },
+    {
+      "slug": "aspire-lounge-cph",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "CPH",
+        "name": "Copenhagen Airport",
+        "city": "Copenhagen",
+        "country": "Denmark"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "Smoking Area",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/CKhki8qcKOg/maxres2.jpg",
+      "latitude": 55.6289278,
+      "longitude": 12.644684699999999,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-cph"
+    },
+    {
+      "slug": "aspire-lounge-gate-13-hel",
+      "name": "Aspire Lounge (Gate 13)",
+      "airport": {
+        "iata": "HEL",
+        "name": "Helsinki-Vantaa Airport",
+        "city": "Helsinki",
+        "country": "Finland"
+      },
+      "terminal": "Terminal 2, Schengen",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/QVJeMZOgliQ/maxres2.jpg",
+      "latitude": 60.3156438,
+      "longitude": 24.9716898,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-gate-13-hel"
+    },
+    {
+      "slug": "aspire-lounge-gate-27-hel",
+      "name": "Aspire Lounge (Gate 27)",
+      "airport": {
+        "iata": "HEL",
+        "name": "Helsinki-Vantaa Airport",
+        "city": "Helsinki",
+        "country": "Finland"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/e8ehneJvRmo/maxres2.jpg",
+      "latitude": 60.3188374,
+      "longitude": 24.966887099999997,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-gate-27-hel"
+    },
+    {
+      "slug": "op-lounge-by-aspire-hel-main-terminal",
+      "name": "OP Lounge by Aspire",
+      "airport": {
+        "iata": "HEL",
+        "name": "Helsinki-Vantaa Airport",
+        "city": "Helsinki",
+        "country": "Finland"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Ech6-xnArKQ/maxres2.jpg",
+      "latitude": 60.31941429999999,
+      "longitude": 24.9681198,
+      "url": "https://airportloungelist.com/lounges/op-lounge-by-aspire-hel-main-terminal"
+    },
+    {
+      "slug": "aspire-lounge-tel-aviv-tlv-terminal-3",
+      "name": "Aspire Lounge Tel Aviv",
+      "airport": {
+        "iata": "TLV",
+        "name": "Ben Gurion Airport",
+        "city": "Tel Aviv-Yafo",
+        "country": "Israel"
+      },
+      "terminal": "Terminal 3",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/7AvE4wfSIBo/maxres2.jpg",
+      "latitude": 32.000446499999995,
+      "longitude": 34.8706095,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-tel-aviv-tlv-terminal-3"
+    },
+    {
+      "slug": "aspire-executive-lounge-vce-main-terminal",
+      "name": "Aspire Executive Lounge",
+      "airport": {
+        "iata": "VCE",
+        "name": "Venice Marco Polo Airport",
+        "city": "Venice",
+        "country": "Italy"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Spirits & Liquor",
+        "Conference Rooms",
+        "Snacks",
+        "Newspapers & Magazines",
+        "Telephones",
+        "TVs",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 45.5046986,
+      "longitude": 12.3402402,
+      "url": "https://airportloungelist.com/lounges/aspire-executive-lounge-vce-main-terminal"
+    },
+    {
+      "slug": "valerio-catullo-lounge-by-aspire-vrn",
+      "name": "Valerio Catullo Lounge by Aspire",
+      "airport": {
+        "iata": "VRN",
+        "name": "Verona Villafranca Airport",
+        "city": "Verona",
+        "country": "Italy"
+      },
+      "terminal": "Main Terminal, lower departures level, near the B gates",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Beer & Wine",
+        "Showers",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Day Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": null,
+      "longitude": null,
+      "url": "https://airportloungelist.com/lounges/valerio-catullo-lounge-by-aspire-vrn"
+    },
+    {
+      "slug": "aspire-lounge-nbo",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "NBO",
+        "name": "Jomo Kenyatta International Airport",
+        "city": "Nairobi",
+        "country": "Kenya"
+      },
+      "terminal": "Terminal 1B",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/vlkEKBxn1Qg/maxres2.jpg",
+      "latitude": -1.3315412,
+      "longitude": 36.9243739,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-nbo"
+    },
+    {
+      "slug": "aspire-executive-lounge-casablanca-cmn-terminal-2",
+      "name": "Aspire Executive Lounge Casablanca",
+      "airport": {
+        "iata": "CMN",
+        "name": "Casablanca Mohammed V International Airport",
+        "city": "Casablanca",
+        "country": "Morocco"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "Paid entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/sbJPyv2yexs/maxres2.jpg",
+      "latitude": 33.3739234,
+      "longitude": -7.5804051999999995,
+      "url": "https://airportloungelist.com/lounges/aspire-executive-lounge-casablanca-cmn-terminal-2"
+    },
+    {
+      "slug": "casablanca-aspire-lounge-cmn-terminal-1",
+      "name": "Casablanca Aspire Lounge",
+      "airport": {
+        "iata": "CMN",
+        "name": "Casablanca Mohammed V International Airport",
+        "city": "Casablanca",
+        "country": "Morocco"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "Paid entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/sbJPyv2yexs/maxres2.jpg",
+      "latitude": 33.3739234,
+      "longitude": -7.5804051999999995,
+      "url": "https://airportloungelist.com/lounges/casablanca-aspire-lounge-cmn-terminal-1"
+    },
+    {
+      "slug": "dakhla-aspire-executive-lounge-vil",
+      "name": "Dakhla Aspire Executive Lounge",
+      "airport": {
+        "iata": "VIL",
+        "name": "Dakhla Airport",
+        "city": "Dakhla",
+        "country": "Morocco"
+      },
+      "terminal": "Main Terminal, at Gate 5",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Beer & Wine",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Day Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": null,
+      "longitude": null,
+      "url": "https://airportloungelist.com/lounges/dakhla-aspire-executive-lounge-vil"
+    },
+    {
+      "slug": "oujda-aspire-lounge-oud-main-terminal",
+      "name": "Oujda Aspire Lounge",
+      "airport": {
+        "iata": "OUD",
+        "name": "Angads Airport",
+        "city": "Oujda",
+        "country": "Morocco"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Non-Smoking",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Spirits & Liquor",
+        "Snacks",
+        "Newspapers & Magazines",
+        "Telephones",
+        "TVs",
+        "Flight Monitors"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 34.7868237,
+      "longitude": -1.9401065,
+      "url": "https://airportloungelist.com/lounges/oujda-aspire-lounge-oud-main-terminal"
+    },
+    {
+      "slug": "aspire-lounge-tng-main-terminal",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "TNG",
+        "name": "Tangier Ibn Battouta Airport",
+        "city": "Tangier",
+        "country": "Morocco"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Snacks",
+        "Beer & Wine",
+        "Telephones"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 35.7259184,
+      "longitude": -5.911131500000001,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-tng-main-terminal"
+    },
+    {
+      "slug": "aspire-lounge-26-schengen-ams",
+      "name": "Aspire Lounge (26) (Schengen)",
+      "airport": {
+        "iata": "AMS",
+        "name": "Amsterdam Schiphol Airport",
+        "city": "Amsterdam",
+        "country": "Netherlands"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/QQM9SzXaOQI/maxres2.jpg",
+      "latitude": 52.308637499999996,
+      "longitude": 4.7648803,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-26-schengen-ams"
+    },
+    {
+      "slug": "aspire-lounge-41-non-schengen-closed-temp-lounge-available-see-notes-ams",
+      "name": "Aspire Lounge (41) (Non-Schengen) (Closed, Temp Lounge Available, See Notes)",
+      "airport": {
+        "iata": "AMS",
+        "name": "Amsterdam Schiphol Airport",
+        "city": "Amsterdam",
+        "country": "Netherlands"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/PS0Lrg3LIhg/maxres2.jpg",
+      "latitude": 52.3094496,
+      "longitude": 4.7655517,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-41-non-schengen-closed-temp-lounge-available-see-notes-ams"
+    },
+    {
+      "slug": "aspire-lounge-ein",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "EIN",
+        "name": "Eindhoven Airport",
+        "city": "Eindhoven",
+        "country": "Netherlands"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/MYygAUb67bs/maxres2.jpg",
+      "latitude": 51.45045,
+      "longitude": 5.3784285,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-ein"
+    },
+    {
+      "slug": "aspire-lounge-jnb",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "JNB",
+        "name": "O. R. Tambo International Airport",
+        "city": "Johannesburg",
+        "country": "South Africa"
+      },
+      "terminal": "International Terminal A",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/fmR9ZhO-pVo/maxres2.jpg",
+      "latitude": -26.1294705,
+      "longitude": 28.233338099999997,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-jnb"
+    },
+    {
+      "slug": "aspire-crystal-lounge-gva",
+      "name": "Aspire Crystal Lounge",
+      "airport": {
+        "iata": "GVA",
+        "name": "Geneva International Airport",
+        "city": "Geneva",
+        "country": "Switzerland"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/omzQbhBwlQU/maxres2.jpg",
+      "latitude": 46.2303279,
+      "longitude": 6.1074451,
+      "url": "https://airportloungelist.com/lounges/aspire-crystal-lounge-gva"
+    },
+    {
+      "slug": "aspire-lounge-zrh",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "ZRH",
+        "name": "Zurich Airport",
+        "city": "Zurich",
+        "country": "Switzerland"
+      },
+      "terminal": "Terminal E",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/pYvidoYKYhU/maxres2.jpg",
+      "latitude": 47.461193099999996,
+      "longitude": 8.5548225,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-zrh"
+    },
+    {
+      "slug": "suite-by-aspire-zrh-dock-e",
+      "name": "Suite by Aspire",
+      "airport": {
+        "iata": "ZRH",
+        "name": "Zurich Airport",
+        "city": "Zurich",
+        "country": "Switzerland"
+      },
+      "terminal": "Dock E",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Yjrfm9Kcbt8/maxres2.jpg",
+      "latitude": 47.4515197,
+      "longitude": 8.560853,
+      "url": "https://airportloungelist.com/lounges/suite-by-aspire-zrh-dock-e"
+    },
+    {
+      "slug": "aspire-lounge-bhd",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "BHD",
+        "name": "Belfast City Airport",
+        "city": "Belfast",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/fspB5Ubw4uY/maxres2.jpg",
+      "latitude": 54.6141995,
+      "longitude": -5.8715297,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-bhd"
+    },
+    {
+      "slug": "aspire-lounge-bhx",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "BHX",
+        "name": "Birmingham Airport",
+        "city": "Birmingham",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/nXOai7e9TJM/maxres2.jpg",
+      "latitude": 52.4527581,
+      "longitude": -1.7344642,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-bhx"
+    },
+    {
+      "slug": "club-aspire-south-bhx",
+      "name": "Club Aspire (South)",
+      "airport": {
+        "iata": "BHX",
+        "name": "Birmingham Airport",
+        "city": "Birmingham",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/nXOai7e9TJM/maxres2.jpg",
+      "latitude": 52.4527581,
+      "longitude": -1.7344642,
+      "url": "https://airportloungelist.com/lounges/club-aspire-south-bhx"
+    },
+    {
+      "slug": "luxe-by-aspire-bhx-main-terminal",
+      "name": "Luxe by Aspire",
+      "airport": {
+        "iata": "BHX",
+        "name": "Birmingham Airport",
+        "city": "Birmingham",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Walk Up Entry",
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/nXOai7e9TJM/maxres2.jpg",
+      "latitude": 52.4527581,
+      "longitude": -1.7344642,
+      "url": "https://airportloungelist.com/lounges/luxe-by-aspire-bhx-main-terminal"
+    },
+    {
+      "slug": "suite-by-aspire-bhx-main-terminal",
+      "name": "Suite by Aspire",
+      "airport": {
+        "iata": "BHX",
+        "name": "Birmingham Airport",
+        "city": "Birmingham",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/nXOai7e9TJM/maxres2.jpg",
+      "latitude": 52.4527581,
+      "longitude": -1.7344642,
+      "url": "https://airportloungelist.com/lounges/suite-by-aspire-bhx-main-terminal"
+    },
+    {
+      "slug": "aspire-lounge-gate-16-edi",
+      "name": "Aspire Lounge (Gate 16)",
+      "airport": {
+        "iata": "EDI",
+        "name": "Edinburgh Airport",
+        "city": "Edinburgh",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/SuBVCPF9dFI/maxres2.jpg",
+      "latitude": 55.9491598,
+      "longitude": -3.3616699,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-gate-16-edi"
+    },
+    {
+      "slug": "aspire-lounge-gate-4-edi",
+      "name": "Aspire Lounge (Gate 4)",
+      "airport": {
+        "iata": "EDI",
+        "name": "Edinburgh Airport",
+        "city": "Edinburgh",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/SuBVCPF9dFI/maxres2.jpg",
+      "latitude": 55.9491598,
+      "longitude": -3.3616699,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-gate-4-edi"
+    },
+    {
+      "slug": "aspire-lounge-main-terminal-huy",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "HUY",
+        "name": "Humberside Airport",
+        "city": "Humberside",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/53RgxZdFbqg/maxres2.jpg",
+      "latitude": 53.583281,
+      "longitude": -0.34914649999999997,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-main-terminal-huy"
+    },
+    {
+      "slug": "aspire-lounge-inv",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "INV",
+        "name": "Inverness Airport",
+        "city": "Inverness",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/53RgxZdFbqg/maxres2.jpg",
+      "latitude": 57.5395615,
+      "longitude": -4.0632985999999995,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-inv"
+    },
+    {
+      "slug": "aspire-executive-lounge-lpl-departures",
+      "name": "Aspire Executive Lounge",
+      "airport": {
+        "iata": "LPL",
+        "name": "Liverpool John Lennon Airport",
+        "city": "Liverpool",
+        "country": "United Kingdom"
+      },
+      "terminal": "Departures",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "American Express Platinum"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 53.3372098,
+      "longitude": -2.8546657,
+      "url": "https://airportloungelist.com/lounges/aspire-executive-lounge-lpl-departures"
+    },
+    {
+      "slug": "aspire-lounge-lpl",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "LPL",
+        "name": "Liverpool John Lennon Airport",
+        "city": "Liverpool",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/w5vcXn7vhP0/maxres2.jpg",
+      "latitude": 53.3372098,
+      "longitude": -2.8546657,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-lpl"
+    },
+    {
+      "slug": "aspire-lounge-ltn",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "LTN",
+        "name": "London Luton Airport",
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "TVs",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/LEzu914I0eM/maxres2.jpg",
+      "latitude": 51.8798725,
+      "longitude": -0.3753353,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-ltn"
+    },
+    {
+      "slug": "club-aspire-lgw",
+      "name": "Club Aspire",
+      "airport": {
+        "iata": "LGW",
+        "name": "London Gatwick Airport",
+        "city": "London",
+        "country": "United Kingdom"
+      },
+      "terminal": "South Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/mGvLPALbaRY/maxres2.jpg",
+      "latitude": 51.155792399999996,
+      "longitude": -0.1645143,
+      "url": "https://airportloungelist.com/lounges/club-aspire-lgw"
+    },
+    {
+      "slug": "aspire-lounge-man",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "MAN",
+        "name": "Manchester Airport",
+        "city": "Manchester",
+        "country": "United Kingdom"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/FJBNGow5Mc4/maxres2.jpg",
+      "latitude": 53.3674889,
+      "longitude": -2.2823982,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-man"
+    },
+    {
+      "slug": "aspire-lounge-terminal-2-d-gates-man",
+      "name": "Aspire Lounge (Terminal 2 D Gates)",
+      "airport": {
+        "iata": "MAN",
+        "name": "Manchester Airport",
+        "city": "Manchester",
+        "country": "United Kingdom"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": true,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "Day Pass Available"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 53.3667001,
+      "longitude": -2.2794675,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-terminal-2-d-gates-man"
+    },
+    {
+      "slug": "aspire-lounge-ncl-main-terminal",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "NCL",
+        "name": "Newcastle Airport",
+        "city": "Newcastle",
+        "country": "United Kingdom"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Telephones",
+        "Beer & Wine",
+        "18+ Cardholder",
+        "Spirits & Liquor",
+        "TVs",
+        "Snacks",
+        "Newspapers & Magazines"
+      ],
+      "access_methods": [
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 55.0370603,
+      "longitude": -1.709751,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-ncl-main-terminal"
+    },
+    {
+      "slug": "twiga-lounge-by-aspire-jro",
+      "name": "Twiga Lounge by Aspire",
+      "airport": {
+        "iata": "JRO",
+        "name": "Kilimanjaro International Airport",
+        "city": "Kilimanjaro",
+        "country": "United Republic of Tanzania"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Conference Rooms",
+        "Internet Terminals",
+        "Smoking Area"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K_cC6RPHSRM/maxres2.jpg",
+      "latitude": -3.4238833,
+      "longitude": 37.065222999999996,
+      "url": "https://airportloungelist.com/lounges/twiga-lounge-by-aspire-jro"
+    },
+    {
+      "slug": "aspire-lounge-ont-terminal-2",
+      "name": "Aspire Lounge (Terminal 2)",
+      "airport": {
+        "iata": "ONT",
+        "name": "Ontario International Airport",
+        "city": "Ontario",
+        "country": "United States"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Snacks",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine",
+        "Spirits & Liquor",
+        "Printers & Copiers",
+        "Premium Food"
+      ],
+      "access_methods": [
+        "Airspace",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 34.0602151,
+      "longitude": -117.5965578,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-ont-terminal-2"
+    },
+    {
+      "slug": "aspire-lounge-ont-terminal-4",
+      "name": "Aspire Lounge (Terminal 4)",
+      "airport": {
+        "iata": "ONT",
+        "name": "Ontario International Airport",
+        "city": "Ontario",
+        "country": "United States"
+      },
+      "terminal": "Terminal 4",
+      "purchasable": false,
+      "amenities": [
+        "Newspapers & Magazines",
+        "Printers & Copiers",
+        "Premium Food",
+        "Non-Smoking",
+        "TVs",
+        "Flight Monitors",
+        "Wi-Fi",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Airspace",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 34.060219499999995,
+      "longitude": -117.58607249999999,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-ont-terminal-4"
+    },
+    {
+      "slug": "aspire-lounge-san-2",
+      "name": "Aspire Lounge",
+      "airport": {
+        "iata": "SAN",
+        "name": "San Diego International Airport",
+        "city": "San Diego",
+        "country": "United States"
+      },
+      "terminal": "2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "LoungeKey",
+        "Dreamfolks",
+        "Lounge Club",
+        "Oneworld/BA J/F",
+        "Day pass $45+"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/3cfQD3cNwU4/maxres2.jpg",
+      "latitude": 32.732184499999995,
+      "longitude": -117.2014777,
+      "url": "https://airportloungelist.com/lounges/aspire-lounge-san-2"
+    }
+  ]
+}

@@ -3,9 +3,11 @@ import { geoNaturalEarth1, geoPath, geoGraticule10, geoInterpolate } from 'd3-ge
 import { feature } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import worldAtlas from 'world-atlas/countries-110m.json';
-import { Plus, Minus, RotateCcw, Crosshair, X } from 'lucide-react';
-import type { AirportMeta, DestinationSummary, MultiLegPlan } from '../types';
+import { Plus, Minus, RotateCcw, Crosshair, X, Armchair } from 'lucide-react';
+import type { AirportMeta, AmexCardId, DestinationSummary, LoungeType, MultiLegPlan } from '../types';
 import { PARTNER_BY_CODE } from '../data/partners';
+import { LOUNGE_TYPE_INFO } from '../data/loungeInfo';
+import { filterLounges, getLoungesAtAirport, getLoungeTypesAtAirport } from '../utils/lounges';
 import { formatDistance, formatDuration } from '../utils/geo';
 
 interface DiscoverMapProps {
@@ -23,6 +25,10 @@ interface DiscoverMapProps {
   autoFitRoute?: boolean;
   /** Optional multi-leg plan preview (color-coded green single-airline vs orange hacker fare) */
   multiLegPreview?: MultiLegPlan | null;
+  /** Optional U.S. Amex card filter for tooltip lounge summary */
+  amexCardFilter?: AmexCardId | 'all';
+  /** Optional lounge type filter for tooltip lounge summary */
+  loungeTypeFilter?: LoungeType[];
 }
 
 const WIDTH = 960;
@@ -75,6 +81,8 @@ export function DiscoverMap({
   showAllArcs = true,
   autoFitRoute = false,
   multiLegPreview = null,
+  amexCardFilter = 'all',
+  loungeTypeFilter = [],
 }: DiscoverMapProps) {
   const svgRef = useRef<SVGSVGElement>(null);
   const [view, setView] = useState<{ zoom: number; pan: { x: number; y: number } }>({
@@ -1021,7 +1029,50 @@ export function DiscoverMap({
               </span>
             )}
           </div>
-          <div className="mt-1.5 text-[10px] text-[#006FCF]">Click for transfer options & booking →</div>
+
+          {/* Amex Global Lounge Collection hover summary */}
+          {(() => {
+            const allAtAirport = getLoungesAtAirport(activeDest.code);
+            if (amexCardFilter === 'gold') {
+              return (
+                <div className="mt-2 border-t border-[#EDF0F3] pt-1.5 text-[10px] text-[#92400E]">
+                  <span className="inline-flex items-center gap-1 font-semibold">
+                    <Armchair className="h-3 w-3" />
+                    U.S. Amex Gold: No lounge access
+                  </span>
+                </div>
+              );
+            }
+            const matching = filterLounges(allAtAirport, amexCardFilter, loungeTypeFilter);
+            const types = getLoungeTypesAtAirport(activeDest.code, amexCardFilter, loungeTypeFilter);
+            if (matching.length === 0) return null;
+            return (
+              <div className="mt-2 border-t border-[#EDF0F3] pt-1.5">
+                <div className="flex items-center gap-1 text-[10px] font-semibold text-[#334155]">
+                  <Armchair className="h-3 w-3 text-[#006FCF]" />
+                  <span>
+                    {matching.length} Amex GLC lounge{matching.length > 1 ? 's' : ''}
+                  </span>
+                </div>
+                <div className="mt-1 flex flex-wrap gap-1">
+                  {types.map((t) => {
+                    const meta = LOUNGE_TYPE_INFO[t];
+                    return (
+                      <span
+                        key={t}
+                        className="rounded px-1.5 py-0.5 text-[9px] font-semibold text-white"
+                        style={{ backgroundColor: meta.color }}
+                      >
+                        {meta.shortName}
+                      </span>
+                    );
+                  })}
+                </div>
+              </div>
+            );
+          })()}
+
+          <div className="mt-1.5 text-[10px] text-[#006FCF]">Click for transfer options, lounges & booking →</div>
         </div>
       )}
     </div>

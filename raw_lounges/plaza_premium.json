@@ -1,0 +1,1325 @@
+{
+  "network": {
+    "slug": "plaza-premium",
+    "name": "Plaza Premium",
+    "description": "Global airport hospitality service provider with their own lounges and partner network."
+  },
+  "airport": null,
+  "lounge_count": 78,
+  "page": 1,
+  "per_page": 50,
+  "lounges": [
+    {
+      "slug": "plaza-premium-lounge-adl",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "ADL",
+        "name": "Adelaide International Airport",
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Printers & Copiers"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/mVTgJdvy1kQ/maxres2.jpg",
+      "latitude": -34.938567299999995,
+      "longitude": 138.53815179999998,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-adl"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-adl-domestic-terminal",
+      "name": "Plaza Premium Lounge (Domestic)",
+      "airport": {
+        "iata": "ADL",
+        "name": "Adelaide International Airport",
+        "city": "Adelaide",
+        "country": "Australia"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "American Express Platinum",
+        "Priority Pass",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -34.938567299999995,
+      "longitude": 138.53815179999998,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-adl-domestic-terminal"
+    },
+    {
+      "slug": "singapore-airlines-silverkris-lounge-bne",
+      "name": "Singapore Airlines SilverKris Lounge",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Singapore Airlines Business/First Class",
+        "Star Alliance Gold",
+        "KrisFlyer PPS Club/Elite Gold"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/TosQtoZp9w0/maxres2.jpg",
+      "latitude": -27.403996499999998,
+      "longitude": 153.10994349999999,
+      "url": "https://airportloungelist.com/lounges/singapore-airlines-silverkris-lounge-bne"
+    },
+    {
+      "slug": "plaza-premium-lounge-arrivals-gig-terminal-2",
+      "name": "Plaza Premium Lounge (Arrivals)",
+      "airport": {
+        "iata": "GIG",
+        "name": "Rio de Janeiro–Galeao International Airport",
+        "city": "Rio De Janeiro",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/J0uYniAVjrE/maxres2.jpg",
+      "latitude": -22.814966599999998,
+      "longitude": -43.2466297,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-arrivals-gig-terminal-2"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-gig-terminal-2",
+      "name": "Plaza Premium Lounge (Domestic)",
+      "airport": {
+        "iata": "GIG",
+        "name": "Rio de Janeiro–Galeao International Airport",
+        "city": "Rio De Janeiro",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/4w-uGJWhlOE/maxres2.jpg",
+      "latitude": -22.815148800000003,
+      "longitude": -43.246458499999996,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-gig-terminal-2"
+    },
+    {
+      "slug": "plaza-premium-lounge-international-gig-terminal-2",
+      "name": "Plaza Premium Lounge (International)",
+      "airport": {
+        "iata": "GIG",
+        "name": "Rio de Janeiro–Galeao International Airport",
+        "city": "Rio De Janeiro",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/MTDVyq0qOfw/maxres2.jpg",
+      "latitude": -22.815148800000003,
+      "longitude": -43.246458499999996,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-gig-terminal-2"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-departures-terminal-2-gru",
+      "name": "Plaza Premium Lounge (Domestic Departures, Terminal 2)",
+      "airport": {
+        "iata": "GRU",
+        "name": "Sao Paulo–Guarulhos International Airport",
+        "city": "Sao Paulo",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2, Airside Domestic Departures",
+      "purchasable": true,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "DragonPass",
+        "Walk Up Entry (Pay)"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -23.427063,
+      "longitude": -46.484491,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-departures-terminal-2-gru"
+    },
+    {
+      "slug": "plaza-premium-lounge-landside-terminal-2-gru",
+      "name": "Plaza Premium Lounge (Landside, Terminal 2)",
+      "airport": {
+        "iata": "GRU",
+        "name": "Sao Paulo–Guarulhos International Airport",
+        "city": "Sao Paulo",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2, Landside, Check-in Area D",
+      "purchasable": true,
+      "amenities": [],
+      "access_methods": [
+        "Walk Up Entry (Pay - from BRL129)"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -23.42589256,
+      "longitude": -46.48133071,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-landside-terminal-2-gru"
+    },
+    {
+      "slug": "plaza-premium-first-kti",
+      "name": "Plaza Premium First",
+      "airport": {
+        "iata": "KTI",
+        "name": "Phnom Penh Techo International Airport",
+        "city": "Phnom Penh",
+        "country": "Cambodia"
+      },
+      "terminal": "Main Terminal, International Departures, Level 3 mezzanine, near Gate J1",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Beer & Wine",
+        "Showers",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Day Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": null,
+      "longitude": null,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-first-kti"
+    },
+    {
+      "slug": "plaza-premium-lounge-kti",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "KTI",
+        "name": "Phnom Penh Techo International Airport",
+        "city": "Phnom Penh",
+        "country": "Cambodia"
+      },
+      "terminal": "Main Terminal, Level 3 mezzanine, near Gate H1",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Beer & Wine",
+        "Showers",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Day Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": null,
+      "longitude": null,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-kti"
+    },
+    {
+      "slug": "air-canada-signature-suite-yyz",
+      "name": "Air Canada Signature Suite",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 1, International (Non-USA)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Air Canada Signature Class",
+        "Aeroplan Super Elite"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/aSGDv_tnXXA/maxres2.jpg",
+      "latitude": 43.6768772,
+      "longitude": -79.6110137,
+      "url": "https://airportloungelist.com/lounges/air-canada-signature-suite-yyz"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-departures-yyz-terminal-1-domestic",
+      "name": "Plaza Premium Lounge (Domestic Departures)",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 1, Domestic",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Paid (CAD 59 / 2hr)",
+        "DragonPass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/sAs07PaqqdQ/maxres2.jpg",
+      "latitude": 43.6813188,
+      "longitude": -79.6141135,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-departures-yyz-terminal-1-domestic"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-international-b24-yyz-terminal-3-canada-international",
+      "name": "Plaza Premium Lounge (Domestic/International - B24)",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 3, Canada/International",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Paid",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 43.6859347,
+      "longitude": -79.6216368,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-international-b24-yyz-terminal-3-canada-international"
+    },
+    {
+      "slug": "plaza-premium-lounge-international-departures-yyz-terminal-1-international",
+      "name": "Plaza Premium Lounge (International Departures)",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 1, International",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Paid",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 43.682613599999996,
+      "longitude": -79.6204734,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-departures-yyz-terminal-1-international"
+    },
+    {
+      "slug": "plaza-premium-lounge-international-departures-c32-yyz-terminal-3-international",
+      "name": "Plaza Premium Lounge (International Departures - C32)",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 3, International",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Paid",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 43.682613599999996,
+      "longitude": -79.6204734,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-departures-c32-yyz-terminal-3-international"
+    },
+    {
+      "slug": "plaza-premium-lounge-usa-departures-yyz-terminal-3-transborder",
+      "name": "Plaza Premium Lounge (USA Departures)",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 3, Transborder",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Paid",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 43.682613599999996,
+      "longitude": -79.6204734,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-usa-departures-yyz-terminal-3-transborder"
+    },
+    {
+      "slug": "plaza-premium-lounge-usa-transborder-yyz-terminal-1-transborder",
+      "name": "Plaza Premium Lounge (USA Transborder)",
+      "airport": {
+        "iata": "YYZ",
+        "name": "Toronto Pearson International Airport",
+        "city": "Toronto",
+        "country": "Canada"
+      },
+      "terminal": "Terminal 1, Transborder",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Paid",
+        "DragonPass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/LMOT3OYT1ns/maxres2.jpg",
+      "latitude": 43.6804825,
+      "longitude": -79.61282709999999,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-usa-transborder-yyz-terminal-1-transborder"
+    },
+    {
+      "slug": "plaza-premium-first-yvr-international-departures",
+      "name": "Plaza Premium First",
+      "airport": {
+        "iata": "YVR",
+        "name": "Vancouver International Airport",
+        "city": "Vancouver",
+        "country": "Canada"
+      },
+      "terminal": "International Departures",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 49.1991173,
+      "longitude": -123.18275069999999,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-first-yvr-international-departures"
+    },
+    {
+      "slug": "plaza-premium-lounge-ywg",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "YWG",
+        "name": "Winnipeg James Armstrong Richardson International Airport",
+        "city": "Winnipeg",
+        "country": "Canada"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": true,
+      "amenities": [],
+      "access_methods": [
+        "Walk Up Entry (Pay)"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 49.907938,
+      "longitude": -97.224622,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-ywg"
+    },
+    {
+      "slug": "china-eastern-airlines-lounge-v2-tfu-terminal-2",
+      "name": "China Eastern Airlines Lounge (V2)",
+      "airport": {
+        "iata": "TFU",
+        "name": "Chengdu Tianfu International Airport",
+        "city": "Chengdu",
+        "country": "China"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "Plaza Premium network",
+        "China Eastern/Shanghai Airlines premium",
+        "Pay-per-use CNY 180"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/hW3EFeqePFo/maxres2.jpg",
+      "latitude": 30.314195200000004,
+      "longitude": 104.4418599,
+      "url": "https://airportloungelist.com/lounges/china-eastern-airlines-lounge-v2-tfu-terminal-2"
+    },
+    {
+      "slug": "china-southern-first-business-class-lounge-swa-main-terminal",
+      "name": "China Southern First/Business Class Lounge",
+      "airport": {
+        "iata": "SWA",
+        "name": "Jieyang Chaoshan Airport",
+        "city": "Jieyang",
+        "country": "China"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Private Rooms",
+        "Newspapers & Magazines",
+        "Wi-Fi",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Telephones",
+        "TVs",
+        "Shoe Shine",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Children's Area"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 23.547085,
+      "longitude": 116.514411,
+      "url": "https://airportloungelist.com/lounges/china-southern-first-business-class-lounge-swa-main-terminal"
+    },
+    {
+      "slug": "china-eastern-airlines-v3-lounge-nkg-terminal-2-domestic",
+      "name": "China Eastern Airlines V3 Lounge",
+      "airport": {
+        "iata": "NKG",
+        "name": "Nanjing Lukou International Airport",
+        "city": "Nanjing",
+        "country": "China"
+      },
+      "terminal": "Terminal 2 Domestic",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Premium Food",
+        "Snacks",
+        "Flight Monitors",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 31.733575,
+      "longitude": 118.871459,
+      "url": "https://airportloungelist.com/lounges/china-eastern-airlines-v3-lounge-nkg-terminal-2-domestic"
+    },
+    {
+      "slug": "china-southern-first-business-lounge-nng-terminal-2-domestic",
+      "name": "China Southern First/Business Lounge",
+      "airport": {
+        "iata": "NNG",
+        "name": "Nanning Wuxu International Airport",
+        "city": "Nanning",
+        "country": "China"
+      },
+      "terminal": "Terminal 2, Domestic",
+      "purchasable": false,
+      "amenities": [
+        "Non-Smoking",
+        "Premium Food",
+        "Newspapers & Magazines",
+        "TVs",
+        "Snacks",
+        "Beer & Wine",
+        "Flight Monitors",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 22.6096443,
+      "longitude": 108.1716582,
+      "url": "https://airportloungelist.com/lounges/china-southern-first-business-lounge-nng-terminal-2-domestic"
+    },
+    {
+      "slug": "plaza-premium-lounge-pvg-t1-t2",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "PVG",
+        "name": "Shanghai Pudong International Airport",
+        "city": "Shanghai",
+        "country": "China"
+      },
+      "terminal": "T1/T2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Pay-per-use",
+        "Plaza Premium network"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 31.1436388,
+      "longitude": 121.8081321,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-pvg-t1-t2"
+    },
+    {
+      "slug": "china-southern-first-business-class-gold-silver-lounge-she-terminal-3-domestic",
+      "name": "China Southern First/Business Class/Gold/Silver Lounge",
+      "airport": {
+        "iata": "SHE",
+        "name": "Shenyang Taoxian International Airport",
+        "city": "Shenyang",
+        "country": "China"
+      },
+      "terminal": "Terminal 3, Domestic",
+      "purchasable": false,
+      "amenities": [
+        "Non-Smoking",
+        "Children's Area",
+        "Shoe Shine",
+        "Beer & Wine",
+        "Snacks",
+        "Premium Food",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 41.643043999999996,
+      "longitude": 123.49979099999999,
+      "url": "https://airportloungelist.com/lounges/china-southern-first-business-class-gold-silver-lounge-she-terminal-3-domestic"
+    },
+    {
+      "slug": "plaza-premium-lounge-historical-listing-szx-terminal-3",
+      "name": "Plaza Premium Lounge (historical listing)",
+      "airport": {
+        "iata": "SZX",
+        "name": "Shenzhen Bao'an International Airport",
+        "city": "Shenzhen",
+        "country": "China"
+      },
+      "terminal": "Terminal 3",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Pay-per-use",
+        "Priority Pass (historical)"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 22.6310164,
+      "longitude": 113.8067295,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-historical-listing-szx-terminal-3"
+    },
+    {
+      "slug": "china-southern-first-business-class-lounge-urc-north-terminal-domestic",
+      "name": "China Southern First/Business Class Lounge",
+      "airport": {
+        "iata": "URC",
+        "name": "Urumqi Diwopu International Airport",
+        "city": "Urumqi",
+        "country": "China"
+      },
+      "terminal": "North Terminal, Domestic",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Children's Area",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Premium Food",
+        "Newspapers & Magazines",
+        "TVs",
+        "Snacks",
+        "Showers"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 43.9072222,
+      "longitude": 87.4741667,
+      "url": "https://airportloungelist.com/lounges/china-southern-first-business-class-lounge-urc-north-terminal-domestic"
+    },
+    {
+      "slug": "china-southern-pearl-lounge-urc-north-terminal-domestic",
+      "name": "China Southern Pearl Lounge",
+      "airport": {
+        "iata": "URC",
+        "name": "Urumqi Diwopu International Airport",
+        "city": "Urumqi",
+        "country": "China"
+      },
+      "terminal": "North Terminal, Domestic",
+      "purchasable": false,
+      "amenities": [
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Premium Food",
+        "Newspapers & Magazines",
+        "TVs",
+        "Snacks"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 43.9072222,
+      "longitude": 87.4741667,
+      "url": "https://airportloungelist.com/lounges/china-southern-pearl-lounge-urc-north-terminal-domestic"
+    },
+    {
+      "slug": "china-southern-gold-silver-elite-plus-lounge-wuh-terminal-3",
+      "name": "China Southern Gold/Silver/Elite Plus Lounge",
+      "airport": {
+        "iata": "WUH",
+        "name": "Wuhan Tianhe International Airport",
+        "city": "Wuhan",
+        "country": "China"
+      },
+      "terminal": "Terminal 3",
+      "purchasable": false,
+      "amenities": [
+        "Newspapers & Magazines",
+        "Spirits & Liquor",
+        "TVs",
+        "Snacks",
+        "Internet Terminals",
+        "Smoking Area",
+        "Children's Area",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Premium Food",
+        "Flight Monitors",
+        "Telephones"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 30.7766171,
+      "longitude": 114.2124495,
+      "url": "https://airportloungelist.com/lounges/china-southern-gold-silver-elite-plus-lounge-wuh-terminal-3"
+    },
+    {
+      "slug": "v1-china-southern-first-and-business-class-lounge-wuh-terminal-3",
+      "name": "V1 China Southern First and Business Class Lounge",
+      "airport": {
+        "iata": "WUH",
+        "name": "Wuhan Tianhe International Airport",
+        "city": "Wuhan",
+        "country": "China"
+      },
+      "terminal": "Terminal 3",
+      "purchasable": false,
+      "amenities": [
+        "Internet Terminals",
+        "Shoe Shine",
+        "Children's Area",
+        "Showers",
+        "Conference Rooms",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Non-Smoking",
+        "Flight Monitors",
+        "Wi-Fi",
+        "Premium Food",
+        "Telephones",
+        "Newspapers & Magazines",
+        "Printers & Copiers",
+        "TVs",
+        "Snacks"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 30.7766171,
+      "longitude": 114.2124495,
+      "url": "https://airportloungelist.com/lounges/v1-china-southern-first-and-business-class-lounge-wuh-terminal-3"
+    },
+    {
+      "slug": "china-southern-first-business-class-gold-silver-elite-plus-lounge-zuh-domestic-terminal",
+      "name": "China Southern First/Business Class Gold/Silver/Elite Plus Lounge",
+      "airport": {
+        "iata": "ZUH",
+        "name": "Zhuhai Jinwan Airport",
+        "city": "Zhuhai",
+        "country": "China"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Private Rooms",
+        "Conference Rooms",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Shoe Shine",
+        "Internet Terminals",
+        "Snacks",
+        "TVs",
+        "Beer & Wine",
+        "Newspapers & Magazines",
+        "Telephones",
+        "Premium Food",
+        "Wi-Fi"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 22.008072499999997,
+      "longitude": 113.37859329999999,
+      "url": "https://airportloungelist.com/lounges/china-southern-first-business-class-gold-silver-elite-plus-lounge-zuh-domestic-terminal"
+    },
+    {
+      "slug": "cac-lounge-by-plaza-premium-lounge-eas-terminal-1-cai-terminal-1",
+      "name": "CAC Lounge by Plaza Premium Lounge & EAS (Terminal 1)",
+      "airport": {
+        "iata": "CAI",
+        "name": "Cairo International Airport",
+        "city": "Cairo",
+        "country": "Egypt"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "Mastercard"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/LdVxmZU8vEM/maxres2.jpg",
+      "latitude": 30.1284497,
+      "longitude": 31.4029079,
+      "url": "https://airportloungelist.com/lounges/cac-lounge-by-plaza-premium-lounge-eas-terminal-1-cai-terminal-1"
+    },
+    {
+      "slug": "cac-lounge-by-plaza-premium-lounge-eas-terminal-2-cai-terminal-2",
+      "name": "CAC Lounge by Plaza Premium Lounge & EAS (Terminal 2)",
+      "airport": {
+        "iata": "CAI",
+        "name": "Cairo International Airport",
+        "city": "Cairo",
+        "country": "Egypt"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/dit0goErZ_E/maxres2.jpg",
+      "latitude": 30.1114292,
+      "longitude": 31.399959599999995,
+      "url": "https://airportloungelist.com/lounges/cac-lounge-by-plaza-premium-lounge-eas-terminal-2-cai-terminal-2"
+    },
+    {
+      "slug": "cac-lounge-by-plaza-premium-lounge-eas-terminal-3-cai-terminal-3",
+      "name": "CAC Lounge by Plaza Premium Lounge & EAS (Terminal 3)",
+      "airport": {
+        "iata": "CAI",
+        "name": "Cairo International Airport",
+        "city": "Cairo",
+        "country": "Egypt"
+      },
+      "terminal": "Terminal 3",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/LdVxmZU8vEM/maxres2.jpg",
+      "latitude": 30.111042499999996,
+      "longitude": 31.3980333,
+      "url": "https://airportloungelist.com/lounges/cac-lounge-by-plaza-premium-lounge-eas-terminal-3-cai-terminal-3"
+    },
+    {
+      "slug": "plaza-premium-lounge-add-terminal-2",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "ADD",
+        "name": "Addis Ababa Bole International Airport",
+        "city": "Addis Ababa",
+        "country": "Ethiopia"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/RujQ7jYGtdA/maxres2.jpg",
+      "latitude": 8.9825109,
+      "longitude": 38.794699099999995,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-add-terminal-2"
+    },
+    {
+      "slug": "plaza-premium-lounge-hel",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "HEL",
+        "name": "Helsinki-Vantaa Airport",
+        "city": "Helsinki",
+        "country": "Finland"
+      },
+      "terminal": null,
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 60.3154955,
+      "longitude": 24.9597488,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-hel"
+    },
+    {
+      "slug": "plaza-premium-first-terminal-1-hkg",
+      "name": "Plaza Premium First",
+      "airport": {
+        "iata": "HKG",
+        "name": "Hong Kong International Airport",
+        "city": "Hong Kong",
+        "country": "Hong Kong"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Spa Services",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Walk Up Entry",
+        "Walk Up Entry",
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/tfG_Lg5dn7k/maxres2.jpg",
+      "latitude": 22.3135337,
+      "longitude": 113.934491,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-first-terminal-1-hkg"
+    },
+    {
+      "slug": "plaza-premium-lounge-non-schengen-bud-terminal-2b-non-schengen-mezzanine-level",
+      "name": "Plaza Premium Lounge (Non-Schengen)",
+      "airport": {
+        "iata": "BUD",
+        "name": "Budapest Ferenc Liszt International Airport",
+        "city": "Budapest",
+        "country": "Hungary"
+      },
+      "terminal": "Terminal 2B Non-Schengen, Mezzanine Level",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "LoungeKey",
+        "DragonPass",
+        "Plaza Premium",
+        "Pay-in"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/wOaWSOK9paM/maxres2.jpg",
+      "latitude": 47.431991599999996,
+      "longitude": 19.2594265,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-non-schengen-bud-terminal-2b-non-schengen-mezzanine-level"
+    },
+    {
+      "slug": "plaza-premium-lounge-international-arrivals-del",
+      "name": "Plaza Premium Lounge (International Arrivals)",
+      "airport": {
+        "iata": "DEL",
+        "name": "Indira Gandhi International Airport",
+        "city": "Delhi",
+        "country": "India"
+      },
+      "terminal": "Terminal 3, International Arrivals",
+      "purchasable": true,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": null,
+      "longitude": null,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-arrivals-del"
+    },
+    {
+      "slug": "plaza-premium-lounge-domestic-ccu-terminal-1-domestic",
+      "name": "Plaza Premium Lounge (Domestic)",
+      "airport": {
+        "iata": "CCU",
+        "name": "Netaji Subhas Chandra Bose International Airport",
+        "city": "Kolkata",
+        "country": "India"
+      },
+      "terminal": "Terminal 1 Domestic",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DreamFolks",
+        "Pay-per-use"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 22.644061200000003,
+      "longitude": 88.43964299999999,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-domestic-ccu-terminal-1-domestic"
+    },
+    {
+      "slug": "plaza-premium-lounge-international-ccu-terminal-2-international",
+      "name": "Plaza Premium Lounge (International)",
+      "airport": {
+        "iata": "CCU",
+        "name": "Netaji Subhas Chandra Bose International Airport",
+        "city": "Kolkata",
+        "country": "India"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DreamFolks",
+        "Pay-per-use"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 22.644061200000003,
+      "longitude": 88.43964299999999,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-ccu-terminal-2-international"
+    },
+    {
+      "slug": "saphire-lounge-plaza-premium-lounge-cgk",
+      "name": "Saphire Lounge / Plaza Premium Lounge",
+      "airport": {
+        "iata": "CGK",
+        "name": "Soekarno-Hatta International Airport",
+        "city": "Jakarta",
+        "country": "Indonesia"
+      },
+      "terminal": "Terminal 3, International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/gzB4Zza9gus/maxres2.jpg",
+      "latitude": -6.118417399999999,
+      "longitude": 106.6661937,
+      "url": "https://airportloungelist.com/lounges/saphire-lounge-plaza-premium-lounge-cgk"
+    },
+    {
+      "slug": "british-airways-lounge-fco",
+      "name": "British Airways Lounge",
+      "airport": {
+        "iata": "FCO",
+        "name": "Leonardo da Vinci-Fiumicino Airport",
+        "city": "Rome",
+        "country": "Italy"
+      },
+      "terminal": "Terminal 3, E-Gates",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Smoking Area",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "British Airways Business/First Class",
+        "oneworld Emerald",
+        "oneworld Sapphire",
+        "British Airways Executive Club Gold/Silver"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/E6YD9L9COf4/maxres2.jpg",
+      "latitude": 41.796785199999995,
+      "longitude": 12.250749299999999,
+      "url": "https://airportloungelist.com/lounges/british-airways-lounge-fco"
+    },
+    {
+      "slug": "plaza-premium-first-fco-terminal-1",
+      "name": "Plaza Premium First",
+      "airport": {
+        "iata": "FCO",
+        "name": "Leonardo da Vinci-Fiumicino Airport",
+        "city": "Rome",
+        "country": "Italy"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass",
+        "DragonPass",
+        "American Express Platinum"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 41.7962203,
+      "longitude": 12.2554029,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-first-fco-terminal-1"
+    },
+    {
+      "slug": "plaza-premium-lounge-fco",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "FCO",
+        "name": "Leonardo da Vinci-Fiumicino Airport",
+        "city": "Rome",
+        "country": "Italy"
+      },
+      "terminal": "Terminal 1, A-Gates",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/TfX3nHG_JHQ/maxres2.jpg",
+      "latitude": 41.7953905,
+      "longitude": 12.2553734,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-fco"
+    },
+    {
+      "slug": "plaza-premium-lounge-nagoya-ngo",
+      "name": "Plaza Premium Lounge Nagoya",
+      "airport": {
+        "iata": "NGO",
+        "name": "Chubu Centrair International Airport",
+        "city": "Nagoya",
+        "country": "Japan"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 34.85836374,
+      "longitude": 136.81394417,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-nagoya-ngo"
+    },
+    {
+      "slug": "marhaba-plaza-premium-lounge-amm",
+      "name": "Marhaba Plaza Premium Lounge",
+      "airport": {
+        "iata": "AMM",
+        "name": "Amman Airport",
+        "city": "Amman",
+        "country": "Jordan"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "TVs",
+        "Children's Area",
+        "Telephones",
+        "Smoking Area"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/_0d_rJGfQP8/maxres2.jpg",
+      "latitude": 31.722113399999998,
+      "longitude": 35.9874404,
+      "url": "https://airportloungelist.com/lounges/marhaba-plaza-premium-lounge-amm"
+    },
+    {
+      "slug": "plaza-premium-lounge-nbo",
+      "name": "Plaza Premium Lounge",
+      "airport": {
+        "iata": "NBO",
+        "name": "Jomo Kenyatta International Airport",
+        "city": "Nairobi",
+        "country": "Kenya"
+      },
+      "terminal": "Terminal 1D",
+      "purchasable": null,
+      "amenities": [],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -1.330492,
+      "longitude": 36.92496,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-nbo"
+    },
+    {
+      "slug": "plaza-premium-lounge-international-departures-jhb-main-terminal",
+      "name": "Plaza Premium Lounge (International Departures)",
+      "airport": {
+        "iata": "JHB",
+        "name": "Senai International Airport",
+        "city": "Johor Bharu",
+        "country": "Malaysia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Flight Monitors",
+        "Non-Smoking",
+        "Wi-Fi",
+        "Premium Food",
+        "Telephones",
+        "Newspapers & Magazines",
+        "TVs",
+        "Snacks",
+        "Printers & Copiers",
+        "Showers",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Plaza Premium Lounge",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": 1.636318,
+      "longitude": 103.66672969999999,
+      "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-international-departures-jhb-main-terminal"
+    },
+    {
+      "slug": "flight-club-satellite-terminal-kul",
+      "name": "Flight Club",
+      "airport": {
+        "iata": "KUL",
+        "name": "Kuala Lumpur International Airport",
+        "city": "Kuala Lumpur",
+        "country": "Malaysia"
+      },
+      "terminal": "Satellite Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Sv92KKo3SFA/maxres2.jpg",
+      "latitude": 2.7523779000000004,
+      "longitude": 101.70538649999999,
+      "url": "https://airportloungelist.com/lounges/flight-club-satellite-terminal-kul"
+    }
+  ]
+}

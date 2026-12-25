@@ -1,0 +1,1564 @@
+{
+  "access_method": {
+    "slug": "delta-reserve",
+    "name": "Delta SkyMiles Reserve Amex",
+    "category": "credit-cards",
+    "description": "Delta Sky Club access when you fly Delta, plus Centurion Lounges on Delta flights booked with the card",
+    "includes_access": [
+      "delta-sky-club"
+    ]
+  },
+  "airport": null,
+  "lounge_count": 432,
+  "page": 1,
+  "per_page": 50,
+  "lounges": [
+    {
+      "slug": "pall-lounge-lad",
+      "name": "PALL Lounge",
+      "airport": {
+        "iata": "LAD",
+        "name": "Quatro de Fevereiro International Airport",
+        "city": "Luanda",
+        "country": "Angola"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -8.8477442,
+      "longitude": 13.235933,
+      "url": "https://airportloungelist.com/lounges/pall-lounge-lad"
+    },
+    {
+      "slug": "executive-lounge-anu",
+      "name": "Executive Lounge",
+      "airport": {
+        "iata": "ANU",
+        "name": "V. C. Bird International Airport",
+        "city": "Antigua",
+        "country": "Antigua and Barbuda"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/eXKovAKHQ6w/maxres2.jpg",
+      "latitude": 17.1419162,
+      "longitude": -61.790647199999995,
+      "url": "https://airportloungelist.com/lounges/executive-lounge-anu"
+    },
+    {
+      "slug": "the-centurion-lounge-eze",
+      "name": "The Centurion Lounge",
+      "airport": {
+        "iata": "EZE",
+        "name": "Ministro Pistarini International Airport",
+        "city": "Buenos Aires",
+        "country": "Argentina"
+      },
+      "terminal": "Terminal B",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "American Express Platinum",
+        "American Express Centurion",
+        "Delta SkyMiles Reserve"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/TGiufimBF3U/maxres2.jpg",
+      "latitude": -34.8155982,
+      "longitude": -58.540922699999996,
+      "url": "https://airportloungelist.com/lounges/the-centurion-lounge-eze"
+    },
+    {
+      "slug": "aeropuertos-vip-club-main-terminal-crd",
+      "name": "Aeropuertos VIP Club",
+      "airport": {
+        "iata": "CRD",
+        "name": "General Enrique Mosconi International Airport",
+        "city": "Comodoro Rivadavia",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/S3uQ5qv5dqY/maxres2.jpg",
+      "latitude": -45.7895701,
+      "longitude": -67.4671765,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-main-terminal-crd"
+    },
+    {
+      "slug": "aeropuertos-vip-club-lounge-closed-for-renovation-brc",
+      "name": "Aeropuertos VIP Club Lounge (Closed For Renovation)",
+      "airport": {
+        "iata": "BRC",
+        "name": "San Carlos de Bariloche Airport",
+        "city": "San Carlos de Bariloche",
+        "country": "Argentina"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Private Rooms",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -41.1462298,
+      "longitude": -71.1613528,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-lounge-closed-for-renovation-brc"
+    },
+    {
+      "slug": "aeropuertos-vip-club-lounge-luq",
+      "name": "Aeropuertos VIP Club Lounge",
+      "airport": {
+        "iata": "LUQ",
+        "name": "Brigadier Mayor César Raúl Ojeda Airport",
+        "city": "San Luis",
+        "country": "Argentina"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Private Rooms",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -33.2752145,
+      "longitude": -66.35077129999999,
+      "url": "https://airportloungelist.com/lounges/aeropuertos-vip-club-lounge-luq"
+    },
+    {
+      "slug": "converse-bank-business-lounge-evn",
+      "name": "Converse Bank Business Lounge",
+      "airport": {
+        "iata": "EVN",
+        "name": "Zvartnots Yerevan International Airport",
+        "city": "Yerevan",
+        "country": "Armenia"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Smoking Area",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Priority Pass",
+        "DragonPass",
+        "LoungeKey"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/9o3UsM38ej0/maxres2.jpg",
+      "latitude": 40.1519629,
+      "longitude": 44.399279,
+      "url": "https://airportloungelist.com/lounges/converse-bank-business-lounge-evn"
+    },
+    {
+      "slug": "international-vip-lounge-gate-2-aua",
+      "name": "International VIP Lounge (Gate 2)",
+      "airport": {
+        "iata": "AUA",
+        "name": "Queen Beatrix International Airport",
+        "city": "Aruba",
+        "country": "Aruba"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": 12.503846099999999,
+      "longitude": -70.0099378,
+      "url": "https://airportloungelist.com/lounges/international-vip-lounge-gate-2-aua"
+    },
+    {
+      "slug": "international-vip-lounge-gate-8-aua",
+      "name": "International VIP Lounge (Gate 8)",
+      "airport": {
+        "iata": "AUA",
+        "name": "Queen Beatrix International Airport",
+        "city": "Aruba",
+        "country": "Aruba"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Children's Area",
+        "Conference Rooms",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/9o3UsM38ej0/maxres2.jpg",
+      "latitude": 12.503846099999999,
+      "longitude": -70.0099378,
+      "url": "https://airportloungelist.com/lounges/international-vip-lounge-gate-8-aua"
+    },
+    {
+      "slug": "corretto-cafe-bar-bne",
+      "name": "Corretto Cafe & Bar",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/-JMFlIhy1IQ/maxres2.jpg",
+      "latitude": -27.4037704,
+      "longitude": 153.1099472,
+      "url": "https://airportloungelist.com/lounges/corretto-cafe-bar-bne"
+    },
+    {
+      "slug": "graze-grill-bar-bne",
+      "name": "Graze Grill & Bar",
+      "airport": {
+        "iata": "BNE",
+        "name": "Brisbane Airport",
+        "city": "Brisbane",
+        "country": "Australia"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/ElLFiCNAHpU/maxres2.jpg",
+      "latitude": -27.383101699999997,
+      "longitude": 153.12202689999998,
+      "url": "https://airportloungelist.com/lounges/graze-grill-bar-bne"
+    },
+    {
+      "slug": "bar-pulpo-by-movida-mel",
+      "name": "Bar Pulpo by Movida",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/3tafccINRuM/maxres2.jpg",
+      "latitude": -37.668458099999995,
+      "longitude": 144.84636519999998,
+      "url": "https://airportloungelist.com/lounges/bar-pulpo-by-movida-mel"
+    },
+    {
+      "slug": "cafe-sol-mel",
+      "name": "Cafe Sol",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/XMadgyRrYaM/maxres2.jpg",
+      "latitude": -37.6689108,
+      "longitude": 144.8475666,
+      "url": "https://airportloungelist.com/lounges/cafe-sol-mel"
+    },
+    {
+      "slug": "the-centurion-lounge-mel",
+      "name": "The Centurion Lounge",
+      "airport": {
+        "iata": "MEL",
+        "name": "Melbourne Airport",
+        "city": "Melbourne",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "American Express Platinum",
+        "American Express Centurion",
+        "Delta SkyMiles Reserve"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": -37.6682859,
+      "longitude": 144.8466032,
+      "url": "https://airportloungelist.com/lounges/the-centurion-lounge-mel"
+    },
+    {
+      "slug": "bar-roma-syd",
+      "name": "Bar Roma",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 3 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "Flight Monitors",
+        "Smoking Area",
+        "Beer & Wine"
+      ],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/V1R4ifJARHM/maxres2.jpg",
+      "latitude": -33.9393482,
+      "longitude": 151.1651971,
+      "url": "https://airportloungelist.com/lounges/bar-roma-syd"
+    },
+    {
+      "slug": "bistro-2020-bar-syd",
+      "name": "Bistro 2020 & Bar",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/4kxVvWSU_2E/maxres2.jpg",
+      "latitude": -33.934362199999995,
+      "longitude": 151.1787976,
+      "url": "https://airportloungelist.com/lounges/bistro-2020-bar-syd"
+    },
+    {
+      "slug": "mach2-syd",
+      "name": "Mach2",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/cOU6N5WwWd8/maxres2.jpg",
+      "latitude": -33.937697799999995,
+      "longitude": 151.1659374,
+      "url": "https://airportloungelist.com/lounges/mach2-syd"
+    },
+    {
+      "slug": "peroni-bar-syd",
+      "name": "Peroni Bar",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/BUjHcLsi-Tg/maxres2.jpg",
+      "latitude": -33.9346848,
+      "longitude": 151.1662404,
+      "url": "https://airportloungelist.com/lounges/peroni-bar-syd"
+    },
+    {
+      "slug": "the-centurion-lounge-syd",
+      "name": "The Centurion Lounge",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 1 (International)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "American Express Platinum",
+        "American Express Centurion",
+        "Delta SkyMiles Reserve"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/FAYMkBXJ1R4/maxres2.jpg",
+      "latitude": -33.9393563,
+      "longitude": 151.1658373,
+      "url": "https://airportloungelist.com/lounges/the-centurion-lounge-syd"
+    },
+    {
+      "slug": "the-rex-lounge-syd",
+      "name": "The Rex Lounge",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 2 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Conference Rooms",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club",
+        "Rex Flyer Status"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Dln3G6wur70/maxres2.jpg",
+      "latitude": -33.9340173,
+      "longitude": 151.1782314,
+      "url": "https://airportloungelist.com/lounges/the-rex-lounge-syd"
+    },
+    {
+      "slug": "wok-on-air-syd",
+      "name": "Wok On Air",
+      "airport": {
+        "iata": "SYD",
+        "name": "Sydney Airport",
+        "city": "Sydney",
+        "country": "Australia"
+      },
+      "terminal": "Terminal 3 (Domestic)",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/0hLFTX7Lm7E/maxres2.jpg",
+      "latitude": -33.9324136,
+      "longitude": 151.17817359999998,
+      "url": "https://airportloungelist.com/lounges/wok-on-air-syd"
+    },
+    {
+      "slug": "graz-vip-lounge-grz",
+      "name": "Graz VIP Lounge",
+      "airport": {
+        "iata": "GRZ",
+        "name": "Graz Airport",
+        "city": "Graz",
+        "country": "Austria"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/K1A6oW0zATE/maxres2.jpg",
+      "latitude": 46.9940895,
+      "longitude": 15.4411975,
+      "url": "https://airportloungelist.com/lounges/graz-vip-lounge-grz"
+    },
+    {
+      "slug": "absheron-lounge-gyd",
+      "name": "Absheron Lounge",
+      "airport": {
+        "iata": "GYD",
+        "name": "Heydar Aliyev International Airport",
+        "city": "Baku",
+        "country": "Azerbaijan"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/GWvNDFz1zhA/maxres2.jpg",
+      "latitude": 40.466441599999996,
+      "longitude": 50.052179699999996,
+      "url": "https://airportloungelist.com/lounges/absheron-lounge-gyd"
+    },
+    {
+      "slug": "baku-club-gyd",
+      "name": "Baku Club",
+      "airport": {
+        "iata": "GYD",
+        "name": "Heydar Aliyev International Airport",
+        "city": "Baku",
+        "country": "Azerbaijan"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/CH5Y-AFyeF8/maxres2.jpg",
+      "latitude": 40.465612799999995,
+      "longitude": 50.0521445,
+      "url": "https://airportloungelist.com/lounges/baku-club-gyd"
+    },
+    {
+      "slug": "mugam-lounge-gyd",
+      "name": "Mugam Lounge",
+      "airport": {
+        "iata": "GYD",
+        "name": "Heydar Aliyev International Airport",
+        "city": "Baku",
+        "country": "Azerbaijan"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Telephones",
+        "Smoking Area"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/CH5Y-AFyeF8/maxres2.jpg",
+      "latitude": 40.4636156,
+      "longitude": 50.0495984,
+      "url": "https://airportloungelist.com/lounges/mugam-lounge-gyd"
+    },
+    {
+      "slug": "premium-bank-lounge-gyd",
+      "name": "Premium Bank Lounge",
+      "airport": {
+        "iata": "GYD",
+        "name": "Heydar Aliyev International Airport",
+        "city": "Baku",
+        "country": "Azerbaijan"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Telephones",
+        "Smoking Area"
+      ],
+      "access_methods": [
+        "Premium Bank Cards"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/GWvNDFz1zhA/maxres2.jpg",
+      "latitude": 40.4668148,
+      "longitude": 50.0522162,
+      "url": "https://airportloungelist.com/lounges/premium-bank-lounge-gyd"
+    },
+    {
+      "slug": "salam-lounge-gyd",
+      "name": "Salam Lounge",
+      "airport": {
+        "iata": "GYD",
+        "name": "Heydar Aliyev International Airport",
+        "city": "Baku",
+        "country": "Azerbaijan"
+      },
+      "terminal": "Terminal 1",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/GWvNDFz1zhA/maxres2.jpg",
+      "latitude": 40.464605,
+      "longitude": 50.052727999999995,
+      "url": "https://airportloungelist.com/lounges/salam-lounge-gyd"
+    },
+    {
+      "slug": "air-lounge-cgp",
+      "name": "Air Lounge",
+      "airport": {
+        "iata": "CGP",
+        "name": "Shah Amanat International Airport",
+        "city": "Chittagong",
+        "country": "Bangladesh"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/qk8Fa3mBaF4/maxres2.jpg",
+      "latitude": 22.2461348,
+      "longitude": 91.8148202,
+      "url": "https://airportloungelist.com/lounges/air-lounge-cgp"
+    },
+    {
+      "slug": "city-bank-american-express-domestic-lounge-dac",
+      "name": "City Bank American Express Domestic Lounge",
+      "airport": {
+        "iata": "DAC",
+        "name": "Hazrat Shahjalal International Airport",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/6wm2ic4u5hI/maxres2.jpg",
+      "latitude": 23.8467137,
+      "longitude": 90.40632049999999,
+      "url": "https://airportloungelist.com/lounges/city-bank-american-express-domestic-lounge-dac"
+    },
+    {
+      "slug": "city-bank-american-express-international-lounge-dac",
+      "name": "City Bank American Express International Lounge",
+      "airport": {
+        "iata": "DAC",
+        "name": "Hazrat Shahjalal International Airport",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/6wm2ic4u5hI/maxres2.jpg",
+      "latitude": 23.8467137,
+      "longitude": 90.40632049999999,
+      "url": "https://airportloungelist.com/lounges/city-bank-american-express-international-lounge-dac"
+    },
+    {
+      "slug": "city-bank-american-express-platinum-international-lounge-dac",
+      "name": "City Bank American Express Platinum International Lounge",
+      "airport": {
+        "iata": "DAC",
+        "name": "Hazrat Shahjalal International Airport",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/EaJPT-Hz6Fw/maxres2.jpg",
+      "latitude": 23.8467137,
+      "longitude": 90.40632049999999,
+      "url": "https://airportloungelist.com/lounges/city-bank-american-express-platinum-international-lounge-dac"
+    },
+    {
+      "slug": "eastern-bank-skylounge-dac",
+      "name": "Eastern Bank SkyLounge",
+      "airport": {
+        "iata": "DAC",
+        "name": "Hazrat Shahjalal International Airport",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Smoking Area"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/DJC3cvKyv08/maxres2.jpg",
+      "latitude": 23.8478477,
+      "longitude": 90.4048242,
+      "url": "https://airportloungelist.com/lounges/eastern-bank-skylounge-dac"
+    },
+    {
+      "slug": "mtb-air-lounge-dac",
+      "name": "MTB Air Lounge",
+      "airport": {
+        "iata": "DAC",
+        "name": "Hazrat Shahjalal International Airport",
+        "city": "Dhaka",
+        "country": "Bangladesh"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/ODGWiFPEEN0/maxres2.jpg",
+      "latitude": 23.8462325,
+      "longitude": 90.406519,
+      "url": "https://airportloungelist.com/lounges/mtb-air-lounge-dac"
+    },
+    {
+      "slug": "diamond-lounge-bru",
+      "name": "Diamond Lounge",
+      "airport": {
+        "iata": "BRU",
+        "name": "Brussels Airport",
+        "city": "Brussels",
+        "country": "Belgium"
+      },
+      "terminal": "Terminal A, Schengen",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Telephones",
+        "Non-Smoking",
+        "18+ Cardholder"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/1VREF9nxkz8/maxres2.jpg",
+      "latitude": 50.902097399999995,
+      "longitude": 4.4820956999999995,
+      "url": "https://airportloungelist.com/lounges/diamond-lounge-bru"
+    },
+    {
+      "slug": "ahs-business-class-lounge-coo",
+      "name": "AHS Business Class Lounge",
+      "airport": {
+        "iata": "COO",
+        "name": "Cotonou Cadjehoun Airport",
+        "city": "Cotonou",
+        "country": "Benin"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Business Class Ticket",
+        "Airline Elite Status"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/xiJvwNTLjI4/maxres2.jpg",
+      "latitude": 6.3531702,
+      "longitude": 2.3848369,
+      "url": "https://airportloungelist.com/lounges/ahs-business-class-lounge-coo"
+    },
+    {
+      "slug": "salon-plus-arrivee-coo",
+      "name": "Salon Plus Arrivee",
+      "airport": {
+        "iata": "COO",
+        "name": "Cotonou Cadjehoun Airport",
+        "city": "Cotonou",
+        "country": "Benin"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/xiJvwNTLjI4/maxres2.jpg",
+      "latitude": 6.3536702,
+      "longitude": 2.3841756999999997,
+      "url": "https://airportloungelist.com/lounges/salon-plus-arrivee-coo"
+    },
+    {
+      "slug": "salon-plus-depart-coo",
+      "name": "Salon Plus Depart",
+      "airport": {
+        "iata": "COO",
+        "name": "Cotonou Cadjehoun Airport",
+        "city": "Cotonou",
+        "country": "Benin"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/xiJvwNTLjI4/maxres2.jpg",
+      "latitude": 6.3536702,
+      "longitude": 2.3841756999999997,
+      "url": "https://airportloungelist.com/lounges/salon-plus-depart-coo"
+    },
+    {
+      "slug": "pula-lounge-gbe",
+      "name": "Pula Lounge",
+      "airport": {
+        "iata": "GBE",
+        "name": "Sir Seretse Khama International Airport",
+        "city": "Gaborone",
+        "country": "Botswana"
+      },
+      "terminal": "International Departure Hall",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/4SV_OR3DC0o/maxres2.jpg",
+      "latitude": -24.557778600000002,
+      "longitude": 25.9247254,
+      "url": "https://airportloungelist.com/lounges/pula-lounge-gbe"
+    },
+    {
+      "slug": "amazon-vip-lounge-bel",
+      "name": "Amazon VIP Lounge",
+      "airport": {
+        "iata": "BEL",
+        "name": "Val de Cans–Julio Cezar Ribeiro International Airport",
+        "city": "Belem",
+        "country": "Brazil"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Conference Rooms",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/vESOyCFRc_Q/maxres2.jpg",
+      "latitude": -1.4403043,
+      "longitude": -48.478657999999996,
+      "url": "https://airportloungelist.com/lounges/amazon-vip-lounge-bel"
+    },
+    {
+      "slug": "ambaar-lounge-international-cnf",
+      "name": "Ambaar Lounge (International)",
+      "airport": {
+        "iata": "CNF",
+        "name": "Tancredo Neves International Airport",
+        "city": "Belo Horizonte",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2, International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Conference Rooms",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/Ec6PEQBMIgQ/maxres2.jpg",
+      "latitude": -19.633647,
+      "longitude": -43.9610008,
+      "url": "https://airportloungelist.com/lounges/ambaar-lounge-international-cnf"
+    },
+    {
+      "slug": "aeroportos-vip-club-bsb",
+      "name": "Aeroportos VIP Club",
+      "airport": {
+        "iata": "BSB",
+        "name": "Brasilia International Airport",
+        "city": "Brasilia",
+        "country": "Brazil"
+      },
+      "terminal": "International Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Internet Terminals",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/wZVlsj746Fs/maxres2.jpg",
+      "latitude": -15.869278799999998,
+      "longitude": -47.9207003,
+      "url": "https://airportloungelist.com/lounges/aeroportos-vip-club-bsb"
+    },
+    {
+      "slug": "vip-express-club-pier-norte-bsb",
+      "name": "VIP Express Club Pier Norte",
+      "airport": {
+        "iata": "BSB",
+        "name": "Brasilia International Airport",
+        "city": "Brasilia",
+        "country": "Brazil"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Internet Terminals",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/wZVlsj746Fs/maxres2.jpg",
+      "latitude": -15.867731899999999,
+      "longitude": -47.9196953,
+      "url": "https://airportloungelist.com/lounges/vip-express-club-pier-norte-bsb"
+    },
+    {
+      "slug": "vip-express-club-pier-sul-bsb",
+      "name": "VIP Express Club Pier Sul",
+      "airport": {
+        "iata": "BSB",
+        "name": "Brasilia International Airport",
+        "city": "Brasilia",
+        "country": "Brazil"
+      },
+      "terminal": "Domestic Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Internet Terminals",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Priority Pass",
+        "Diners Club"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/D7oDJUuCLzw/maxres2.jpg",
+      "latitude": -15.8721197,
+      "longitude": -47.919397499999995,
+      "url": "https://airportloungelist.com/lounges/vip-express-club-pier-sul-bsb"
+    },
+    {
+      "slug": "w-premium-lounge-frevo-rec-main-terminal",
+      "name": "W Premium Lounge (Frevo)",
+      "airport": {
+        "iata": "REC",
+        "name": "Recife/Guararapes–Gilberto Freyre International Airport",
+        "city": "Recife",
+        "country": "Brazil"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Snacks",
+        "Spirits & Liquor",
+        "Conference Rooms",
+        "Beer & Wine",
+        "Flight Monitors",
+        "Children's Area"
+      ],
+      "access_methods": [
+        "American Express Brazil GRU",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -8.1325703,
+      "longitude": -34.9181352,
+      "url": "https://airportloungelist.com/lounges/w-premium-lounge-frevo-rec-main-terminal"
+    },
+    {
+      "slug": "w-premium-lounge-sao-joao-rec-main-terminal",
+      "name": "W Premium Lounge (Sao Joao)",
+      "airport": {
+        "iata": "REC",
+        "name": "Recife/Guararapes–Gilberto Freyre International Airport",
+        "city": "Recife",
+        "country": "Brazil"
+      },
+      "terminal": "Main Terminal",
+      "purchasable": false,
+      "amenities": [
+        "Wi-Fi",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Flight Monitors",
+        "Conference Rooms",
+        "Children's Area"
+      ],
+      "access_methods": [
+        "American Express Brazil GRU",
+        "Priority Pass™ Select"
+      ],
+      "rating": null,
+      "image": null,
+      "latitude": -8.1325703,
+      "longitude": -34.9181352,
+      "url": "https://airportloungelist.com/lounges/w-premium-lounge-sao-joao-rec-main-terminal"
+    },
+    {
+      "slug": "gol-premium-lounge-domestic-gig",
+      "name": "GOL Premium Lounge (Domestic)",
+      "airport": {
+        "iata": "GIG",
+        "name": "Rio de Janeiro–Galeao International Airport",
+        "city": "Rio De Janeiro",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/8XsEHxdpwpA/maxres2.jpg",
+      "latitude": -22.8152339,
+      "longitude": -43.2445169,
+      "url": "https://airportloungelist.com/lounges/gol-premium-lounge-domestic-gig"
+    },
+    {
+      "slug": "gol-premium-lounge-international-gig",
+      "name": "GOL Premium Lounge (International)",
+      "airport": {
+        "iata": "GIG",
+        "name": "Rio de Janeiro–Galeao International Airport",
+        "city": "Rio De Janeiro",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Children's Area",
+        "Internet Terminals",
+        "Printers & Copiers",
+        "Telephones",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry",
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/8XsEHxdpwpA/maxres2.jpg",
+      "latitude": -22.8156857,
+      "longitude": -43.2432751,
+      "url": "https://airportloungelist.com/lounges/gol-premium-lounge-international-gig"
+    },
+    {
+      "slug": "bleriot-bar-lounge-gru",
+      "name": "Bleriot Bar & Lounge",
+      "airport": {
+        "iata": "GRU",
+        "name": "Sao Paulo–Guarulhos International Airport",
+        "city": "Sao Paulo",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 3",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Spirits & Liquor",
+        "TVs",
+        "Non-Smoking",
+        "Beer & Wine"
+      ],
+      "access_methods": [
+        "Priority Pass Restaurant"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/ehGbf_fDEQY/maxres2.jpg",
+      "latitude": -23.424338799999997,
+      "longitude": -46.474558699999996,
+      "url": "https://airportloungelist.com/lounges/bleriot-bar-lounge-gru"
+    },
+    {
+      "slug": "gol-domestic-premium-lounge-gru",
+      "name": "GOL Domestic Premium Lounge",
+      "airport": {
+        "iata": "GRU",
+        "name": "Sao Paulo–Guarulhos International Airport",
+        "city": "Sao Paulo",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2, Domestic",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Spa Services",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/D-pzPvMTmLQ/maxres2.jpg",
+      "latitude": -23.427229699999998,
+      "longitude": -46.482921499999996,
+      "url": "https://airportloungelist.com/lounges/gol-domestic-premium-lounge-gru"
+    },
+    {
+      "slug": "gol-international-premium-lounge-gru",
+      "name": "GOL International Premium Lounge",
+      "airport": {
+        "iata": "GRU",
+        "name": "Sao Paulo–Guarulhos International Airport",
+        "city": "Sao Paulo",
+        "country": "Brazil"
+      },
+      "terminal": "Terminal 2, International",
+      "purchasable": false,
+      "amenities": [
+        "Premium Food",
+        "Snacks",
+        "Spirits & Liquor",
+        "Beer & Wine",
+        "Wi-Fi",
+        "Showers",
+        "Flight Monitors",
+        "Newspapers & Magazines",
+        "TVs",
+        "Non-Smoking"
+      ],
+      "access_methods": [
+        "Walk Up Entry"
+      ],
+      "rating": null,
+      "image": "https://img.youtube.com/vi/D-pzPvMTmLQ/maxres2.jpg",
+      "latitude": -23.427229699999998,
+      "longitude": -46.482921499999996,
+      "url": "https://airportloungelist.com/lounges/gol-international-premium-lounge-gru"
+    }
+  ]
+}

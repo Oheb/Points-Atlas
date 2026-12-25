@@ -1,8 +1,17 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink, AlertCircle, Info, ArrowRightLeft, Search, Award, Users, Sparkles } from 'lucide-react';
+import { ExternalLink, AlertCircle, Info, ArrowRightLeft, Search, Award, Users, Sparkles, Armchair, CreditCard, MapPin, CheckCircle2 } from 'lucide-react';
 import { REMOVED_PARTNERS_HISTORY, TRANSFER_PARTNERS } from '../data/partners';
 import { ALLIANCE_INFO, ALLIANCE_ORDER } from '../data/alliances';
-import type { Alliance } from '../types';
+import {
+  AMEX_CARD_BY_ID,
+  AMEX_GLOBAL_LOUNGE_URL,
+  AMEX_US_CARDS,
+  LOUNGE_TYPE_INFO,
+  LOUNGE_TYPE_ORDER,
+} from '../data/loungeInfo';
+import { TOTAL_LOUNGES, TOTAL_LOUNGE_AIRPORTS } from '../data/lounges';
+import { getGlobalLoungesByType } from '../utils/lounges';
+import type { Alliance, LoungeType } from '../types';
 
 interface PartnersViewProps {
   routeCountByAirline: Record<string, number>;
@@ -12,6 +21,19 @@ interface PartnersViewProps {
 export function PartnersView({ routeCountByAirline, onExploreAirline }: PartnersViewProps) {
   const [allianceFilter, setAllianceFilter] = useState<Alliance | 'All'>('All');
   const [search, setSearch] = useState('');
+  const [activeLoungeType, setActiveLoungeType] = useState<LoungeType>('centurion');
+  const [loungeSearch, setLoungeSearch] = useState('');
+
+  const globalLoungesByType = useMemo(() => getGlobalLoungesByType(), []);
+
+  const filteredTypeLocations = useMemo(() => {
+    const q = loungeSearch.trim().toLowerCase();
+    const list = globalLoungesByType[activeLoungeType] ?? [];
+    if (!q) return list;
+    return list.filter((l) =>
+      `${l.iata} ${l.city} ${l.country} ${l.name} ${l.terminal} ${l.notes ?? ''}`.toLowerCase().includes(q)
+    );
+  }, [globalLoungesByType, activeLoungeType, loungeSearch]);
 
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase();
@@ -460,6 +482,291 @@ export function PartnersView({ routeCountByAirline, onExploreAirline }: Partners
         </a>{' '}
         (schedules checked as of Dec 20, 2026). Note: Points Atlas intentionally excludes fares, award pricing, and booking checkout.
       </div>
+
+      {/* Amex Global Lounge Collection (U.S. Cardholders) Section */}
+      <section className="mt-10 border-t border-[#DCE1E7] pt-8">
+        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div>
+            <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#006FCF]">
+              U.S. Cardholders Only · Global Lounge Collection
+            </p>
+            <h2 className="mt-1 flex items-center gap-2.5 font-serif text-3xl tracking-tight text-[#141C24] sm:text-4xl">
+              <Armchair className="h-7 w-7 text-[#006FCF]" />
+              American Express Airport Lounge Guide
+            </h2>
+            <p className="mt-1.5 max-w-3xl text-sm text-[#52606D]">
+              Explore every lounge network in the U.S. American Express Global Lounge Collection — benefits, cardholder eligibility, guest &amp; visit limits, enrollment/entry process, and worldwide locations compiled from{' '}
+              <a
+                href="https://airportloungelist.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-[#006FCF] hover:underline"
+              >
+                AirportLoungeList
+              </a>{' '}
+              ({TOTAL_LOUNGES} lounges across {TOTAL_LOUNGE_AIRPORTS} airports; Priority Pass restaurants &amp; spas excluded for U.S. Amex cards).
+            </p>
+          </div>
+          <a
+            href={AMEX_GLOBAL_LOUNGE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#006FCF] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-[#0058A8]"
+          >
+            Official Amex Lounge Finder
+            <ExternalLink className="h-4 w-4" />
+          </a>
+        </div>
+
+        {/* U.S. Card Eligibility Overview */}
+        <div className="mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          {AMEX_US_CARDS.map((card) => (
+            <div
+              key={card.id}
+              className="rounded-2xl border p-4"
+              style={{ backgroundColor: card.bgTint, borderColor: card.borderTint }}
+            >
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-[#141C24]">
+                  <CreditCard className="h-3.5 w-3.5" style={{ color: card.accent }} />
+                  {card.shortName}
+                </span>
+                <span
+                  className={`rounded-full px-2 py-0.5 font-mono text-[9px] font-bold uppercase ${
+                    card.hasLoungeAccess
+                      ? 'bg-[#0A7B5C]/12 text-[#0A7B5C]'
+                      : 'bg-[#FEF3C7] text-[#92400E]'
+                  }`}
+                >
+                  {card.hasLoungeAccess ? 'Eligible' : 'No Lounges'}
+                </span>
+              </div>
+              <div className="mt-1 text-[11px] font-medium text-[#475569]">{card.name}</div>
+              <p className="mt-1.5 text-[11px] leading-relaxed text-[#52606D]">{card.keyNote}</p>
+            </div>
+          ))}
+        </div>
+
+        {/* Lounge Type Selector Tabs */}
+        <div className="mt-6 flex flex-wrap gap-2">
+          {LOUNGE_TYPE_ORDER.map((typeId) => {
+            const meta = LOUNGE_TYPE_INFO[typeId];
+            const active = activeLoungeType === typeId;
+            const count = globalLoungesByType[typeId]?.length ?? 0;
+            return (
+              <button
+                key={typeId}
+                type="button"
+                onClick={() => {
+                  setActiveLoungeType(typeId);
+                  setLoungeSearch('');
+                }}
+                className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-xs font-semibold transition-all cursor-pointer ${
+                  active
+                    ? 'border-transparent text-white shadow-sm'
+                    : 'border-[#DCE1E7] bg-white text-[#334155] hover:border-[#9AA5B1]'
+                }`}
+                style={active ? { backgroundColor: meta.color } : undefined}
+              >
+                <span
+                  className="h-2 w-2 rounded-full"
+                  style={{ backgroundColor: active ? '#FFFFFF' : meta.color }}
+                />
+                <span>{meta.name}</span>
+                <span
+                  className={`rounded-full px-1.5 py-0.5 font-mono text-[10px] ${
+                    active ? 'bg-white/20 text-white' : 'bg-[#F0F2F5] text-[#52606D]'
+                  }`}
+                >
+                  {count}
+                </span>
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Active Lounge Type Detail Card */}
+        {(() => {
+          const info = LOUNGE_TYPE_INFO[activeLoungeType];
+          const totalInType = globalLoungesByType[activeLoungeType]?.length ?? 0;
+          const uniqueAirports = new Set(
+            (globalLoungesByType[activeLoungeType] ?? []).map((l) => l.iata)
+          ).size;
+
+          return (
+            <div
+              className="mt-4 rounded-2xl border p-5 shadow-sm animate-fade-in"
+              style={{ backgroundColor: info.bgTint, borderColor: info.borderTint }}
+            >
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                <div>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      className="rounded-md px-2 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-white"
+                      style={{ backgroundColor: info.color }}
+                    >
+                      {info.shortName}
+                    </span>
+                    <span className="text-xs font-medium text-[#52606D]">
+                      {totalInType} tracked locations · {uniqueAirports} airports
+                    </span>
+                  </div>
+                  <h3 className="mt-1.5 font-serif text-2xl text-[#141C24]">{info.name}</h3>
+                  <p className="mt-0.5 max-w-3xl text-sm text-[#334155]">{info.tagline}</p>
+                </div>
+                <a
+                  href={info.officialUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex shrink-0 items-center gap-1.5 rounded-xl border bg-white px-3 py-1.5 text-xs font-semibold text-[#141C24] hover:border-[#006FCF] hover:text-[#006FCF]"
+                  style={{ borderColor: info.borderTint }}
+                >
+                  Official Network Page
+                  <ExternalLink className="h-3.5 w-3.5" />
+                </a>
+              </div>
+
+              {/* Benefits + Rules Grid */}
+              <div className="mt-5 grid gap-4 lg:grid-cols-3">
+                {/* Key Benefits */}
+                <div className="rounded-xl border border-white/80 bg-white p-4 shadow-xs">
+                  <div className="mb-2 flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#52606D]">
+                    <Sparkles className="h-3.5 w-3.5" style={{ color: info.color }} />
+                    Key Lounge Benefits
+                  </div>
+                  <ul className="space-y-1.5 text-xs leading-relaxed text-[#334155]">
+                    {info.benefits.map((b) => (
+                      <li key={b} className="flex items-start gap-2">
+                        <CheckCircle2
+                          className="mt-0.5 h-3.5 w-3.5 shrink-0"
+                          style={{ color: info.color }}
+                        />
+                        <span>{b}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+
+                {/* Overall U.S. Eligibility */}
+                <div className="rounded-xl border border-white/80 bg-white p-4 shadow-xs space-y-2.5 text-xs text-[#334155]">
+                  <div className="font-mono text-[10px] font-bold uppercase tracking-wider text-[#52606D]">
+                    Overall U.S. Eligibility
+                  </div>
+                  <div className="flex flex-wrap gap-1">
+                    {info.eligibleCards.map((cid) => (
+                      <span
+                        key={cid}
+                        className="rounded px-2 py-0.5 font-mono text-[10px] font-bold text-white"
+                        style={{ backgroundColor: AMEX_CARD_BY_ID[cid].accent }}
+                      >
+                        {AMEX_CARD_BY_ID[cid].shortName}
+                      </span>
+                    ))}
+                    <span className="rounded border border-dashed border-[#CBD5E1] px-2 py-0.5 font-mono text-[10px] text-[#94A3B8]">
+                      No U.S. Gold
+                    </span>
+                  </div>
+                  <p className="leading-relaxed text-[#52606D]">{info.eligibilitySummary}</p>
+                  <div className="border-t border-[#EDF0F3] pt-2 text-[11px] space-y-1">
+                    <div>
+                      <strong>Arrival window:</strong> {info.arrivalWindow}
+                    </div>
+                    <div>
+                      <strong>Visit limit:</strong> {info.visitLimit}
+                    </div>
+                    <div>
+                      <strong>Guests:</strong> {info.guestPolicy}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Booking / Enrollment Process */}
+                <div className="rounded-xl border border-white/80 bg-white p-4 shadow-xs text-xs text-[#334155]">
+                  <div className="mb-2 font-mono text-[10px] font-bold uppercase tracking-wider text-[#52606D]">
+                    Booking &amp; Enrollment Process
+                  </div>
+                  <p className="leading-relaxed text-[#52606D]">{info.enrollmentOrBooking}</p>
+                  <div className="mt-3 rounded-lg bg-[#F6F5F1] px-3 py-2 text-[11px] text-[#64748B]">
+                    {info.entryTip}
+                  </div>
+                </div>
+              </div>
+
+              {/* Worldwide Locations Directory */}
+              <div className="mt-5 rounded-xl border border-white/80 bg-white p-4 shadow-xs">
+                <div className="mb-3 flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex items-center gap-1.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#52606D]">
+                    <MapPin className="h-3.5 w-3.5" style={{ color: info.color }} />
+                    Worldwide {info.name} Locations ({filteredTypeLocations.length}
+                    {loungeSearch ? ` of ${totalInType}` : ''})
+                  </div>
+                  <div className="relative w-full sm:w-64">
+                    <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#94A3B8]" />
+                    <input
+                      type="text"
+                      value={loungeSearch}
+                      onChange={(e) => setLoungeSearch(e.target.value)}
+                      placeholder="Filter city, airport, country, terminal…"
+                      className="w-full rounded-lg border border-[#D7DCE2] bg-[#FAF9F6] py-1.5 pl-8 pr-3 text-xs focus:border-[#006FCF] focus:bg-white focus:outline-none"
+                    />
+                  </div>
+                </div>
+
+                {activeLoungeType === 'priority-pass' && (
+                  <p className="mb-3 text-[11px] text-[#64748B]">
+                    Showing {totalInType} sampled/hub traditional Priority Pass Select lounges compiled in our dataset (Priority Pass covers 1,400+ total partner lounges worldwide — see the official Priority Pass or Amex Lounge Finder for smaller regional airports).
+                  </p>
+                )}
+
+                <div className="max-h-[340px] overflow-y-auto pr-1">
+                  {filteredTypeLocations.length === 0 ? (
+                    <div className="py-6 text-center text-xs text-[#64748B]">
+                      No locations match “{loungeSearch}”.
+                    </div>
+                  ) : (
+                    <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                      {filteredTypeLocations.map((lg) => (
+                        <div
+                          key={lg.id}
+                          className="flex items-start justify-between gap-2 rounded-lg border border-[#EDF0F3] bg-[#FAF9F6] px-3 py-2 text-xs"
+                        >
+                          <div className="min-w-0">
+                            <div className="flex items-center gap-1.5">
+                              <span className="font-mono text-[11px] font-bold text-[#141C24]">
+                                {lg.iata}
+                                {lg.notes?.includes('Listed as PBI') ? ' (PBI)' : ''}
+                              </span>
+                              <span className="truncate font-semibold text-[#141C24]">
+                                {lg.city}
+                              </span>
+                            </div>
+                            <div className="truncate text-[11px] text-[#52606D]">{lg.name}</div>
+                            <div className="truncate text-[10px] text-[#64748B]">
+                              {lg.country} · {lg.terminal}
+                              {lg.airside !== undefined ? (lg.airside ? ' · Airside' : ' · Landside') : ''}
+                            </div>
+                          </div>
+                          {lg.url && (
+                            <a
+                              href={lg.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="shrink-0 text-[#006FCF] hover:text-[#004F96]"
+                              title="View lounge details on AirportLoungeList"
+                            >
+                              <ExternalLink className="h-3.5 w-3.5" />
+                            </a>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+            </div>
+          );
+        })()}
+      </section>
     </div>
   );
 }
