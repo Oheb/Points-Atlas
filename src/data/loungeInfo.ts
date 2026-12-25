@@ -45,13 +45,13 @@ export const AMEX_US_CARDS: AmexCardInfo[] = [
     name: 'The Centurion® Card (U.S.)',
     shortName: 'Centurion',
     badge: 'CNT',
-    tagline: 'Centurion Login Required · Priority Global Lounge Collection',
+    tagline: 'Priority Global Lounge Collection access across all partner networks',
     hasLoungeAccess: true,
     accent: '#0F172A',
     bgTint: '#F8FAFC',
     borderTint: '#94A3B8',
     keyNote:
-      'Priority access to Centurion Lounges (with complimentary guest privileges per Centurion terms), Delta Sky Club, Escape, Plaza Premium, Aspire, and Priority Pass Select. Centurion login is required on AmericanExpress.com to view private member benefits.',
+      'Priority access to Centurion Lounges (with complimentary guest privileges per Centurion terms), Delta Sky Club, Escape, Plaza Premium, Aspire, and Priority Pass Select.',
   },
   {
     id: 'gold',

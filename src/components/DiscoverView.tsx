@@ -556,11 +556,6 @@ export function DiscoverView({
                         {card.badge}
                       </span>
                       <span>{card.shortName}</span>
-                      {card.id === 'centurion' && (
-                        <span className={`text-[9px] ${active ? 'opacity-80' : 'text-[#94A3B8]'}`}>
-                          (Login req.)
-                        </span>
-                      )}
                       {card.id === 'gold' && (
                         <span className={`text-[9px] ${active ? 'opacity-85' : 'text-[#B45309]'}`}>
                           (No lounges)
