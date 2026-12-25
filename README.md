@@ -23,6 +23,10 @@ An interactive **American Express Membership Rewards** transfer partner route ex
 - **341** unique U.S.-eligible **Amex Global Lounge Collection** lounges across **152** airports (`30` Centurion, `26` Escape, `49` Delta Sky Club, `46` Plaza Premium, `47` Aspire, and `143` major-hub/sampled traditional Priority Pass Select lounges). Chase Sapphire Lounges are excluded following their August 15, 2026 exit from Priority Pass.
 - **100% coverage** across all 17 operating airlines — including complete Air Canada (`776` directed edges, 202 airports) and Delta (`2,028` directed edges across all hubs, focus cities, and state-level spoke markets), plus exact single-call coverage for the 13 `<=400`-route carriers and symmetric return completion for truncated spoke pages (`AC`, `BA`, `B6`, `DL`).
 
+## Live Demo
+
+Hosted via GitHub Pages: **https://oheb.github.io/Points-Atlas/** (auto-deployed from `main` via [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml)).
+
 ## Local Development
 
 ```bash
