@@ -1655,13 +1655,13 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
   ],
   "EWR": [
     {
-      "id": "ewr-delta-sky-club-terminal-b-b1-satellite",
+      "id": "ewr-delta-sky-club-terminal-a-near-gate-a8",
       "name": "Delta Sky Club",
       "iata": "EWR",
       "city": "Newark",
       "country": "United States",
       "type": "delta-sky-club",
-      "terminal": "Terminal B, B1 Satellite",
+      "terminal": "Terminal A (near Gate A8)",
       "eligibleCards": [
         "platinum",
         "centurion",
@@ -1793,13 +1793,13 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/escape-lounge-the-centurion-studio-partner-fll-terminal-3"
     },
     {
-      "id": "fll-delta-sky-club-terminal-2",
+      "id": "fll-delta-sky-club-terminal-2-between-gates-d2-d3",
       "name": "Delta Sky Club",
       "iata": "FLL",
       "city": "Fort Lauderdale",
       "country": "United States",
       "type": "delta-sky-club",
-      "terminal": "Terminal 2",
+      "terminal": "Terminal 2 (between Gates D2-D3)",
       "eligibleCards": [
         "platinum",
         "centurion",
@@ -2838,13 +2838,13 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/the-centurion-lounge-lga"
     },
     {
-      "id": "lga-delta-sky-club-terminal-d",
+      "id": "lga-delta-sky-club-terminal-c",
       "name": "Delta Sky Club",
       "iata": "LGA",
       "city": "New York",
       "country": "United States",
       "type": "delta-sky-club",
-      "terminal": "Terminal D",
+      "terminal": "Terminal C",
       "eligibleCards": [
         "platinum",
         "centurion",

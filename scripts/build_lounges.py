@@ -126,6 +126,14 @@ def norm_str(s):
     return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 
 
+# Verified 2026 terminal overrides for known stale upstream directory labels
+TERMINAL_OVERRIDES = {
+    ("LGA", "delta-sky-club"): "Terminal C",
+    ("EWR", "delta-sky-club"): "Terminal A (near Gate A8)",
+    ("FLL", "delta-sky-club"): "Terminal 2 (between Gates D2-D3)",
+}
+
+
 def norm_terminal(t):
     if not t:
         return "Terminal varies"
@@ -235,6 +243,10 @@ def build_entry(raw, source_tag, airport_meta_map):
     ltype = classify_lounge(name, source_tag, access_methods)
     if not ltype:
         return None
+
+    # Apply verified 2026 terminal overrides for stale upstream records
+    if (iata, ltype) in TERMINAL_OVERRIDES:
+        terminal = TERMINAL_OVERRIDES[(iata, ltype)]
 
     # Use our airports.ts metadata when available for consistent city/country
     meta = airport_meta_map.get(iata, {})

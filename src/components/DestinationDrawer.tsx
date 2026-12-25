@@ -1,7 +1,7 @@
-import { X, ExternalLink, Clock, ArrowRight, AlertCircle, Calendar, Sparkles, Armchair, Info } from 'lucide-react';
+import { X, ExternalLink, Clock, ArrowRight, AlertCircle, Calendar, Sparkles, Armchair, Info, CheckCircle2, AlertTriangle, Link2 } from 'lucide-react';
 import type { AirportMeta, AmexCardId, ComputedItinerary, DestinationSummary } from '../types';
 import { AMEX_CARD_BY_ID, LOUNGE_TYPE_INFO } from '../data/loungeInfo';
-import { filterLounges, getLoungesAtAirport, groupLoungesByType } from '../utils/lounges';
+import { filterLounges, getLoungesAtAirport, getTerminalCompatibility, groupLoungesByType } from '../utils/lounges';
 import { formatDistance, formatDuration } from '../utils/geo';
 
 interface DestinationDrawerProps {
@@ -363,6 +363,43 @@ export function DestinationDrawer({
                                 No Gold
                               </span>
                             </div>
+
+                            {/* Airline terminal compatibility at this destination */}
+                            {(() => {
+                              const comps = destination.airlines
+                                .map((code) => ({ code, c: getTerminalCompatibility(destination.code, code, lg.terminal) }))
+                                .filter((x) => x.c.status !== 'unknown');
+                              if (comps.length === 0) return null;
+                              return (
+                                <div className="mt-2 flex flex-wrap items-center gap-1 border-t border-[#EDF0F3] pt-1.5">
+                                  <span className="mr-0.5 font-mono text-[9px] font-semibold uppercase tracking-wider text-[#64748B]">
+                                    Terminals:
+                                  </span>
+                                  {comps.map(({ code, c }) => (
+                                    <span
+                                      key={code}
+                                      title={`${code}: ${c.airlineTerminals.join('/')} · Lounge: ${lg.terminal}`}
+                                      className={`inline-flex items-center gap-0.5 rounded px-1.5 py-0.5 font-mono text-[9px] font-semibold ${
+                                        c.status === 'same'
+                                          ? 'bg-[#0A7B5C]/12 text-[#065F46]'
+                                          : c.status === 'connected'
+                                            ? 'bg-[#006FCF]/12 text-[#0058A8]'
+                                            : 'bg-[#D97706]/15 text-[#92400E]'
+                                      }`}
+                                    >
+                                      {c.status === 'same' ? (
+                                        <CheckCircle2 className="h-2.5 w-2.5" />
+                                      ) : c.status === 'connected' ? (
+                                        <Link2 className="h-2.5 w-2.5" />
+                                      ) : (
+                                        <AlertTriangle className="h-2.5 w-2.5" />
+                                      )}
+                                      {code} {c.status === 'same' ? 'same T' : c.status === 'connected' ? 'airside' : `diff T (${c.airlineTerminals.join('/')})`}
+                                    </span>
+                                  ))}
+                                </div>
+                              );
+                            })()}
                           </div>
                         );
                       })}

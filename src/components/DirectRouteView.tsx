@@ -16,13 +16,12 @@ import {
   GripVertical,
   Armchair,
 } from 'lucide-react';
-import type { AirportMeta, ComputedItinerary, LocationSelection, MultiLegPlan } from '../types';
+import type { AirportMeta, ComputedItinerary, LocationSelection, LoungeType, MultiLegPlan } from '../types';
 import { TRANSFER_PARTNERS } from '../data/partners';
-import { LOUNGE_TYPE_INFO } from '../data/loungeInfo';
-import { getLoungesAtAirport, getLoungeTypesAtAirport } from '../utils/lounges';
 import { formatDistance, formatDuration } from '../utils/geo';
 import { AirportPicker } from './AirportPicker';
 import { DiscoverMap } from './DiscoverMap';
+import { LoungeHoverBadge } from './LoungeHoverBadge';
 import type { RouteGraph } from '../utils/router';
 import { findMultiLegPlans, findRoutesBetween } from '../utils/router';
 
@@ -35,6 +34,9 @@ interface DirectRouteViewProps {
   airports: Record<string, AirportMeta>;
   routeCounts: Record<string, number>;
   distanceUnit: 'mi' | 'km';
+  showLounges: boolean;
+  onToggleShowLounges: (val: boolean) => void;
+  onJumpToLoungeType: (type: LoungeType) => void;
 }
 
 interface ExampleStop {
@@ -111,11 +113,13 @@ export function DirectRouteView({
   airports,
   routeCounts,
   distanceUnit,
+  showLounges,
+  onToggleShowLounges,
+  onJumpToLoungeType,
 }: DirectRouteViewProps) {
   const [extraStops, setExtraStops] = useState<(LocationSelection | null)[]>([]);
   const [airlineFilter, setAirlineFilter] = useState<string[]>([]);
   const [includeTwoStop, setIncludeTwoStop] = useState(false);
-  const [showLounges, setShowLounges] = useState(false);
   const [showAllLayovers, setShowAllLayovers] = useState(true);
   const [showHackerFares, setShowHackerFares] = useState(true);
   const [selectedItinId, setSelectedItinId] = useState<string | null>(null);
@@ -347,20 +351,14 @@ export function DirectRouteView({
     setSelectedPlanId(null);
   };
 
-  const renderSubtleLoungeBadge = (code: string) => {
+  const renderSubtleLoungeBadge = (code: string, airlineCode: string) => {
     if (!showLounges) return null;
-    const lounges = getLoungesAtAirport(code);
-    if (lounges.length === 0) return null;
-    const types = getLoungeTypesAtAirport(code);
-    const title = `${code}: ${lounges.length} U.S. Amex GLC lounge${lounges.length > 1 ? 's' : ''} (${types.map((t) => LOUNGE_TYPE_INFO[t].shortName).join(', ')})`;
     return (
-      <span
-        title={title}
-        className="inline-flex items-center gap-0.5 rounded bg-[#F0F7FF] px-1 py-0.5 font-mono text-[9px] font-semibold text-[#0058A8] border border-[#BFDBFE]/70"
-      >
-        <Armchair className="h-2.5 w-2.5" />
-        {lounges.length}
-      </span>
+      <LoungeHoverBadge
+        iata={code}
+        airlineCode={airlineCode}
+        onJumpToLoungeType={onJumpToLoungeType}
+      />
     );
   };
 
@@ -430,7 +428,7 @@ export function DirectRouteView({
           <div className="flex items-center gap-1.5">
             <span className="font-mono text-sm font-bold text-[#141C24]">{it.origin}</span>
             <span className="hidden text-[#64748B] sm:inline">{airports[it.origin]?.city}</span>
-            {renderSubtleLoungeBadge(it.origin)}
+            {renderSubtleLoungeBadge(it.origin, it.airline)}
           </div>
 
           {it.via.map((hub) => (
@@ -442,7 +440,7 @@ export function DirectRouteView({
               <span className="hidden text-[11px] text-[#92400E] md:inline">
                 {airports[hub]?.city}
               </span>
-              {renderSubtleLoungeBadge(hub)}
+              {renderSubtleLoungeBadge(hub, it.airline)}
             </div>
           ))}
 
@@ -450,7 +448,7 @@ export function DirectRouteView({
           <div className="flex items-center gap-1.5">
             <span className="font-mono text-sm font-bold text-[#141C24]">{it.destination}</span>
             <span className="hidden text-[#64748B] sm:inline">{airports[it.destination]?.city}</span>
-            {renderSubtleLoungeBadge(it.destination)}
+            {renderSubtleLoungeBadge(it.destination, it.airline)}
           </div>
 
           <div className="ml-auto flex items-center gap-2.5 font-mono text-xs text-[#334155] tabular-nums">
@@ -604,19 +602,19 @@ export function DirectRouteView({
 
                   <div className="mt-1 flex flex-wrap items-center gap-1.5 text-xs">
                     <span className="font-mono font-bold text-[#141C24]">{it.origin}</span>
-                    {renderSubtleLoungeBadge(it.origin)}
+                    {renderSubtleLoungeBadge(it.origin, it.airline)}
                     {it.via.map((hub) => (
                       <span key={hub} className="inline-flex items-center gap-1">
                         <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
                         <span className="rounded bg-[#D97706]/15 px-1.5 py-0.5 font-mono text-[10px] font-bold text-[#92400E]">
                           {hub}
                         </span>
-                        {renderSubtleLoungeBadge(hub)}
+                        {renderSubtleLoungeBadge(hub, it.airline)}
                       </span>
                     ))}
                     <ArrowRight className="h-3 w-3 text-[#94A3B8]" />
                     <span className="font-mono font-bold text-[#141C24]">{it.destination}</span>
-                    {renderSubtleLoungeBadge(it.destination)}
+                    {renderSubtleLoungeBadge(it.destination, it.airline)}
                     <span className="ml-1 font-mono text-[11px] text-[#64748B] tabular-nums">
                       · ~{formatDuration(it.estTotalMinutes)} ({formatDistance(it.totalDistanceKm, distanceUnit)})
                     </span>
@@ -922,7 +920,7 @@ export function DirectRouteView({
               <input
                 type="checkbox"
                 checked={showLounges}
-                onChange={(e) => setShowLounges(e.target.checked)}
+                onChange={(e) => onToggleShowLounges(e.target.checked)}
                 className="accent-[#006FCF]"
               />
               <Armchair className="h-3.5 w-3.5 text-[#006FCF]" />

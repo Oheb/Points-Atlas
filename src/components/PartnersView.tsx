@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { ExternalLink, AlertCircle, Info, ArrowRightLeft, Search, Award, Users, Sparkles, Armchair, CreditCard, MapPin, CheckCircle2 } from 'lucide-react';
 import { REMOVED_PARTNERS_HISTORY, TRANSFER_PARTNERS } from '../data/partners';
 import { ALLIANCE_INFO, ALLIANCE_ORDER } from '../data/alliances';
@@ -16,13 +16,31 @@ import type { Alliance, LoungeType } from '../types';
 interface PartnersViewProps {
   routeCountByAirline: Record<string, number>;
   onExploreAirline: (code: string) => void;
+  focusLoungeType?: LoungeType | null;
+  focusLoungeToken?: number;
 }
 
-export function PartnersView({ routeCountByAirline, onExploreAirline }: PartnersViewProps) {
+export function PartnersView({
+  routeCountByAirline,
+  onExploreAirline,
+  focusLoungeType = null,
+  focusLoungeToken = 0,
+}: PartnersViewProps) {
   const [allianceFilter, setAllianceFilter] = useState<Alliance | 'All'>('All');
   const [search, setSearch] = useState('');
-  const [activeLoungeType, setActiveLoungeType] = useState<LoungeType>('centurion');
+  const [activeLoungeType, setActiveLoungeType] = useState<LoungeType>(focusLoungeType ?? 'centurion');
   const [loungeSearch, setLoungeSearch] = useState('');
+  const loungeGuideRef = useRef<HTMLElement>(null);
+
+  useEffect(() => {
+    if (!focusLoungeType || !focusLoungeToken) return;
+    setActiveLoungeType(focusLoungeType);
+    setLoungeSearch('');
+    const t = window.setTimeout(() => {
+      loungeGuideRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 60);
+    return () => window.clearTimeout(t);
+  }, [focusLoungeType, focusLoungeToken]);
 
   const globalLoungesByType = useMemo(() => getGlobalLoungesByType(), []);
 
@@ -484,7 +502,11 @@ export function PartnersView({ routeCountByAirline, onExploreAirline }: Partners
       </div>
 
       {/* Amex Global Lounge Collection (U.S. Cardholders) Section */}
-      <section className="mt-10 border-t border-[#DCE1E7] pt-8">
+      <section
+        id="lounge-guide"
+        ref={loungeGuideRef}
+        className="mt-10 scroll-mt-20 border-t border-[#DCE1E7] pt-8"
+      >
         <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="font-mono text-[11px] font-semibold uppercase tracking-wider text-[#006FCF]">

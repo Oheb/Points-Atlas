@@ -50,8 +50,11 @@ export default function App() {
   const [selectedAirlineFilter, setSelectedAirlineFilter] = useState<string[]>([]);
   const [amexCardFilter, setAmexCardFilter] = useState<AmexCardId | 'all'>('all');
   const [loungeTypeFilter, setLoungeTypeFilter] = useState<LoungeType[]>([]);
+  const [focusLoungeType, setFocusLoungeType] = useState<LoungeType | null>(null);
+  const [focusLoungeToken, setFocusLoungeToken] = useState(0);
   const [includeOneStop, setIncludeOneStop] = useState(true);
   const [includeTwoStop, setIncludeTwoStop] = useState(false);
+  const [directShowLounges, setDirectShowLounges] = useState(false);
   const [distanceUnit, setDistanceUnit] = useState<'mi' | 'km'>('mi');
   const [drawerDest, setDrawerDest] = useState<DestinationSummary | null>(null);
 
@@ -112,6 +115,12 @@ export default function App() {
     setActiveView('discover');
   };
 
+  const handleJumpToLoungeType = (type: LoungeType) => {
+    setFocusLoungeType(type);
+    setFocusLoungeToken((n) => n + 1);
+    setActiveView('partners');
+  };
+
   return (
     <div className="min-h-screen bg-[#F6F5F1] text-[#141C24] flex flex-col">
       <Header
@@ -155,6 +164,9 @@ export default function App() {
             airports={AIRPORTS}
             routeCounts={routeCounts}
             distanceUnit={distanceUnit}
+            showLounges={directShowLounges}
+            onToggleShowLounges={setDirectShowLounges}
+            onJumpToLoungeType={handleJumpToLoungeType}
           />
         )}
 
@@ -162,6 +174,8 @@ export default function App() {
           <PartnersView
             routeCountByAirline={routeCountByAirline}
             onExploreAirline={handleExploreAirline}
+            focusLoungeType={focusLoungeType}
+            focusLoungeToken={focusLoungeToken}
           />
         )}
       </main>
