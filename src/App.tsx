@@ -3,6 +3,7 @@ import { Header, type AppView } from './components/Header';
 import { DiscoverView } from './components/DiscoverView';
 import { DirectRouteView } from './components/DirectRouteView';
 import { PartnersView } from './components/PartnersView';
+import { LoungesView } from './components/LoungesView';
 import { DestinationDrawer } from './components/DestinationDrawer';
 import { AIRPORTS } from './data/airports';
 import { ROUTES } from './data/routes';
@@ -118,14 +119,19 @@ export default function App() {
   const handleJumpToLoungeType = (type: LoungeType) => {
     setFocusLoungeType(type);
     setFocusLoungeToken((n) => n + 1);
-    setActiveView('partners');
+    setActiveView('lounges');
+  };
+
+  const handleChangeView = (view: AppView) => {
+    setActiveView(view);
+    window.scrollTo({ top: 0 });
   };
 
   return (
     <div className="min-h-screen bg-[#F6F5F1] text-[#141C24] flex flex-col">
       <Header
         activeView={activeView}
-        onChangeView={setActiveView}
+        onChangeView={handleChangeView}
         totalRoutes={ROUTES.length}
         totalAirports={Object.keys(AIRPORTS).length}
       />
@@ -175,6 +181,11 @@ export default function App() {
           <PartnersView
             routeCountByAirline={routeCountByAirline}
             onExploreAirline={handleExploreAirline}
+          />
+        )}
+
+        {activeView === 'lounges' && (
+          <LoungesView
             focusLoungeType={focusLoungeType}
             focusLoungeToken={focusLoungeToken}
           />

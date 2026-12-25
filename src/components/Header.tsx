@@ -1,6 +1,6 @@
-import { Compass, Route, CreditCard } from 'lucide-react';
+import { Compass, Route, CreditCard, Armchair } from 'lucide-react';
 
-export type AppView = 'discover' | 'direct' | 'partners';
+export type AppView = 'discover' | 'direct' | 'partners' | 'lounges';
 
 interface HeaderProps {
   activeView: AppView;
@@ -14,11 +14,12 @@ export function Header({ activeView, onChangeView, totalRoutes, totalAirports }:
     { id: 'discover', label: 'Discover', icon: Compass },
     { id: 'direct', label: 'Direct Route', icon: Route },
     { id: 'partners', label: 'Amex Partners', icon: CreditCard, badge: '16' },
+    { id: 'lounges', label: 'Lounges', icon: Armchair, badge: '6' },
   ];
 
   return (
     <header className="sticky top-0 z-40 border-b border-[#E2E5EA] bg-white/95 backdrop-blur-md">
-      <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-4 py-3 sm:px-6">
+      <div className="mx-auto flex max-w-[1440px] flex-col gap-2.5 px-4 py-3 sm:px-6 md:flex-row md:items-center md:justify-between md:gap-4">
         {/* Brand */}
         <button
           type="button"
@@ -50,7 +51,7 @@ export function Header({ activeView, onChangeView, totalRoutes, totalAirports }:
         </button>
 
         {/* Primary View Tabs */}
-        <nav className="flex items-center rounded-xl border border-[#E2E5EA] bg-[#F6F5F1] p-1">
+        <nav className="grid w-full grid-cols-2 gap-1 rounded-xl border border-[#E2E5EA] bg-[#F6F5F1] p-1 sm:flex sm:w-auto sm:flex-wrap sm:items-center sm:gap-0">
           {tabs.map((tab) => {
             const Icon = tab.icon;
             const active = activeView === tab.id;
@@ -59,7 +60,7 @@ export function Header({ activeView, onChangeView, totalRoutes, totalAirports }:
                 key={tab.id}
                 type="button"
                 onClick={() => onChangeView(tab.id)}
-                className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition-all cursor-pointer sm:px-4 ${
+                className={`flex shrink-0 items-center justify-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-medium whitespace-nowrap transition-all cursor-pointer sm:justify-start sm:px-3.5 sm:text-sm ${
                   active
                     ? 'bg-white text-[#141C24] shadow-sm ring-1 ring-[#141C24]/5'
                     : 'text-[#52606D] hover:text-[#141C24]'
