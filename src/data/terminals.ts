@@ -317,10 +317,6 @@ export const AIRLINE_TERMINALS: Record<string, Record<string, string[]>> = {
     B6: ['Concourse C'],
     AC: ['Concourse B'],
   },
-  BUF: {
-    DL: ['Main Terminal'],
-    B6: ['Main Terminal'],
-  },
   SYR: {
     DL: ['Terminal A'],
     B6: ['Terminal B'],
@@ -778,7 +774,6 @@ export const AIRSIDE_CONNECTED_AIRPORTS: Record<string, string[][]> = {
   IAH: [['a', 'b', 'c', 'd', 'e']],
   ZRH: [['a', 'b', 'd', 'e', 'airside center', 'dock e']],
   BKK: [['a', 'b', 'c', 'd', 'e', 'f', 'g', 'main']],
-  BUF: [['main']],
   PVD: [['main']],
   BDL: [['main']],
   GRR: [['main']],

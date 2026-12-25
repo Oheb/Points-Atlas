@@ -750,23 +750,6 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
       "url": "https://airportloungelist.com/lounges/plaza-premium-lounge-non-schengen-bud-terminal-2b-non-schengen-mezzanine-level"
     }
   ],
-  "BUF": [
-    {
-      "id": "buf-the-club-buf-main-terminal-between-gates-6-and-7",
-      "name": "The Club BUF",
-      "iata": "BUF",
-      "city": "Buffalo",
-      "country": "United States",
-      "type": "priority-pass",
-      "terminal": "Main Terminal (between Gates 6 and 7)",
-      "eligibleCards": [
-        "platinum",
-        "centurion"
-      ],
-      "notes": "Priority Pass Select enrollment required (traditional lounges only)",
-      "airside": true
-    }
-  ],
   "BWI": [
     {
       "id": "bwi-the-club-bwi-concourse-d-near-gate-d10",
@@ -5718,5 +5701,5 @@ export const LOUNGES_BY_AIRPORT: Record<string, AirportLounge[]> = {
   ]
 };
 
-export const TOTAL_LOUNGES = 342;
-export const TOTAL_LOUNGE_AIRPORTS = 153;
+export const TOTAL_LOUNGES = 341;
+export const TOTAL_LOUNGE_AIRPORTS = 152;

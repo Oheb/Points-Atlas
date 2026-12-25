@@ -48,6 +48,7 @@ interface DiscoverViewProps {
   onChangeAmexCardFilter: (card: AmexCardId | 'all') => void;
   loungeTypeFilter: LoungeType[];
   onChangeLoungeTypeFilter: (types: LoungeType[]) => void;
+  onJumpToLoungeType?: (type: LoungeType) => void;
 }
 
 const REGIONS: WorldRegion[] = [
@@ -94,6 +95,7 @@ export function DiscoverView({
   onChangeAmexCardFilter,
   loungeTypeFilter,
   onChangeLoungeTypeFilter,
+  onJumpToLoungeType,
 }: DiscoverViewProps) {
   const [regionFilter, setRegionFilter] = useState<string>('All');
   const [countryFilter, setCountryFilter] = useState<string>('All');
@@ -636,6 +638,25 @@ export function DiscoverView({
                   );
                 })}
               </div>
+              {loungeTypeFilter.includes('priority-pass') && amexCardFilter !== 'gold' && amexCardFilter !== 'delta-reserve' && (
+                <div className="mt-2 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-[#FDE68A] bg-[#FFFBEB] px-3 py-2 text-[11px] text-[#92400E]">
+                  <span className="flex items-start gap-2">
+                    <Info className="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#B45309]" />
+                    <span>
+                      There are too many <strong>Priority Pass Select</strong> lounges (1,400+ worldwide) to list exhaustively on the Discover map — only major hub &amp; sampled locations are shown here.
+                    </span>
+                  </span>
+                  {onJumpToLoungeType && (
+                    <button
+                      type="button"
+                      onClick={() => onJumpToLoungeType('priority-pass')}
+                      className="shrink-0 font-semibold text-[#92400E] underline underline-offset-2 hover:text-[#78350F] cursor-pointer"
+                    >
+                      Open Priority Pass tab →
+                    </button>
+                  )}
+                </div>
+              )}
             </div>
 
             {/* Airline Chip Matrix */}

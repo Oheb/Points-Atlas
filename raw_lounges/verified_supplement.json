@@ -90,15 +90,6 @@
       "airside": true
     },
     {
-      "iata": "BUF",
-      "name": "The Club BUF",
-      "type": "priority-pass",
-      "terminal": "Main Terminal (between Gates 6 and 7)",
-      "city": "Buffalo",
-      "country": "United States",
-      "airside": true
-    },
-    {
       "iata": "BWI",
       "name": "The Club BWI",
       "type": "priority-pass",

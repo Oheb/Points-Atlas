@@ -151,6 +151,7 @@ export default function App() {
             onChangeAmexCardFilter={setAmexCardFilter}
             loungeTypeFilter={loungeTypeFilter}
             onChangeLoungeTypeFilter={setLoungeTypeFilter}
+            onJumpToLoungeType={handleJumpToLoungeType}
           />
         )}
 
